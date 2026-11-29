@@ -791,6 +791,11 @@ function authorize() {
               </select>
             </label>
             <button class="btn btn-ghost btn-sm" id="notifyBtn">Allow notifications in this browser</button>
+            <label class="toggle"><input type="checkbox" id="setOverdue" /> Alert me about overdue tasks: once when I first open DayBrief each day, and again at a set time</label>
+            <div class="row">
+              <label class="field inline">Daily alert time <select id="setOverdueHour"></select></label>
+              <button class="btn btn-ghost btn-sm" id="testOverdueBtn" type="button">Send a test alert</button>
+            </div>
             <label class="field inline">Show birthdays and dates
               <select id="setLead">
                 <option value="7">1 week ahead</option>
@@ -1439,6 +1444,45 @@ var ICAL;"object"==typeof module?ICAL=module.exports:"undefined"!=typeof HTMLScr
     });
   }
 
+  // ---------- overdue task alerts (system notifications) ----------
+  const overdueTasks = () => state.todos.filter(t => !t.done && taskBucket(t) === 'overdue').sort(sortTasks);
+  const canNotify = () => ('Notification' in window) && Notification.permission === 'granted';
+
+  // Returns 'sent', 'none' (nothing overdue) or 'blocked' (no permission).
+  function notifyOverdue(force) {
+    if (!canNotify()) return 'blocked';
+    const od = overdueTasks();
+    if (!od.length && !force) return 'none';
+    const dueToday = state.todos.filter(t => !t.done && taskBucket(t) === 'today').length;
+    const title = od.length ? `DayBrief: ${od.length} overdue task${od.length === 1 ? '' : 's'}` : 'DayBrief: nothing overdue';
+    const lines = od.slice(0, 3).map(t => `- ${t.title} (${dueText(t).toLowerCase()})`);
+    if (od.length > 3) lines.push(`+ ${od.length - 3} more`);
+    if (!od.length) lines.push('Nothing is late. Nice work.');
+    if (dueToday) lines.push(`Also due today: ${dueToday}`);
+    try {
+      const n = new Notification(title, { body: lines.join('\n'), tag: 'daybrief-overdue', icon: 'data:image/webp;base64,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', requireInteraction: true });
+      n.onclick = () => { try { window.focus(); } catch (e) { /* ignore */ } go('today'); n.close(); };
+      return 'sent';
+    } catch (e) { return 'blocked'; }
+  }
+
+  function checkOverdueAlert() {
+    const s = state.settings;
+    if (s.overdueAlert === false) return;
+    const tk = todayKey();
+    const rec = s.overdueNotified && s.overdueNotified.date === tk ? { ...s.overdueNotified } : { date: tk, open: false, timed: false };
+    const pastTime = new Date().getHours() >= (s.overdueHour ?? 9);
+    let changed = !s.overdueNotified || s.overdueNotified.date !== tk;
+    if (!rec.open) {
+      const r = notifyOverdue();
+      if (r !== 'blocked') { rec.open = true; if (pastTime) rec.timed = true; changed = true; }
+    } else if (!rec.timed && pastTime) {
+      const r = notifyOverdue();
+      if (r !== 'blocked') { rec.timed = true; changed = true; }
+    }
+    if (changed) { s.overdueNotified = rec; save(); }
+  }
+
   // ---------- render: tasks ----------
   function renderTasks() {
     const wrap = $('#taskGroups'); wrap.innerHTML = '';
@@ -1637,6 +1681,8 @@ var ICAL;"object"==typeof module?ICAL=module.exports:"undefined"!=typeof HTMLScr
     if (document.activeElement !== $('#setName')) $('#setName').value = s.name || '';
     if (document.activeElement !== $('#setIcs')) $('#setIcs').value = s.icsUrl || '';
     $('#setKoreaClock').checked = s.koreaClock !== false;
+    $('#setOverdue').checked = s.overdueAlert !== false;
+    $('#setOverdueHour').value = String(s.overdueHour ?? 9);
     $('#setLogin').checked = !!s.launchAtLogin;
     $('#setPopup').checked = !!s.popupDaily;
     $('#setHour').value = String(s.popupAfterHour ?? 5);
@@ -1738,6 +1784,28 @@ var ICAL;"object"==typeof module?ICAL=module.exports:"undefined"!=typeof HTMLScr
       const f = $(sel);
       f.addEventListener('submit', (e) => { e.preventDefault(); addTask(f); });
       f.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') { e.preventDefault(); addTask(f); } });
+    });
+
+    // overdue alerts
+    $('#setOverdueHour').innerHTML = Array.from({ length: 16 }, (_, i) => i + 6)
+      .map(h => `<option value="${h}">${new Date(2000, 0, 1, h).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}</option>`).join('');
+    const askPermission = async () => {
+      if (!('Notification' in window)) { toast('This browser does not support notifications.'); return false; }
+      if (Notification.permission === 'default') await Notification.requestPermission();
+      if (Notification.permission !== 'granted') { toast('Notifications are blocked. Allow them for this site in your browser settings.'); return false; }
+      return true;
+    };
+    $('#setOverdue').addEventListener('change', async (e) => {
+      state.settings.overdueAlert = e.target.checked; save();
+      if (e.target.checked && await askPermission()) checkOverdueAlert();
+    });
+    $('#setOverdueHour').addEventListener('change', (e) => {
+      state.settings.overdueHour = Number(e.target.value);
+      if (state.settings.overdueNotified) state.settings.overdueNotified.timed = false; // allow today's alert at the new time
+      save(); checkOverdueAlert();
+    });
+    $('#testOverdueBtn').addEventListener('click', async () => {
+      if (await askPermission()) { notifyOverdue(true); toast('Test alert sent.'); }
     });
 
     // AI news language
@@ -1902,6 +1970,7 @@ var ICAL;"object"==typeof module?ICAL=module.exports:"undefined"!=typeof HTMLScr
     let lastDay = todayKey();
     setInterval(() => {
       if (todayKey() !== lastDay) { lastDay = todayKey(); }
+      checkOverdueAlert();
       if (!document.querySelector('.title-edit')) render();
     }, 60 * 1000);
   }
@@ -2173,6 +2242,8 @@ var ICAL;"object"==typeof module?ICAL=module.exports:"undefined"!=typeof HTMLScr
     if (!hasApi) browserMode();
     loadNews();
     setInterval(loadNews, 3 * 60 * 60 * 1000);
+    setTimeout(checkOverdueAlert, 1500);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkOverdueAlert(); });
     document.addEventListener('visibilitychange', () => {
       const u = state.news && state.news.updated ? new Date(state.news.updated).getTime() : 0;
       if (document.visibilityState === 'visible' && Date.now() - u > 20 * 60 * 60 * 1000) loadNews();
