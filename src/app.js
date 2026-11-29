@@ -535,7 +535,8 @@
     if (!od.length) lines.push('Nothing is late. Nice work.');
     if (dueToday) lines.push(`Also due today: ${dueToday}`);
     try {
-      const n = new Notification(title, { body: lines.join('\n'), tag: 'daybrief-overdue', icon: 'img/face.webp', requireInteraction: true });
+      // A fresh tag each time so a new alert pops up instead of silently replacing an older one.
+      const n = new Notification(title, { body: lines.join('\n'), tag: 'daybrief-overdue-' + Date.now(), icon: 'img/face.webp', requireInteraction: true });
       n.onclick = () => { try { window.focus(); } catch (e) { /* ignore */ } go('today'); n.close(); };
       return 'sent';
     } catch (e) { return 'blocked'; }
