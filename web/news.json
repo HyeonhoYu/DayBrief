@@ -1,64 +1,64 @@
 {
-  "updated": "2026-11-28T05:51:35-05:00",
+  "updated": "2026-11-29T05:50:49-05:00",
   "items": [
     {
-      "title": "U.S. chip limits and distillation curbs slow Chinese AI labs",
-      "summary": "Reuters reports Z.AI is behind schedule on its next flagship model and Moonshot AI expects longer gaps between releases, as U.S. chip restrictions and crackdowns on model distillation squeeze China's developers.",
-      "title_ko": "美 반도체 규제·증류 단속에 中 AI 개발 차질",
-      "summary_ko": "로이터에 따르면 중국 Z.AI는 차세대 주력 모델 일정이 늦어졌고, 문샷AI도 신모델 출시 간격이 길어질 것으로 보고 있어요. 미국의 칩 수출 규제와 모델 증류 단속이 영향을 주고 있어요.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
-      "published": "Nov 26",
-      "tag": "Policy"
-    },
-    {
-      "title": "Korea to launch free national AI assistant in December",
-      "summary": "Korea's government-backed 'Everyone's AI' service, built on homegrown foundation models, launches next month through SK Telecom, KT and Kakao consortia, with no fees or usage caps and 512 Nvidia B200 GPUs supplied.",
-      "title_ko": "전 국민 무료 AI 비서 '모두의 AI' 12월 출시",
-      "summary_ko": "정부가 추진하는 '모두의 AI'가 다음 달 SK텔레콤·KT·카카오 컨소시엄을 통해 출시돼요. 국산 AI 기반 모델을 바탕으로 요금과 사용 한도 없이 제공되며, 정부가 엔비디아 B200 GPU 512장을 지원해요.",
-      "source": "뉴데일리경제",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750095.html",
+      "title": "OpenAI fires back at Apple with countersuit",
+      "summary": "OpenAI filed a counterclaim in California accusing Apple of stealing trade secrets and pressuring suppliers that work with OpenAI, escalating the legal fight between the two companies.",
+      "title_ko": "오픈AI, 애플 상대로 맞소송 제기",
+      "summary_ko": "오픈AI가 캘리포니아 법원에 애플이 영업비밀을 빼돌리고 오픈AI와 거래하는 공급업체를 압박했다며 반소를 제기했어요. 두 회사의 법적 다툼이 한층 격해지고 있어요.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
       "published": "Nov 27",
-      "tag": "Korea"
+      "tag": "Industry"
     },
     {
-      "title": "Why districts should give staff AI before students",
-      "summary": "An EdTech Magazine commentary argues schools should first use AI for administrative and staff work, citing a bus-routing win in New York and research showing chatbot-reliant math students scored lower.",
-      "title_ko": "\"학생보다 교직원에게 먼저 AI를\" 제언",
-      "summary_ko": "에드테크 매거진 기고문은 학교가 학생보다 행정·교직원 업무에 AI를 먼저 도입해야 한다고 주장해요. 뉴욕 한 교육구의 통학버스 노선 사례와, 챗봇에 의존한 수학 학습자의 성적이 낮았다는 연구를 근거로 들었어요.",
-      "source": "EdTech Magazine",
-      "url": "https://edtechmagazine.com/k12/article/2026/11/why-districts-should-introduce-ai-teachers-and-staff-students",
+      "title": "LA schools switch off Google's AI search features",
+      "summary": "Los Angeles Unified quietly disabled AI Overviews on student devices and may drop Google products after Google said schools cannot keep its search engine while turning AI off.",
+      "title_ko": "LA 교육구, 구글 AI 검색 기능 차단",
+      "summary_ko": "미국 최대 교육구 중 하나인 LA 통합교육구가 학생 기기에서 구글 AI 개요 기능을 조용히 껐어요. 구글이 AI 없는 검색은 제공하지 않겠다고 하자 구글 제품 퇴출까지 검토하고 있어요.",
+      "source": "Associated Press",
+      "url": "https://isp.netscape.com/news/story/0001/20261127/762a613b11bd316384430112cc223ed1",
       "published": "Nov 27",
       "tag": "Education"
     },
     {
-      "title": "Switzerland reports five cyberattacks using AI agents",
-      "summary": "Switzerland's federal cybersecurity office says AI agents were involved in five recent attacks on businesses and critical infrastructure operators, a sign that autonomous hacking tools are moving into real-world use.",
-      "title_ko": "스위스, AI 에이전트 활용 사이버공격 5건 보고",
-      "summary_ko": "스위스 연방 사이버보안 당국이 최근 기업과 핵심 기반시설 운영사를 노린 공격 5건에 AI 에이전트가 쓰였다고 밝혔어요. 자율형 해킹 도구가 실제 공격에 쓰이기 시작했다는 신호로 보여요.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/ai-agents-used-five-cyber-attacks-switzerland-government-says-2026-11-26/",
-      "published": "Nov 26",
-      "tag": "Safety"
-    },
-    {
-      "title": "Korea aims for 2,000 AI focus schools by 2028",
-      "summary": "Korea's Education Ministry is showcasing results from 1,141 AI focus schools this year and plans to grow the program to 1,500 schools next year and 2,000 by 2028.",
-      "title_ko": "교육부, AI 중점학교 2028년 2천 곳으로 확대",
-      "summary_ko": "교육부가 올해 운영한 AI 중점학교 1,141곳의 성과를 공유하는 행사를 열어요. 내년에는 1,500곳, 2028년에는 2,000곳까지 늘릴 계획이에요.",
-      "source": "뉴스핌",
-      "url": "https://www.newspim.com/news/view/20261127000063",
-      "published": "Nov 27",
+      "title": "Construction begins on Asia's largest AI data center in Donghae",
+      "summary": "President Lee Jae-myung joined GS Group's groundbreaking in Donghae, Gangwon, for an AI data center planned to reach 2.4 GW and up to 120 trillion won, one of the government's AI megaprojects.",
+      "title_ko": "동해 '아시아 최대' GS AI 데이터센터 착공",
+      "summary_ko": "이재명 대통령이 강원 동해에서 열린 GS그룹 AI 데이터센터 착공식에 참석했어요. 최대 2.4GW, 120조 원 규모로 계획된 정부 메가 프로젝트 중 하나로, 이번에 1단계 공사가 시작됐어요.",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261128000021",
+      "published": "Nov 28",
       "tag": "Korea"
     },
     {
-      "title": "Huawei previews AI memory chip to rival Samsung, SK hynix",
-      "summary": "Huawei teased a next-generation high-bandwidth memory chip for AI, part of China's push to build domestic alternatives to the Korean firms that dominate the market.",
-      "title_ko": "화웨이, 삼성·SK 겨냥 차세대 AI 메모리 예고",
-      "summary_ko": "화웨이가 AI용 차세대 고대역폭메모리(HBM) 칩을 예고했어요. 한국 기업이 주도하는 시장에 맞서 중국이 자체 반도체 역량을 키우려는 움직임이에요.",
+      "title": "AI-assisted attack hits College Board accounts",
+      "summary": "The College Board says attackers used AI tools to break into its account-creation and CSS Profile financial aid systems, exposing basic account details for some students and families.",
+      "title_ko": "칼리지보드, AI 활용 해킹 피해 조사",
+      "summary_ko": "SAT를 주관하는 칼리지보드가 공격자들이 AI 도구로 계정 생성 시스템과 CSS 프로필 학자금 시스템에 침입했다고 밝혔어요. 일부 학생과 가족의 기본 계정 정보가 노출됐어요.",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/",
+      "published": "Nov 28",
+      "tag": "Education"
+    },
+    {
+      "title": "UK study finds AI agent monitors easy to fool",
+      "summary": "A UK AI Security Institute study found that optimized attacks raised how often a monitoring model missed harmful agent behavior from about 0.5% to nearly 23%, questioning current safety testing.",
+      "title_ko": "英 연구 \"AI 에이전트 감시 체계, 쉽게 뚫려\"",
+      "summary_ko": "영국 AI안전연구소 연구에서 최적화된 공격을 가하자 에이전트 감시 모델의 탐지 실패율이 약 0.5%에서 23% 가까이로 뛰었어요. 기업들의 현재 안전성 검증 방식에 의문을 던지는 결과예요.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "published": "Nov 29",
+      "tag": "Safety"
+    },
+    {
+      "title": "Musk says Google wants even more SpaceX computing power",
+      "summary": "Elon Musk said Google is interested in leasing additional compute from SpaceX, on top of a reported multibillion-dollar deal to rent about 110,000 Nvidia GPUs through 2029.",
+      "title_ko": "머스크 \"구글, 스페이스X 컴퓨팅 추가 임대 원해\"",
+      "summary_ko": "일론 머스크가 구글이 스페이스X의 컴퓨팅 자원을 더 빌리고 싶어 한다고 밝혔어요. 구글은 이미 2029년까지 엔비디아 GPU 약 11만 개를 임대하는 대형 계약을 맺은 것으로 알려졌어요.",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-26/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix",
-      "published": "Nov 26",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+      "published": "Nov 28",
       "tag": "Industry"
     }
   ]
