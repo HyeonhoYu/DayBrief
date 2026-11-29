@@ -536,8 +536,16 @@
     if (dueToday) lines.push(`Also due today: ${dueToday}`);
     try {
       // A fresh tag each time so a new alert pops up instead of silently replacing an older one.
-      const n = new Notification(title, { body: lines.join('\n'), tag: 'daybrief-overdue-' + Date.now(), icon: 'img/face.webp', requireInteraction: true });
+      // No requireInteraction: on macOS that routes through a separate "Google Chrome (Alerts)" entry
+      // that is often switched off. The Mac's own Alerts style keeps it on screen instead.
+      const n = new Notification(title, { body: lines.join('\n'), tag: 'daybrief-overdue-' + Date.now(), icon: 'img/face.webp' });
       n.onclick = () => { try { window.focus(); } catch (e) { /* ignore */ } go('today'); n.close(); };
+      if (force) {
+        let shown = false;
+        n.onshow = () => { shown = true; toast('The alert reached your computer. Check the top-right corner.'); };
+        n.onerror = () => toast('The browser could not show the alert.');
+        setTimeout(() => { if (!shown) toast('No confirmation from the system. See the help under Reminders.'); }, 4000);
+      }
       return 'sent';
     } catch (e) { return 'blocked'; }
   }
@@ -881,7 +889,7 @@
       save(); checkOverdueAlert();
     });
     $('#testOverdueBtn').addEventListener('click', async () => {
-      if (await askPermission()) { notifyOverdue(true); toast('Test alert sent.'); }
+      if (await askPermission()) { notifyOverdue(true); toast('Sending a test alert...'); }
     });
 
     // AI news language

@@ -367,6 +367,14 @@ function authorize() {
               <label class="field inline">Daily alert time <select id="setOverdueHour"></select></label>
               <button class="btn btn-ghost btn-sm" id="testOverdueBtn" type="button">Send a test alert</button>
             </div>
+            <details class="howto">
+              <summary>Test alert not showing?</summary>
+              <ol>
+                <li>Mac: System Settings &gt; Notifications &gt; <b>Google Chrome</b>: turn on Allow notifications and choose <b>Alerts</b>. If you installed DayBrief as an app, also check the entry named <b>DayBrief</b>, and any entry named <b>Google Chrome (Alerts)</b>.</li>
+                <li>Make sure Focus or Do Not Disturb is off (Control Center, top-right of the screen).</li>
+                <li>In Chrome, open <code>chrome://settings/content/notifications</code> and check that this site is under "Allowed to send notifications".</li>
+              </ol>
+            </details>
             <label class="field inline">Show birthdays and dates
               <select id="setLead">
                 <option value="7">1 week ahead</option>
