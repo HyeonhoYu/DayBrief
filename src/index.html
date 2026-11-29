@@ -362,6 +362,11 @@ function authorize() {
               </select>
             </label>
             <button class="btn btn-ghost btn-sm" id="notifyBtn">Allow notifications in this browser</button>
+            <label class="toggle"><input type="checkbox" id="setOverdue" /> Alert me about overdue tasks: once when I first open DayBrief each day, and again at a set time</label>
+            <div class="row">
+              <label class="field inline">Daily alert time <select id="setOverdueHour"></select></label>
+              <button class="btn btn-ghost btn-sm" id="testOverdueBtn" type="button">Send a test alert</button>
+            </div>
             <label class="field inline">Show birthdays and dates
               <select id="setLead">
                 <option value="7">1 week ahead</option>

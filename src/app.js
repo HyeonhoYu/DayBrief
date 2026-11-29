@@ -519,6 +519,45 @@
     });
   }
 
+  // ---------- overdue task alerts (system notifications) ----------
+  const overdueTasks = () => state.todos.filter(t => !t.done && taskBucket(t) === 'overdue').sort(sortTasks);
+  const canNotify = () => ('Notification' in window) && Notification.permission === 'granted';
+
+  // Returns 'sent', 'none' (nothing overdue) or 'blocked' (no permission).
+  function notifyOverdue(force) {
+    if (!canNotify()) return 'blocked';
+    const od = overdueTasks();
+    if (!od.length && !force) return 'none';
+    const dueToday = state.todos.filter(t => !t.done && taskBucket(t) === 'today').length;
+    const title = od.length ? `DayBrief: ${od.length} overdue task${od.length === 1 ? '' : 's'}` : 'DayBrief: nothing overdue';
+    const lines = od.slice(0, 3).map(t => `- ${t.title} (${dueText(t).toLowerCase()})`);
+    if (od.length > 3) lines.push(`+ ${od.length - 3} more`);
+    if (!od.length) lines.push('Nothing is late. Nice work.');
+    if (dueToday) lines.push(`Also due today: ${dueToday}`);
+    try {
+      const n = new Notification(title, { body: lines.join('\n'), tag: 'daybrief-overdue', icon: 'img/face.webp', requireInteraction: true });
+      n.onclick = () => { try { window.focus(); } catch (e) { /* ignore */ } go('today'); n.close(); };
+      return 'sent';
+    } catch (e) { return 'blocked'; }
+  }
+
+  function checkOverdueAlert() {
+    const s = state.settings;
+    if (s.overdueAlert === false) return;
+    const tk = todayKey();
+    const rec = s.overdueNotified && s.overdueNotified.date === tk ? { ...s.overdueNotified } : { date: tk, open: false, timed: false };
+    const pastTime = new Date().getHours() >= (s.overdueHour ?? 9);
+    let changed = !s.overdueNotified || s.overdueNotified.date !== tk;
+    if (!rec.open) {
+      const r = notifyOverdue();
+      if (r !== 'blocked') { rec.open = true; if (pastTime) rec.timed = true; changed = true; }
+    } else if (!rec.timed && pastTime) {
+      const r = notifyOverdue();
+      if (r !== 'blocked') { rec.timed = true; changed = true; }
+    }
+    if (changed) { s.overdueNotified = rec; save(); }
+  }
+
   // ---------- render: tasks ----------
   function renderTasks() {
     const wrap = $('#taskGroups'); wrap.innerHTML = '';
@@ -717,6 +756,8 @@
     if (document.activeElement !== $('#setName')) $('#setName').value = s.name || '';
     if (document.activeElement !== $('#setIcs')) $('#setIcs').value = s.icsUrl || '';
     $('#setKoreaClock').checked = s.koreaClock !== false;
+    $('#setOverdue').checked = s.overdueAlert !== false;
+    $('#setOverdueHour').value = String(s.overdueHour ?? 9);
     $('#setLogin').checked = !!s.launchAtLogin;
     $('#setPopup').checked = !!s.popupDaily;
     $('#setHour').value = String(s.popupAfterHour ?? 5);
@@ -818,6 +859,28 @@
       const f = $(sel);
       f.addEventListener('submit', (e) => { e.preventDefault(); addTask(f); });
       f.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') { e.preventDefault(); addTask(f); } });
+    });
+
+    // overdue alerts
+    $('#setOverdueHour').innerHTML = Array.from({ length: 16 }, (_, i) => i + 6)
+      .map(h => `<option value="${h}">${new Date(2000, 0, 1, h).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}</option>`).join('');
+    const askPermission = async () => {
+      if (!('Notification' in window)) { toast('This browser does not support notifications.'); return false; }
+      if (Notification.permission === 'default') await Notification.requestPermission();
+      if (Notification.permission !== 'granted') { toast('Notifications are blocked. Allow them for this site in your browser settings.'); return false; }
+      return true;
+    };
+    $('#setOverdue').addEventListener('change', async (e) => {
+      state.settings.overdueAlert = e.target.checked; save();
+      if (e.target.checked && await askPermission()) checkOverdueAlert();
+    });
+    $('#setOverdueHour').addEventListener('change', (e) => {
+      state.settings.overdueHour = Number(e.target.value);
+      if (state.settings.overdueNotified) state.settings.overdueNotified.timed = false; // allow today's alert at the new time
+      save(); checkOverdueAlert();
+    });
+    $('#testOverdueBtn').addEventListener('click', async () => {
+      if (await askPermission()) { notifyOverdue(true); toast('Test alert sent.'); }
     });
 
     // AI news language
@@ -982,6 +1045,7 @@
     let lastDay = todayKey();
     setInterval(() => {
       if (todayKey() !== lastDay) { lastDay = todayKey(); }
+      checkOverdueAlert();
       if (!document.querySelector('.title-edit')) render();
     }, 60 * 1000);
   }
@@ -1253,6 +1317,8 @@
     if (!hasApi) browserMode();
     loadNews();
     setInterval(loadNews, 3 * 60 * 60 * 1000);
+    setTimeout(checkOverdueAlert, 1500);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkOverdueAlert(); });
     document.addEventListener('visibilitychange', () => {
       const u = state.news && state.news.updated ? new Date(state.news.updated).getTime() : 0;
       if (document.visibilityState === 'visible' && Date.now() - u > 20 * 60 * 60 * 1000) loadNews();
