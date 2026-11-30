@@ -3,18 +3,81 @@
   "voice": "am_michael",
   "credit": "Source: Associated Press",
   "scenes": [
-    {"line": "The nation's second-largest school district just switched off Google's AI search answers on student devices.",
-     "kicker": "Today in AI and education", "headline": "LA schools turn off Google's AI answers.", "accent": ["off"], "color": "coral", "pose": 1},
-    {"line": "Los Angeles Unified quietly disabled AI Overviews for students. And it may even drop Google products altogether.",
-     "kicker": "What happened", "headline": "AI Overviews: disabled.", "accent": ["disabled."], "color": "sky", "pose": 2,
-     "pills": [{"text": "Off on student devices", "cue": "disabled"}, {"text": "Google products at risk", "cue": "drop"}]},
-    {"line": "Why? Google reportedly told schools they can't keep its search engine while turning the AI features off.",
-     "kicker": "The catch", "headline": "All or nothing?", "accent": ["nothing?"], "color": "yellow", "pose": 6},
-    {"line": "That raises a big question. Who decides what AI students see: the school, or the tech company?",
-     "kicker": "The big question", "headline": "Who controls AI in school?", "accent": ["controls"], "color": "lilac", "pose": 4},
-    {"line": "For teachers, the takeaway is simple. Know which AI tools are inside your classroom tech, and teach students to question AI answers.",
-     "kicker": "For teachers", "headline": "Know your tools. Teach students to question.", "accent": ["question."], "color": "mint", "pose": 3,
-     "pills": [{"text": "Audit your classroom tech", "cue": "know which"}, {"text": "Question every AI answer", "cue": "question"}],
-     "pose_changes": [{"cue": "teach students", "pose": 8}]}
+    {
+      "line": "The nation's second-largest school district just switched off Google's AI search answers on student devices.",
+      "kicker": "Today in AI and education",
+      "headline": "LA schools turn off Google's AI answers.",
+      "accent": [
+        "off"
+      ],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Los Angeles Unified quietly disabled AI Overviews for students. And it may even drop Google products altogether.",
+      "kicker": "What happened",
+      "headline": "AI Overviews: disabled.",
+      "accent": [
+        "disabled."
+      ],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {
+          "text": "Off on student devices",
+          "cue": "disabled"
+        },
+        {
+          "text": "Google products at risk",
+          "cue": "drop"
+        }
+      ]
+    },
+    {
+      "line": "Why? Google reportedly told schools they can't keep its search engine while turning the AI features off.",
+      "kicker": "The catch",
+      "headline": "All or nothing?",
+      "accent": [
+        "nothing?"
+      ],
+      "color": "yellow",
+      "pose": 6
+    },
+    {
+      "line": "That raises a big question. Who decides what AI students see: the school, or the tech company?",
+      "kicker": "The big question",
+      "headline": "Who controls AI in school?",
+      "accent": [
+        "controls"
+      ],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "For teachers, the takeaway is simple. Know which AI tools are inside your classroom tech, and teach students to question AI answers.",
+      "kicker": "For teachers",
+      "headline": "Know your tools. Teach students to question.",
+      "accent": [
+        "question."
+      ],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {
+          "text": "Audit your classroom tech",
+          "cue": "know which"
+        },
+        {
+          "text": "Question every AI answer",
+          "cue": "question"
+        }
+      ],
+      "pose_changes": [
+        {
+          "cue": "teach students",
+          "pose": 24
+        }
+      ]
+    }
   ]
 }

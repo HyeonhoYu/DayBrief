@@ -44,22 +44,74 @@ Rendering takes about 2 to 3 minutes. The script prints a JSON line with the len
 
 ## Pose catalog (`poses/poseNN.png`)
 
+59 poses of the same avatar, all standing. Pick the pose that matches what the narration says in
+that scene; avoid using the same pose twice in one video. Poses listed in `poses/eyes.json` blink.
+
 | # | Pose | Good for |
 |---|------|----------|
-| 1 | Worried, hand on head, crouching | the hook, a problem, a surprising or alarming fact |
 | 2 | Arms crossed in an X, frowning | a ban, "no", something blocked or refused |
 | 3 | Smiling with notebook and pencil | a plan, redesign, practical tips |
-| 4 | Kneeling, fitting puzzle pieces | basics, how something works, a big question |
+| 4 | Kneeling, fitting puzzle pieces | basics, how something works, putting pieces together |
 | 5 | Eyes closed, hand on head, holding books | stress, overload, burnout |
 | 6 | Holding a stopwatch, palm up | time, deadlines, "here's the catch" |
 | 7 | Looking through a telescope with a blueprint | research, the future, looking ahead |
-| 8 | Pointing up next to a light bulb | an idea, a solution, a teacher takeaway |
-| 9 | Pointing at a goal checklist | goals, steps, a checklist for students |
+| 8 | Pointing up next to a light bulb | an idea, a solution |
+| 9 | Pointing at a goal checklist | goals, steps, a checklist |
 | 10 | Hand on heart holding a diploma | values, integrity, a sincere closing |
+| 11 | Explaining, palm open to the side | explaining facts, "here's what happened" |
+| 12 | Index finger raised | making a key point |
+| 13 | Hand on chin, looking up | thinking it through, a question to consider |
+| 14 | Hands by face, mouth open | surprising or shocking news |
+| 15 | Thumbs up | good news, a recommendation |
+| 16 | Holding a laptop, pointing at it | software, online tools, a new app or feature |
+| 17 | Looking at a phone, worried | phones, social media, screen time, a worrying update |
+| 18 | Holding a big question mark | an open question, confusion, uncertainty |
+| 19 | Pointing at a flip-chart whiteboard | teaching, classroom practice, a lesson idea |
+| 20 | Waving | hello or goodbye |
+| 21 | Clapping | praise, a success story |
+| 22 | Shrugging, palms up | nobody knows yet, mixed results |
+| 23 | Presenting with both hands to the side | introducing a new tool, program or report |
+| 24 | Pointing down | "follow for more", the closing call to action |
+| 25 | Megaphone | an announcement, a launch, new policy |
+| 26 | Holding a balance scale | pros and cons, fairness, regulation, law |
+| 27 | Reading a book | research, literacy, reading, study findings |
+| 28 | Magnifying glass over one eye | fact-checking, investigating, looking closer |
+| 29 | Holding a tablet with a robot face | an AI tool, chatbot or assistant |
+| 30 | Hand raised with fingers spread | listing points, counting, "a few things" |
+| 31 | Arms open wide, smiling | welcome, the opening hook, "big news" |
+| 32 | Arms folded, one eyebrow raised | skepticism, a claim to doubt |
+| 33 | Palm out like a stop sign | a warning, risk, "wait" |
+| 34 | Pointing at the viewer | "you", teachers, a call to action |
+| 35 | Hand cupped to ear | listening, feedback, student voice |
+| 36 | Finger on lips, "shh" | privacy, data, secrets |
+| 37 | Grading papers with a red pen | grading, assessment, homework, teacher workload |
+| 38 | Holding a calendar with a date circled | dates, deadlines, when a rule takes effect |
+| 39 | Fist raised, cheering | a win, celebration |
+| 40 | Hands on hips, confident | confidence, leadership, "we've got this" |
+| 41 | Holding a newspaper | "today's news", the opening scene |
+| 42 | Pointing up toward the headline | drawing attention to the on-screen text |
+| 43 | Holding a coffee mug | a relaxed or morning take, quick update |
+| 44 | Hand raised like a student | students asking, questions from class |
+| 45 | Holding a globe | global or international news |
+| 46 | Holding a graduation cap | higher education, universities, graduates |
+| 47 | Holding a padlock, cautious | security, hacks, data breaches |
+| 48 | Holding out a microphone | interviews, surveys, what people say |
+| 49 | Shoulders slumped, disappointed | bad news, setbacks |
+| 50 | Laughing, eyes closed | something funny or lighthearted |
+| 51 | Card with a green check | a fact, "true", what works |
+| 52 | Card with a red X | a myth, "false", what doesn't work |
+| 53 | Pointing at a rising bar chart | data, statistics, survey results, growth |
+| 54 | Facepalm, eyes closed | a mistake, a fail, embarrassment |
+| 55 | Tugging collar, awkward smile | awkward or uncomfortable situations |
+| 56 | Offering a handshake | partnerships, deals, collaboration |
+| 57 | Slight bow, hand on chest, eyes closed | thanks, gratitude |
+| 58 | Fingers crossed | hope, waiting for results |
+| 59 | Walking toward the viewer | moving forward, next steps, progress |
+| 60 | Holding a trophy | awards, achievements, top results |
 
 ## Daily script structure
 
-1. Hook: the news in one punchy sentence (pose 1 or another attention pose).
+1. Hook: the news in one punchy sentence (an attention pose such as 41, 31, 14 or 25).
 2. What happened: the key facts from the story.
 3. Why it matters or the catch.
 4. The question it raises for schools.

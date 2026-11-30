@@ -115,16 +115,15 @@ def wipe(im, t, color):
     ImageDraw.Draw(im).rectangle((0, y0, W, y0 + h), fill=color)
 
 # ---------------- avatar poses ----------------
-POSE_FILES = {k: os.path.join(HERE, "poses", f"pose{k:02d}.png") for k in range(1, 11)}
-PEYES = {  # eye boxes (x, y, w, h) in pose-image pixels; poses 1, 5 and 7 have no blink
-    2: [(66.2, 99.4, 26, 15), (113.8, 99.4, 26, 15)], 3: [(90.8, 96.6, 25, 19), (138.4, 96.6, 25, 19)],
-    4: [(111, 121.8, 21, 21), (155.8, 113.4, 21, 21)], 6: [(170.2, 96.6, 25, 19), (219.2, 96.6, 25, 19)],
-    8: [(139, 92.4, 24, 20), (188, 95.2, 24, 20)], 9: [(80.4, 96.6, 25, 19), (126.6, 96.6, 25, 19)],
-    10: [(88.8, 96.6, 25, 19), (132.2, 96.6, 25, 19)],
-}
+import glob as _glob
+POSE_FILES = {int(os.path.basename(p)[4:6]): p for p in _glob.glob(os.path.join(HERE, "poses", "pose??.png"))}
+# eye boxes (x, y, w, h) in pose-image pixels; poses without an entry do not blink
+PEYES = {int(k): v for k, v in json.load(open(os.path.join(HERE, "poses", "eyes.json"))).items()}
 PH = 1060
 _pimg = {}
 def pose_img(k):
+    if k not in POSE_FILES:
+        print(f"WARNING: pose {k} does not exist, using pose 11"); k = 11
     if k not in _pimg: _pimg[k] = Image.open(POSE_FILES[k]).convert("RGBA")
     return _pimg[k]
 
