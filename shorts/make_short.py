@@ -424,7 +424,7 @@ def main(spec_path, out_path):
             lf = font(BLACK, 54); lw = lf.getlength(th["label"]) + 60
             dd.rounded_rectangle((110, y + 20, 110 + lw, y + 110), 45, fill=tcol); dd.text((140, y + 32), th["label"], font=lf, fill=INK)
         tim.convert("RGB").resize((1280, 720), Image.LANCZOS).save(os.path.splitext(out_path)[0] + "_thumb.jpg", quality=90)
-    print(json.dumps({"out": out_path, "seconds": round(TOTAL, 1), "speed": speed, "bytes": os.path.getsize(out_path)}))
+    print(json.dumps({"out": out_path, "seconds": round(TOTAL, 1), "speed": speed, "bytes": os.path.getsize(out_path), "scene_starts": [round(x, 1) for x in OFFS]}))
 
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])
