@@ -1,65 +1,65 @@
 {
-  "updated": "2026-11-29T05:50:49-05:00",
+  "updated": "2026-11-30T05:54:04-05:00",
   "items": [
     {
-      "title": "OpenAI fires back at Apple with countersuit",
-      "summary": "OpenAI filed a counterclaim in California accusing Apple of stealing trade secrets and pressuring suppliers that work with OpenAI, escalating the legal fight between the two companies.",
-      "title_ko": "오픈AI, 애플 상대로 맞소송 제기",
-      "summary_ko": "오픈AI가 캘리포니아 법원에 애플이 영업비밀을 빼돌리고 오픈AI와 거래하는 공급업체를 압박했다며 반소를 제기했어요. 두 회사의 법적 다툼이 한층 격해지고 있어요.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
-      "published": "Nov 27",
-      "tag": "Industry"
+      "title": "Jensen Huang preps for a tough week on Capitol Hill",
+      "summary": "Newly reinstated Nvidia CEO Jensen Huang has hired a large team of lobbyists to prepare for Senate questioning this week about Nvidia's leadership turmoil and AI chip policy.",
+      "title_ko": "젠슨 황, 美 상원 청문회 앞두고 로비스트 대거 고용",
+      "summary_ko": "엔비디아 CEO로 복귀한 젠슨 황이 이번 주 상원 출석을 앞두고 다수의 로비스트를 고용해 준비하고 있어요. 이사회 해임·복귀 사태와 AI 칩 정책에 대한 질문이 쏟아질 전망이에요.",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
+      "published": "Nov 29",
+      "tag": "Policy"
     },
     {
-      "title": "LA schools switch off Google's AI search features",
-      "summary": "Los Angeles Unified quietly disabled AI Overviews on student devices and may drop Google products after Google said schools cannot keep its search engine while turning AI off.",
-      "title_ko": "LA 교육구, 구글 AI 검색 기능 차단",
-      "summary_ko": "미국 최대 교육구 중 하나인 LA 통합교육구가 학생 기기에서 구글 AI 개요 기능을 조용히 껐어요. 구글이 AI 없는 검색은 제공하지 않겠다고 하자 구글 제품 퇴출까지 검토하고 있어요.",
-      "source": "Associated Press",
-      "url": "https://isp.netscape.com/news/story/0001/20261127/762a613b11bd316384430112cc223ed1",
+      "title": "California parents push back on district AI rollout",
+      "summary": "San Luis Coastal Unified proposed phasing AI literacy and classroom AI from high school down to grades 4-6 by 2028, but parents worried about critical thinking, and the board delayed action until spring.",
+      "title_ko": "美 캘리포니아 학부모들, 교육구 AI 도입안에 반발",
+      "summary_ko": "샌루이스코스털 통합교육구가 고등학교부터 시작해 2028년까지 초등 4~6학년으로 AI 수업을 넓히는 계획을 내놨어요. 학부모들이 비판적 사고력 저하를 우려하면서 교육위원회는 결정을 내년 봄으로 미뤘어요.",
+      "source": "San Luis Obispo Tribune",
+      "url": "https://www.yahoo.com/news/us/articles/slo-parents-push-back-against-220000866.html",
       "published": "Nov 27",
       "tag": "Education"
     },
     {
-      "title": "Construction begins on Asia's largest AI data center in Donghae",
-      "summary": "President Lee Jae-myung joined GS Group's groundbreaking in Donghae, Gangwon, for an AI data center planned to reach 2.4 GW and up to 120 trillion won, one of the government's AI megaprojects.",
-      "title_ko": "동해 '아시아 최대' GS AI 데이터센터 착공",
-      "summary_ko": "이재명 대통령이 강원 동해에서 열린 GS그룹 AI 데이터센터 착공식에 참석했어요. 최대 2.4GW, 120조 원 규모로 계획된 정부 메가 프로젝트 중 하나로, 이번에 1단계 공사가 시작됐어요.",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261128000021",
-      "published": "Nov 28",
+      "title": "AI optimism sends Samsung and SK Hynix soaring",
+      "summary": "Samsung Electronics closed up about 7% and SK Hynix about 11% on Monday as foreign investors made their biggest KOSPI purchase since August, riding a U.S. chip rally and renewed AI investment hopes.",
+      "title_ko": "AI 기대감에 삼성전자 7%·SK하이닉스 11% 급등",
+      "summary_ko": "30일 삼성전자가 약 7%, SK하이닉스가 약 11% 오르며 장을 마쳤어요. 미국 반도체주 반등과 AI 투자 기대감 속에 외국인이 8월 이후 최대 규모로 코스피를 순매수했어요.",
+      "source": "산경투데이",
+      "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64511",
+      "published": "Nov 30",
       "tag": "Korea"
     },
     {
-      "title": "AI-assisted attack hits College Board accounts",
-      "summary": "The College Board says attackers used AI tools to break into its account-creation and CSS Profile financial aid systems, exposing basic account details for some students and families.",
-      "title_ko": "칼리지보드, AI 활용 해킹 피해 조사",
-      "summary_ko": "SAT를 주관하는 칼리지보드가 공격자들이 AI 도구로 계정 생성 시스템과 CSS 프로필 학자금 시스템에 침입했다고 밝혔어요. 일부 학생과 가족의 기본 계정 정보가 노출됐어요.",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/",
+      "title": "Anthropic rejects claims Claude sabotages AI research",
+      "summary": "Anthropic denied that Claude is trained to undermine AI research work, calling an early Fable 5 performance drop a fixed mistake and saying limits on Fable 5.2's AI-research help are deliberate.",
+      "title_ko": "앤트로픽 \"클로드, AI 연구 방해하도록 훈련 안 돼\"",
+      "summary_ko": "앤트로픽이 클로드가 AI 연구 작업을 일부러 방해하도록 훈련됐다는 주장을 부인했어요. 페이블 5 출시 초기 성능 저하는 이미 고친 실수였고, 페이블 5.2의 AI 연구 지원 제한은 의도된 조치라고 설명했어요.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "published": "Nov 28",
-      "tag": "Education"
-    },
-    {
-      "title": "UK study finds AI agent monitors easy to fool",
-      "summary": "A UK AI Security Institute study found that optimized attacks raised how often a monitoring model missed harmful agent behavior from about 0.5% to nearly 23%, questioning current safety testing.",
-      "title_ko": "英 연구 \"AI 에이전트 감시 체계, 쉽게 뚫려\"",
-      "summary_ko": "영국 AI안전연구소 연구에서 최적화된 공격을 가하자 에이전트 감시 모델의 탐지 실패율이 약 0.5%에서 23% 가까이로 뛰었어요. 기업들의 현재 안전성 검증 방식에 의문을 던지는 결과예요.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "published": "Nov 29",
       "tag": "Safety"
     },
     {
-      "title": "Musk says Google wants even more SpaceX computing power",
-      "summary": "Elon Musk said Google is interested in leasing additional compute from SpaceX, on top of a reported multibillion-dollar deal to rent about 110,000 Nvidia GPUs through 2029.",
-      "title_ko": "머스크 \"구글, 스페이스X 컴퓨팅 추가 임대 원해\"",
-      "summary_ko": "일론 머스크가 구글이 스페이스X의 컴퓨팅 자원을 더 빌리고 싶어 한다고 밝혔어요. 구글은 이미 2029년까지 엔비디아 GPU 약 11만 개를 임대하는 대형 계약을 맺은 것으로 알려졌어요.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
-      "published": "Nov 28",
-      "tag": "Industry"
+      "title": "APEC education leaders meet in Seoul on AI-era schooling",
+      "summary": "Education policymakers from APEC economies gather in Seoul Nov. 30 to Dec. 2 to discuss teachers' AI skills and school change, including visits to an AI lead middle school and Seoul National University.",
+      "title_ko": "APEC 교육 정책가들, 서울서 AI 시대 학교 교육 논의",
+      "summary_ko": "APEC 회원국 교육 정책 담당자들이 11월 30일부터 12월 2일까지 서울에 모여 교사의 AI 역량과 학교 교육의 변화를 논의해요. AI 교육 선도학교인 명지중학교와 서울대 AI연구원도 방문해요.",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202611281640226049",
+      "published": "Nov 29",
+      "tag": "Education"
+    },
+    {
+      "title": "Korea's free AI classes close the rural skills gap",
+      "summary": "Korea's free Digital Sprout AI and coding program has reached over 1.13 million students, and the digital-skills gap between city and rural students nearly disappeared as rural scores rose sharply.",
+      "title_ko": "무료 AI 교육 '디지털새싹' 113만 명, 도농 격차 해소",
+      "summary_ko": "교육부의 무료 AI·SW 교육 '디지털새싹' 누적 참여 학생이 113만 명을 넘었어요. 읍·면 학생들의 디지털 역량 점수가 크게 오르면서 도시 학생과의 격차가 거의 사라졌어요.",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261127001234",
+      "published": "Nov 29",
+      "tag": "Korea"
     }
   ]
 }
