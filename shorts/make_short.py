@@ -1,4 +1,7 @@
-"""Render a 1080x1920 YouTube Short with Henry's pose avatar from a JSON spec.
+"""Render a YouTube video with Henry's pose avatar from a JSON spec.
+
+"format": "portrait" (default) makes a 1080x1920 Short; "landscape" makes a 1920x1080 video
+and also writes a 1280x720 thumbnail next to the output (out_thumb.jpg).
 
 Usage:  python3 make_short.py spec.json out.mp4
 See README.md for the spec format and the pose catalog.
@@ -10,6 +13,15 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS = 1080, 1920, 30
 X0, X1 = 90, 950; CW = X1 - X0
+LAYOUTS = {
+    "portrait": dict(W=1080, H=1920, X0=90, X1=950, TOPY=300, SERIES_Y=150, BAR_Y=216, AV_CX=540, AV_FEET=1882, PH=1060,
+                     GLOW=(40, 980), SHADOW_W=300, CAP_X=520, CAP_Y=1560, CAP_W=820, CREDIT=(90, 1780),
+                     BLOB1=(560, 520), BLOB2=(300, 1450), HSIZE=(92, 84)),
+    "landscape": dict(W=1920, H=1080, X0=110, X1=1140, TOPY=210, SERIES_Y=60, BAR_Y=118, AV_CX=1500, AV_FEET=1060, PH=900,
+                      GLOW=(1000, 260), SHADOW_W=260, CAP_X=625, CAP_Y=940, CAP_W=1000, CREDIT=(110, 1030),
+                      BLOB1=(1450, 380), BLOB2=(420, 820), HSIZE=(104, 92)),
+}
+L = LAYOUTS["portrait"]
 
 # ---------------- fonts ----------------
 FONT_DIRS = ["/usr/share/fonts/opentype/inter/", "/usr/share/fonts/truetype/inter/"]
@@ -84,11 +96,18 @@ def pill(label, color, size=40):
     return im
 
 # ---------------- background ----------------
-BASE = Image.new("RGB", (W, H), INK); _g = ImageDraw.Draw(BASE)
-for y in range(H):
-    k = y / H; _g.line([(0, y), (W, y)], fill=(int(14 + 8 * k), int(22 + 6 * k), int(40 + 18 * k)))
-for gx in range(0, W, 90): _g.line([(gx, 0), (gx, H)], fill=(24, 34, 56))
-for gy in range(0, H, 90): _g.line([(0, gy), (W, gy)], fill=(24, 34, 56))
+BASE = None; PARTS = []
+def use_layout(fmt):
+    global L, W, H, X0, X1, CW, PH, BASE, PARTS, _glow
+    L = LAYOUTS[fmt]; W, H, X0, X1, PH = L["W"], L["H"], L["X0"], L["X1"], L["PH"]; CW = X1 - X0
+    BASE = Image.new("RGB", (W, H), INK); g = ImageDraw.Draw(BASE)
+    for y in range(H):
+        k = y / H; g.line([(0, y), (W, y)], fill=(int(14 + 8 * k), int(22 + 6 * k), int(40 + 18 * k)))
+    for gx in range(0, W, 90): g.line([(gx, 0), (gx, H)], fill=(24, 34, 56))
+    for gy in range(0, H, 90): g.line([(0, gy), (W, gy)], fill=(24, 34, 56))
+    rnd = random.Random(7)
+    PARTS = [(rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(3, 7), rnd.uniform(10, 30), rnd.random() * 6) for _ in range(40)]
+    _glow = None; _scaled.clear()
 _bl = {}
 def blob(c, r):
     if (c, r) not in _bl:
@@ -96,12 +115,11 @@ def blob(c, r):
         ImageDraw.Draw(im).ellipse((120, 120, 120 + 2 * r, 120 + 2 * r), fill=c + (80,))
         _bl[(c, r)] = im.filter(ImageFilter.GaussianBlur(100))
     return _bl[(c, r)]
-random.seed(7)
-PARTS = [(random.uniform(0, W), random.uniform(0, H), random.uniform(3, 7), random.uniform(10, 30), random.random() * 6) for _ in range(40)]
 def background(T, a1, a2):
     im = BASE.copy()
-    b = blob(a1, 400); im.paste(b, (int(560 + 140 * math.sin(T * .45)) - b.width // 2, int(520 + 90 * math.cos(T * .38)) - b.height // 2), b)
-    b = blob(a2, 320); im.paste(b, (int(300 + 110 * math.cos(T * .4)) - b.width // 2, int(1450 + 90 * math.sin(T * .33)) - b.height // 2), b)
+    (bx1, by1), (bx2, by2) = L["BLOB1"], L["BLOB2"]
+    b = blob(a1, 400); im.paste(b, (int(bx1 + 140 * math.sin(T * .45)) - b.width // 2, int(by1 + 90 * math.cos(T * .38)) - b.height // 2), b)
+    b = blob(a2, 320); im.paste(b, (int(bx2 + 110 * math.cos(T * .4)) - b.width // 2, int(by2 + 90 * math.sin(T * .33)) - b.height // 2), b)
     d = ImageDraw.Draw(im)
     for x, y, r, sp, ph in PARTS:
         yy = (y - T * sp) % H; a = 0.5 + 0.5 * math.sin(T * 1.3 + ph)
@@ -120,6 +138,7 @@ POSE_FILES = {int(os.path.basename(p)[4:6]): p for p in _glob.glob(os.path.join(
 # eye boxes (x, y, w, h) in pose-image pixels; poses without an entry do not blink
 PEYES = {int(k): v for k, v in json.load(open(os.path.join(HERE, "poses", "eyes.json"))).items()}
 PH = 1060
+_scaled = {}
 _pimg = {}
 def pose_img(k):
     if k not in POSE_FILES:
@@ -150,7 +169,6 @@ def pose_blinked(k, bl):
     img.paste(patch, (x0, y0), patch)
     return img
 
-_scaled = {}
 def scaled(k, bl):
     key = (k, round(bl, 2) if bl > 0.08 and k in PEYES else 0)
     if key not in _scaled:
@@ -164,9 +182,10 @@ def stage(im):
     if _glow is None:
         g = Image.new("RGBA", (1000, 1000), (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse((150, 150, 850, 850), fill=(255, 214, 150, 70))
         _glow = g.filter(ImageFilter.GaussianBlur(110))
-    im.paste(_glow, (W // 2 - 500, 980), _glow)
-    L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(L).ellipse((W / 2 - 300, 1852, W / 2 + 300, 1912), fill=(0, 0, 0, 110))
-    L = L.filter(ImageFilter.GaussianBlur(18)); im.paste(L, (0, 0), L)
+    im.paste(_glow, L["GLOW"], _glow)
+    cx, fy, sw = L["AV_CX"], L["AV_FEET"], L["SHADOW_W"]
+    sh = Image.new("RGBA", (2 * sw + 80, 140), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((40, 40, 2 * sw + 40, 100), fill=(0, 0, 0, 110))
+    sh = sh.filter(ImageFilter.GaussianBlur(18)); im.paste(sh, (int(cx - sw - 40), int(fy - 70)), sh)
 
 # ---------------- voice ----------------
 KOKORO_DIR = os.path.expanduser("~/.cache/kokoro")
@@ -228,7 +247,9 @@ def music(dur, path):
 # ---------------- main ----------------
 def main(spec_path, out_path):
     spec = json.load(open(spec_path))
-    scenes = spec["scenes"]; assert 3 <= len(scenes) <= 7, "use 3 to 7 scenes"
+    fmt = spec.get("format", "portrait"); use_layout(fmt); land = fmt == "landscape"
+    scenes = spec["scenes"]
+    assert (3 <= len(scenes) <= 40) if land else (3 <= len(scenes) <= 7), "portrait: 3 to 7 scenes; landscape: 3 to 40"
     work = os.path.splitext(out_path)[0] + "_work"; os.makedirs(work, exist_ok=True)
     lines = [s["line"] for s in scenes]
     speed = float(spec.get("speed", 1.1)); voice = spec.get("voice", "am_michael")
@@ -236,9 +257,9 @@ def main(spec_path, out_path):
     while True:
         ND, SR = tts(lines, voice, speed, work)
         total = sum(LEAD + d + TAIL for d in ND) + 0.9
-        if total <= 59.0 or speed >= 1.25: break
+        if land or total <= 59.0 or speed >= 1.25: break
         speed = round(speed + 0.05, 2)
-    if total > 59.5: print(f"WARNING: video is {total:.1f}s; shorten the lines")
+    if not land and total > 59.5: print(f"WARNING: video is {total:.1f}s; shorten the lines")
     n = len(scenes)
     DURS = [LEAD + ND[i] + TAIL + (0.9 if i == n - 1 else 0) for i in range(n)]
     OFFS = []; o = 0
@@ -251,15 +272,21 @@ def main(spec_path, out_path):
         return max(0, LEAD + ND[i] * p / len(s) - 0.15)
 
     # scene graphics
-    TOPY = 300
+    TOPY = L["TOPY"]
     G = []
     for i, s in enumerate(scenes):
         col = COLORS.get(s.get("color", "yellow"), COLORS["yellow"])
-        hsize = s.get("headline_size", 92 if len(s["headline"]) < 40 else 84)
+        hsize = s.get("headline_size", L["HSIZE"][0] if len(s["headline"]) < 40 else L["HSIZE"][1])
         hd = Headline(s["headline"], s.get("accent", []), col, hsize, TOPY + 80)
         psize = 34 if len(s.get("pills", [])) > 3 else 40
         pills = [(pill(p["text"], COLORS.get(p.get("color", ""), col), psize), p.get("cue", "")) for p in s.get("pills", [])]
-        G.append((col, kicker(f"0{i+1}", s.get("kicker", ""), col), hd, pills))
+        num = s.get("number", f"0{i+1}" if not land else "")
+        cr = s.get("credit", "")
+        crimg = None
+        if cr:
+            cfn = font(MED, 30); crimg = Image.new("RGBA", (int(cfn.getlength(cr)) + 10, 46), (0, 0, 0, 0))
+            ImageDraw.Draw(crimg).text((0, 6), cr, font=cfn, fill=MUTED)
+        G.append((col, kicker(num, s.get("kicker", ""), col), hd, pills, crimg))
 
     # pose schedule
     sched = []
@@ -275,7 +302,7 @@ def main(spec_path, out_path):
     for i, line in enumerate(lines):
         words = line.split(); chunks = []; cur = []
         for x in words:
-            if cur and cf.getlength(" ".join(cur + [x])) > 820: chunks.append(" ".join(cur)); cur = []
+            if cur and cf.getlength(" ".join(cur + [x])) > L["CAP_W"]: chunks.append(" ".join(cur)); cur = []
             cur.append(x)
             if x.endswith((".", "?", ",", ":", "!")) and len(cur) >= 2: chunks.append(" ".join(cur)); cur = []
         if cur: chunks.append(" ".join(cur))
@@ -302,7 +329,7 @@ def main(spec_path, out_path):
     def frame(fi):
         T = fi / FPS
         i = max(k for k in range(n) if OFFS[k] <= T + 1e-6); t = T - OFFS[i]; dur = DURS[i]
-        col, kik, hd, pills = G[i]
+        col, kik, hd, pills, crimg = G[i]
         im = background(T, col, COLORS["sky"] if col != COLORS["sky"] else COLORS["mint"])
         # avatar
         cur = [k for t0, k in sched if t0 <= T + 1e-6]; k = cur[-1]
@@ -317,17 +344,22 @@ def main(spec_path, out_path):
             img = scaled(kk, bl); w, h = int(img.width * sc), int(img.height * sc * breathe)
             if (w, h) != img.size: img = img.resize((w, h), Image.BICUBIC)
             if alpha < 0.999: img = img.copy(); img.putalpha(img.getchannel("A").point(lambda v: int(v * alpha)))
-            im.paste(img, (int(W / 2 - w / 2 + sway), int(1882 - h)), img)
+            im.paste(img, (int(L["AV_CX"] - w / 2 + sway), int(L["AV_FEET"] - h)), img)
         if prev is not None and p < 1: draw(prev, 1 - p, 1.0 - 0.04 * p)
         draw(k, p if prev is not None else eout(prog(T, 0, 0.4)), 0.9 + 0.1 * eback(prog(T, t0, 0.45)))
         # chrome
         d = ImageDraw.Draw(im)
-        d.text((X0, 150), series, font=font(BOLD, 34), fill=MUTED)
-        gap = 12; sw = (CW - gap * (n - 1)) / n
-        for q in range(n):
-            x = X0 + q * (sw + gap); d.rounded_rectangle((x, 216, x + sw, 226), 5, fill=(45, 60, 88))
-            fl = 1 if q < i else (cl(t / dur) if q == i else 0)
-            if fl > 0: d.rounded_rectangle((x, 216, x + max(10, sw * fl), 226), 5, fill=COLORS["yellow"])
+        d.text((X0, L["SERIES_Y"]), series, font=font(BOLD, 34), fill=MUTED)
+        by = L["BAR_Y"]
+        if land:
+            d.rounded_rectangle((X0, by, X1, by + 10), 5, fill=(45, 60, 88))
+            d.rounded_rectangle((X0, by, X0 + max(10, CW * cl(T / TOTAL)), by + 10), 5, fill=COLORS["yellow"])
+        else:
+            gap = 12; sw = (CW - gap * (n - 1)) / n
+            for q in range(n):
+                x = X0 + q * (sw + gap); d.rounded_rectangle((x, by, x + sw, by + 10), 5, fill=(45, 60, 88))
+                fl = 1 if q < i else (cl(t / dur) if q == i else 0)
+                if fl > 0: d.rounded_rectangle((x, by, x + max(10, sw * fl), by + 10), 5, fill=COLORS["yellow"])
         ex = 1 - eout((t - (dur - 0.3)) / 0.3) if t > dur - 0.3 else 1
         put_tl(im, kik, X0, TOPY, eout(prog(t, 0.05)) * ex)
         hd.draw(im, t, 0.15, alpha=ex)
@@ -339,16 +371,18 @@ def main(spec_path, out_path):
             x += img.width + 14
         for c0, c1, c in caps:
             if c0 <= T < c1 + 0.05:
-                ci = cap_img(c); pc = eout(prog(T, c0, 0.15)); put(im, ci, W / 2 - 20, 1560, 0.85 + 0.15 * pc, pc); break
-        if credit_img is not None and i == n - 1:
-            put_tl(im, credit_img, X0, 1780, eout(prog(t, 0.5)))
+                ci = cap_img(c); pc = eout(prog(T, c0, 0.15)); put(im, ci, L["CAP_X"], L["CAP_Y"], 0.85 + 0.15 * pc, pc); break
+        if crimg is not None:
+            put_tl(im, crimg, L["CREDIT"][0], L["CREDIT"][1] - (40 if land else 0), eout(prog(t, 0.5)) * ex)
+        elif credit_img is not None and i == n - 1:
+            put_tl(im, credit_img, L["CREDIT"][0], L["CREDIT"][1] - (40 if land else 0), eout(prog(t, 0.5)))
         if t < 0.45 and i > 0: wipe(im, t, col)
         return im
 
     nfr = int(round(TOTAL * FPS))
     vid = os.path.join(work, "video.mp4"); tmp = vid + ".tmp.mp4"
     pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                           "-i", "-", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+                           "-i", "-", "-c:v", "libx264", "-crf", "23" if land else "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     for fi in range(nfr):
         pr.stdin.write(frame(fi).convert("RGB").tobytes())
         if fi % 300 == 0: print(f"frame {fi}/{nfr}", flush=True)
@@ -367,6 +401,29 @@ def main(spec_path, out_path):
             "[duck][v2]amix=inputs=2:normalize=0,alimiter=limit=0.9[a]"]
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid] + inp + ["-i", mus, "-filter_complex", ";".join(flt),
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{TOTAL:.2f}", out_path], check=True)
+    if land and spec.get("thumbnail"):
+        th = spec["thumbnail"]; tim = background(3.0, COLORS.get(th.get("color", "yellow")), COLORS["sky"])
+        stage(tim)
+        img = scaled(int(th.get("pose", 41)), 0); sc = 1.12; img = img.resize((int(img.width * sc), int(img.height * sc)), Image.LANCZOS)
+        tim.paste(img, (int(L["AV_CX"] - img.width / 2), int(L["AV_FEET"] + 40 - img.height)), img)
+        tcol = COLORS.get(th.get("color", "yellow")); acc = {a.lower() for a in th.get("accent", [])}
+        f = font(BLACK, 150); lines = []; cur = ""
+        for w in th["title"].split():
+            tt = (cur + " " + w).strip()
+            if f.getlength(tt) <= 1050: cur = tt
+            else: lines.append(cur); cur = w
+        lines.append(cur)
+        dd = ImageDraw.Draw(tim); y = 540 - len(lines) * 160 // 2
+        for ln in lines:
+            x = 110
+            for w in ln.split():
+                c = tcol if w.lower().strip(".,?!:") in acc else TEXT
+                dd.text((x, y), w, font=f, fill=c, stroke_width=6, stroke_fill=(10, 14, 26)); x += f.getlength(w + " ")
+            y += 160
+        if th.get("label"):
+            lf = font(BLACK, 54); lw = lf.getlength(th["label"]) + 60
+            dd.rounded_rectangle((110, y + 20, 110 + lw, y + 110), 45, fill=tcol); dd.text((140, y + 32), th["label"], font=lf, fill=INK)
+        tim.convert("RGB").resize((1280, 720), Image.LANCZOS).save(os.path.splitext(out_path)[0] + "_thumb.jpg", quality=90)
     print(json.dumps({"out": out_path, "seconds": round(TOTAL, 1), "speed": speed, "bytes": os.path.getsize(out_path)}))
 
 if __name__ == "__main__":

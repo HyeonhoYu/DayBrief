@@ -119,3 +119,16 @@ that scene; avoid using the same pose twice in one video. Poses listed in `poses
 
 Write every line in your own words. No quotations from the article, no invented facts:
 use only what the news item and its source page say.
+
+## Weekly 16:9 video ("This Week in AI and Education")
+
+Set `"format": "landscape"` to render a 1920x1080 video. Differences from the Short:
+
+- 12 to 25 scenes, about 4 to 6 minutes (550 to 800 narration words). There is no length cap.
+- Per-scene `"number"` (for example "STORY 2") replaces the 01, 02 counter, and per-scene
+  `"credit"` (for example "Source: Associated Press") shows that story's source at the bottom left.
+- Add a `"thumbnail"` object to also write `<out>_thumb.jpg` (1280x720):
+  `{"title": "4 to 6 words", "accent": ["word"], "color": "yellow", "pose": 41, "label": "WEEK OF DEC 5"}`.
+- Structure: a welcome scene, then 2 to 4 scenes per story (what happened, why it matters, what
+  teachers can do), then a closing scene with the week's big takeaway and pose 20 (waving) or 24.
+- See `weekly_example_spec.json`. Rendering takes about 1 minute per minute of video.

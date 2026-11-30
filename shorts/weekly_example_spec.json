@@ -1,0 +1,20 @@
+{
+  "format": "landscape",
+  "series": "THIS WEEK IN AI AND EDUCATION",
+  "voice": "am_michael",
+  "thumbnail": {"title": "AI in Schools This Week", "accent": ["AI"], "color": "yellow", "pose": 41, "label": "WEEK OF NOV 29"},
+  "scenes": [
+    {"line": "Welcome to This Week in AI and Education. Here are the stories teachers should know about.",
+     "kicker": "Week of November 29", "headline": "Your weekly AI and education roundup.", "accent": ["roundup."], "color": "yellow", "pose": 31},
+    {"line": "First up: the nation's second-largest school district switched off Google's AI search answers on student devices.",
+     "number": "STORY 1", "kicker": "LA schools", "headline": "LA schools turn off Google's AI answers.", "accent": ["off"], "color": "coral", "pose": 41, "credit": "Source: Associated Press"},
+    {"line": "Google reportedly said schools can't keep its search engine while turning the AI off. So the district may drop Google products altogether.",
+     "number": "STORY 1", "kicker": "The catch", "headline": "All or nothing?", "accent": ["nothing?"], "color": "coral", "pose": 22,
+     "pills": [{"text": "AI Overviews disabled", "cue": "turning"}, {"text": "Google products at risk", "cue": "drop"}], "credit": "Source: Associated Press"},
+    {"line": "Next: the College Board says attackers used AI tools to break into its account systems, exposing basic details for some families.",
+     "number": "STORY 2", "kicker": "College Board", "headline": "AI-assisted attack hits student accounts.", "accent": ["attack"], "color": "sky", "pose": 47, "credit": "Source: The Washington Post"},
+    {"line": "That's the week. Know your tools, protect student data, and teach students to question AI. See you next week.",
+     "kicker": "The takeaway", "headline": "Know your tools. Protect student data.", "accent": ["protect"], "color": "mint", "pose": 34,
+     "pose_changes": [{"cue": "see you", "pose": 20}]}
+  ]
+}
