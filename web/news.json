@@ -1,64 +1,74 @@
 {
-  "updated": "2026-11-30T05:54:04-05:00",
+  "updated": "2026-12-01T05:51:51-05:00",
   "items": [
     {
-      "title": "Jensen Huang preps for a tough week on Capitol Hill",
-      "summary": "Newly reinstated Nvidia CEO Jensen Huang has hired a large team of lobbyists to prepare for Senate questioning this week about Nvidia's leadership turmoil and AI chip policy.",
-      "title_ko": "젠슨 황, 美 상원 청문회 앞두고 로비스트 대거 고용",
-      "summary_ko": "엔비디아 CEO로 복귀한 젠슨 황이 이번 주 상원 출석을 앞두고 다수의 로비스트를 고용해 준비하고 있어요. 이사회 해임·복귀 사태와 AI 칩 정책에 대한 질문이 쏟아질 전망이에요.",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
-      "published": "Nov 29",
-      "tag": "Policy"
-    },
-    {
-      "title": "California parents push back on district AI rollout",
-      "summary": "San Luis Coastal Unified proposed phasing AI literacy and classroom AI from high school down to grades 4-6 by 2028, but parents worried about critical thinking, and the board delayed action until spring.",
-      "title_ko": "美 캘리포니아 학부모들, 교육구 AI 도입안에 반발",
-      "summary_ko": "샌루이스코스털 통합교육구가 고등학교부터 시작해 2028년까지 초등 4~6학년으로 AI 수업을 넓히는 계획을 내놨어요. 학부모들이 비판적 사고력 저하를 우려하면서 교육위원회는 결정을 내년 봄으로 미뤘어요.",
-      "source": "San Luis Obispo Tribune",
-      "url": "https://www.yahoo.com/news/us/articles/slo-parents-push-back-against-220000866.html",
-      "published": "Nov 27",
-      "tag": "Education"
-    },
-    {
-      "title": "AI optimism sends Samsung and SK Hynix soaring",
-      "summary": "Samsung Electronics closed up about 7% and SK Hynix about 11% on Monday as foreign investors made their biggest KOSPI purchase since August, riding a U.S. chip rally and renewed AI investment hopes.",
-      "title_ko": "AI 기대감에 삼성전자 7%·SK하이닉스 11% 급등",
-      "summary_ko": "30일 삼성전자가 약 7%, SK하이닉스가 약 11% 오르며 장을 마쳤어요. 미국 반도체주 반등과 AI 투자 기대감 속에 외국인이 8월 이후 최대 규모로 코스피를 순매수했어요.",
-      "source": "산경투데이",
-      "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64511",
+      "title": "Amodei asks Congress for a waiting period on self-improving AI",
+      "summary": "Anthropic's CEO proposed a required 60-90 day pause before AI can help build its successor models. Anthropic says it already follows a 14-day version and pushed its next training run to January.",
+      "title_ko": "아모데이, AI 자기개선 전 '대기 기간' 법제화 제안",
+      "summary_ko": "앤트로픽 CEO가 AI가 차세대 모델 개발을 돕기 전에 60~90일의 대기 기간을 의무화하자고 의회에 제안했어요. 앤트로픽은 이미 자체적으로 14일 대기를 지키고 있으며 다음 학습 시작을 내년 1월로 미뤘다고 밝혔어요.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay",
       "published": "Nov 30",
-      "tag": "Korea"
-    },
-    {
-      "title": "Anthropic rejects claims Claude sabotages AI research",
-      "summary": "Anthropic denied that Claude is trained to undermine AI research work, calling an early Fable 5 performance drop a fixed mistake and saying limits on Fable 5.2's AI-research help are deliberate.",
-      "title_ko": "앤트로픽 \"클로드, AI 연구 방해하도록 훈련 안 돼\"",
-      "summary_ko": "앤트로픽이 클로드가 AI 연구 작업을 일부러 방해하도록 훈련됐다는 주장을 부인했어요. 페이블 5 출시 초기 성능 저하는 이미 고친 실수였고, 페이블 5.2의 AI 연구 지원 제한은 의도된 조치라고 설명했어요.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "published": "Nov 28",
       "tag": "Safety"
     },
     {
-      "title": "APEC education leaders meet in Seoul on AI-era schooling",
-      "summary": "Education policymakers from APEC economies gather in Seoul Nov. 30 to Dec. 2 to discuss teachers' AI skills and school change, including visits to an AI lead middle school and Seoul National University.",
-      "title_ko": "APEC 교육 정책가들, 서울서 AI 시대 학교 교육 논의",
-      "summary_ko": "APEC 회원국 교육 정책 담당자들이 11월 30일부터 12월 2일까지 서울에 모여 교사의 AI 역량과 학교 교육의 변화를 논의해요. AI 교육 선도학교인 명지중학교와 서울대 AI연구원도 방문해요.",
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202611281640226049",
-      "published": "Nov 29",
+      "title": "New York teachers say classrooms have too much tech",
+      "summary": "In a survey of 105 New York educators, nearly 60% said their schools use too much technology, and many reported AI cheating or overreliance while lacking clear guidance on AI tools.",
+      "title_ko": "뉴욕 교사들 \"교실에 기술 너무 많아\"",
+      "summary_ko": "뉴욕 교육자 105명을 조사한 결과 약 60%가 학교에서 기술을 지나치게 많이 쓴다고 답했어요. 많은 교사가 학생들의 AI 부정행위나 과의존을 경험했지만, AI 활용 지침은 부족하다고 느끼고 있어요.",
+      "source": "New York Focus",
+      "url": "https://nysfocus.com/2026/12/01/new-york-teachers-ai-screens-survey",
+      "published": "Dec 1",
       "tag": "Education"
     },
     {
-      "title": "Korea's free AI classes close the rural skills gap",
-      "summary": "Korea's free Digital Sprout AI and coding program has reached over 1.13 million students, and the digital-skills gap between city and rural students nearly disappeared as rural scores rose sharply.",
-      "title_ko": "무료 AI 교육 '디지털새싹' 113만 명, 도농 격차 해소",
-      "summary_ko": "교육부의 무료 AI·SW 교육 '디지털새싹' 누적 참여 학생이 113만 명을 넘었어요. 읍·면 학생들의 디지털 역량 점수가 크게 오르면서 도시 학생과의 격차가 거의 사라졌어요.",
-      "source": "뉴스핌",
-      "url": "https://www.newspim.com/news/view/20261127001234",
-      "published": "Nov 29",
+      "title": "Krafton bets 527 billion won on its own AI compute",
+      "summary": "Game maker Krafton approved a 527 billion won AI investment, including a new subsidiary to build and run an AI data center and a large GPU purchase for in-house models.",
+      "title_ko": "크래프톤, AI에 5270억 투자…데이터센터 직접 구축",
+      "summary_ko": "크래프톤 이사회가 5270억 원 규모의 AI 투자를 승인했어요. AI 데이터센터를 짓고 운영할 자회사 '크래프톤 그리드'를 세우고, 자체 AI 모델 개발을 위한 GPU도 대거 사들일 계획이에요.",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612012343i",
+      "published": "Dec 1",
+      "tag": "Korea"
+    },
+    {
+      "title": "Nvidia tightens chip-export compliance ahead of hearings",
+      "summary": "Nvidia announced new compliance and security leadership roles and will require more overseas cloud customers to use chip-tracking software, as its executives prepare for congressional hearings this week.",
+      "title_ko": "엔비디아, 청문회 앞두고 수출통제 준수 체계 강화",
+      "summary_ko": "엔비디아가 준법·보안 책임자 직책을 새로 만들고, 더 많은 해외 클라우드 고객에게 칩 추적 소프트웨어 사용을 의무화하기로 했어요. 이번 주 경영진의 의회 청문회 출석을 앞둔 조치예요.",
+      "source": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "published": "Nov 30",
+      "tag": "Policy"
+    },
+    {
+      "title": "A stricter model policy for AI in schools",
+      "summary": "A Massachusetts policy center released a sample school AI policy that bars student use of generative AI tools unless independent audits show learning gains and safety, privacy and equity protections.",
+      "title_ko": "\"효과 입증 전엔 금지\"…美 학교 AI 표준 정책안 등장",
+      "summary_ko": "미국 매사추세츠의 한 정책 연구소가 학교용 AI 표준 정책안을 내놨어요. 독립 감사를 통해 학습 효과와 안전·개인정보·형평성 기준이 확인되기 전에는 학생의 생성형 AI 사용을 허용하지 않는 내용이에요.",
+      "source": "GBH News",
+      "url": "https://www.wgbh.org/news/local/2026-11-30/new-sample-policy-aims-to-shape-rules-for-ai-use-in-schools",
+      "published": "Nov 30",
+      "tag": "Education"
+    },
+    {
+      "title": "Amazon plans to sell its AI chips beyond AWS",
+      "summary": "Amazon is reportedly preparing to sell Trainium AI systems directly to outside customers, with shipments expected by late 2027, setting up a more direct challenge to Nvidia.",
+      "title_ko": "아마존, 자체 AI 칩 '트레이니엄' 외부 판매 추진",
+      "summary_ko": "아마존이 AI 칩 트레이니엄 시스템을 AWS 밖의 고객에게도 직접 판매할 준비를 하고 있다고 전해졌어요. 2027년 말 출하가 목표로, 엔비디아와 정면 경쟁에 나서는 셈이에요.",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/",
+      "published": "Nov 30",
+      "tag": "Industry"
+    },
+    {
+      "title": "Korea's growth fund to pour 10 trillion won into AI",
+      "summary": "Korea's state-private Public Growth Fund will invest more than 10 trillion won in AI-related sectors next year, after providing over 8 trillion won to AI firms so far this year.",
+      "title_ko": "국민성장펀드, 내년 AI 분야에 10조 원 이상 투자",
+      "summary_ko": "금융위원회는 민관 합동 국민성장펀드가 내년 AI 관련 분야에 10조 원 넘게 투자한다고 밝혔어요. 올해 11월까지 AI 기업에 공급된 투자·금융은 이미 8조 원을 넘었어요.",
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10955738",
+      "published": "Dec 1",
       "tag": "Korea"
     }
   ]
