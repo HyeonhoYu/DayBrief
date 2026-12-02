@@ -1,74 +1,64 @@
 {
-  "updated": "2026-12-01T05:51:51-05:00",
+  "updated": "2026-12-02T05:57:18-05:00",
   "items": [
     {
-      "title": "Amodei asks Congress for a waiting period on self-improving AI",
-      "summary": "Anthropic's CEO proposed a required 60-90 day pause before AI can help build its successor models. Anthropic says it already follows a 14-day version and pushed its next training run to January.",
-      "title_ko": "아모데이, AI 자기개선 전 '대기 기간' 법제화 제안",
-      "summary_ko": "앤트로픽 CEO가 AI가 차세대 모델 개발을 돕기 전에 60~90일의 대기 기간을 의무화하자고 의회에 제안했어요. 앤트로픽은 이미 자체적으로 14일 대기를 지키고 있으며 다음 학습 시작을 내년 1월로 미뤘다고 밝혔어요.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay",
-      "published": "Nov 30",
-      "tag": "Safety"
-    },
-    {
-      "title": "New York teachers say classrooms have too much tech",
-      "summary": "In a survey of 105 New York educators, nearly 60% said their schools use too much technology, and many reported AI cheating or overreliance while lacking clear guidance on AI tools.",
-      "title_ko": "뉴욕 교사들 \"교실에 기술 너무 많아\"",
-      "summary_ko": "뉴욕 교육자 105명을 조사한 결과 약 60%가 학교에서 기술을 지나치게 많이 쓴다고 답했어요. 많은 교사가 학생들의 AI 부정행위나 과의존을 경험했지만, AI 활용 지침은 부족하다고 느끼고 있어요.",
-      "source": "New York Focus",
-      "url": "https://nysfocus.com/2026/12/01/new-york-teachers-ai-screens-survey",
+      "title": "Jensen Huang denies sharing secrets in House testimony",
+      "summary": "Nvidia's CEO told House committees he never gave sensitive information to Alice Huang, a former Megaspeed executive suspected of spying for China, and said Nvidia did not knowingly sell restricted chips diverted to China.",
+      "title_ko": "젠슨 황, 하원 증언서 \"기밀 유출 없었다\"",
+      "summary_ko": "엔비디아 CEO가 하원 위원회에 출석해 중국 스파이 의혹을 받는 메가스피드 전 임원 앨리스 황에게 민감한 정보를 준 적이 없다고 밝혔어요. 또 엔비디아가 중국으로 우회되는 통제 대상 칩을 알면서 판매한 적은 없다고 말했어요.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/",
       "published": "Dec 1",
-      "tag": "Education"
-    },
-    {
-      "title": "Krafton bets 527 billion won on its own AI compute",
-      "summary": "Game maker Krafton approved a 527 billion won AI investment, including a new subsidiary to build and run an AI data center and a large GPU purchase for in-house models.",
-      "title_ko": "크래프톤, AI에 5270억 투자…데이터센터 직접 구축",
-      "summary_ko": "크래프톤 이사회가 5270억 원 규모의 AI 투자를 승인했어요. AI 데이터센터를 짓고 운영할 자회사 '크래프톤 그리드'를 세우고, 자체 AI 모델 개발을 위한 GPU도 대거 사들일 계획이에요.",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612012343i",
-      "published": "Dec 1",
-      "tag": "Korea"
-    },
-    {
-      "title": "Nvidia tightens chip-export compliance ahead of hearings",
-      "summary": "Nvidia announced new compliance and security leadership roles and will require more overseas cloud customers to use chip-tracking software, as its executives prepare for congressional hearings this week.",
-      "title_ko": "엔비디아, 청문회 앞두고 수출통제 준수 체계 강화",
-      "summary_ko": "엔비디아가 준법·보안 책임자 직책을 새로 만들고, 더 많은 해외 클라우드 고객에게 칩 추적 소프트웨어 사용을 의무화하기로 했어요. 이번 주 경영진의 의회 청문회 출석을 앞둔 조치예요.",
-      "source": "NVIDIA Newsroom",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-      "published": "Nov 30",
       "tag": "Policy"
     },
     {
-      "title": "A stricter model policy for AI in schools",
-      "summary": "A Massachusetts policy center released a sample school AI policy that bars student use of generative AI tools unless independent audits show learning gains and safety, privacy and equity protections.",
-      "title_ko": "\"효과 입증 전엔 금지\"…美 학교 AI 표준 정책안 등장",
-      "summary_ko": "미국 매사추세츠의 한 정책 연구소가 학교용 AI 표준 정책안을 내놨어요. 독립 감사를 통해 학습 효과와 안전·개인정보·형평성 기준이 확인되기 전에는 학생의 생성형 AI 사용을 허용하지 않는 내용이에요.",
-      "source": "GBH News",
-      "url": "https://www.wgbh.org/news/local/2026-11-30/new-sample-policy-aims-to-shape-rules-for-ai-use-in-schools",
+      "title": "New York weighs statewide rules for AI in schools",
+      "summary": "At an Assembly hearing, the state teachers union called for statewide AI guardrails in K-12 schools, while the State Education Department argued that decisions about AI products should stay with local districts.",
+      "title_ko": "뉴욕주, 학교 AI 공통 규칙 마련 검토",
+      "summary_ko": "뉴욕주 하원 청문회에서 교원노조는 K-12 학교에 주 차원의 AI 안전장치가 시급하다고 주장했어요. 반면 주 교육부는 AI 제품 도입 결정은 각 교육구에 맡겨야 한다는 입장을 밝혔어요.",
+      "source": "WXXI News",
+      "url": "https://www.wxxinews.org/local-news/2026-12-02/state-lawmakers-weigh-testimony-on-use-of-artificial-intelligence-in-schools",
+      "published": "Dec 2",
+      "tag": "Education"
+    },
+    {
+      "title": "Korea's free 'AI for all' services launch Dec. 15",
+      "summary": "Korea's science ministry said free AI services built on domestic models by teams led by SK Telecom, KT and Kakao will debut December 15, including chatbots and agents linked to government systems.",
+      "title_ko": "국산 AI 모델 기반 'AI for all', 15일 무료 출시",
+      "summary_ko": "과학기술정보통신부는 SK텔레콤, KT, 카카오가 이끄는 컨소시엄이 국산 모델로 만든 AI 서비스를 12월 15일 무료로 선보인다고 밝혔어요. 범용 챗봇과 정부 시스템과 연결되는 에이전트 기능이 포함돼요.",
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10957047",
+      "published": "Dec 2",
+      "tag": "Korea"
+    },
+    {
+      "title": "AI demand pushes chip market toward $2.6 trillion",
+      "summary": "The industry group WSTS now expects the global chip market to more than double to about $1.8 trillion this year, led by memory, and grow another 44% in 2027.",
+      "title_ko": "AI 수요에 반도체 시장 내년 2.6조 달러 전망",
+      "summary_ko": "세계반도체시장통계기구(WSTS)는 올해 세계 반도체 시장이 메모리 호황에 힘입어 약 1조 8천억 달러로 두 배 넘게 커지고, 2027년에는 44% 더 성장할 것으로 내다봤어요.",
+      "source": "WSTS",
+      "url": "https://www.wsts.org/76/Global-Semiconductor-Market-More-Than-Doubles-to-18T-in-2026-Projected-to-Reach-26T-in-2027",
+      "published": "Dec 1",
+      "tag": "Industry"
+    },
+    {
+      "title": "College Board hit by suspected AI-assisted breach",
+      "summary": "The SAT and AP nonprofit disclosed unauthorized access to some user accounts and paused account creation and financial aid systems, including the CSS Profile. It said test scores were not accessed.",
+      "title_ko": "칼리지보드, AI 활용 의심 해킹 피해",
+      "summary_ko": "SAT와 AP를 운영하는 칼리지보드가 일부 사용자 계정에 무단 접근이 있었다고 밝혔어요. 계정 생성과 CSS 프로파일 등 학자금 지원 시스템을 일시 중단했지만, 시험 점수는 유출되지 않았다고 해요.",
+      "source": "Inc.",
+      "url": "https://inc.com/chloe-aiello/the-college-board-says-hackers-used-ai-to-breach-user-accounts-test-scores-werent-the-target/91444132",
       "published": "Nov 30",
       "tag": "Education"
     },
     {
-      "title": "Amazon plans to sell its AI chips beyond AWS",
-      "summary": "Amazon is reportedly preparing to sell Trainium AI systems directly to outside customers, with shipments expected by late 2027, setting up a more direct challenge to Nvidia.",
-      "title_ko": "아마존, 자체 AI 칩 '트레이니엄' 외부 판매 추진",
-      "summary_ko": "아마존이 AI 칩 트레이니엄 시스템을 AWS 밖의 고객에게도 직접 판매할 준비를 하고 있다고 전해졌어요. 2027년 말 출하가 목표로, 엔비디아와 정면 경쟁에 나서는 셈이에요.",
-      "source": "TrendForce",
-      "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/",
-      "published": "Nov 30",
-      "tag": "Industry"
-    },
-    {
-      "title": "Korea's growth fund to pour 10 trillion won into AI",
-      "summary": "Korea's state-private Public Growth Fund will invest more than 10 trillion won in AI-related sectors next year, after providing over 8 trillion won to AI firms so far this year.",
-      "title_ko": "국민성장펀드, 내년 AI 분야에 10조 원 이상 투자",
-      "summary_ko": "금융위원회는 민관 합동 국민성장펀드가 내년 AI 관련 분야에 10조 원 넘게 투자한다고 밝혔어요. 올해 11월까지 AI 기업에 공급된 투자·금융은 이미 8조 원을 넘었어요.",
-      "source": "The Korea Herald",
-      "url": "https://www.koreaherald.com/article/10955738",
-      "published": "Dec 1",
+      "title": "Korea picks publisher for official AI textbooks in 2028",
+      "summary": "Korea's education ministry and 10 regional offices chose Visang Education to develop 16 AI textbooks for elementary, middle and high schools, written by practicing teachers and used in classrooms from 2028.",
+      "title_ko": "비상교육, 2028년 초·중·고 AI 교과서 16종 개발",
+      "summary_ko": "교육부와 10개 시도교육청이 비상교육을 AI 교과서 개발사로 선정했어요. 현직 교사들이 집필하는 초·중·고 교과서 16종은 2027년 말까지 완성돼 2028학년도부터 수업에 쓰여요.",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612020934473731",
+      "published": "Dec 2",
       "tag": "Korea"
     }
   ]
