@@ -1,0 +1,56 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "voice": "am_michael",
+  "credit": "Source: Associated Press (via Chicago Sun-Times)",
+  "scenes": [
+    {
+      "line": "Parents from eight states are suing Google to get its Gemini AI out of school tools.",
+      "kicker": "Today in AI and education",
+      "headline": "Parents sue Google over school AI.",
+      "accent": ["sue"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "The class action was filed in federal court in Texas. The parents are not asking for money. They want a court order removing Gemini from Google's education products.",
+      "kicker": "What happened",
+      "headline": "No money. Just remove Gemini.",
+      "accent": ["remove"],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "Federal court in Texas", "cue": "federal court"},
+        {"text": "No damages sought", "cue": "not asking"}
+      ]
+    },
+    {
+      "line": "Google says its tools are built to support learning, and that schools control access. It says it will review the claims.",
+      "kicker": "Google's side",
+      "headline": "Schools are in control, Google says.",
+      "accent": ["control,"],
+      "color": "yellow",
+      "pose": 26
+    },
+    {
+      "line": "The suit says over 150 million students use Google products at school. So who should decide if AI is switched on: families, schools, or the company?",
+      "kicker": "The big question",
+      "headline": "Who decides if AI is on?",
+      "accent": ["decides"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "For teachers, check which AI features your school tools include, and explain to students and parents how and why you use them.",
+      "kicker": "For teachers",
+      "headline": "Know your tools. Explain your choices.",
+      "accent": ["Explain"],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "Check built-in AI features", "cue": "check which"},
+        {"text": "Talk with families", "cue": "explain"}
+      ],
+      "pose_changes": [{"cue": "explain", "pose": 24}]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "voice": "am_michael",
+  "credit": "Source: WXXI News / WSKG",
+  "scenes": [
+    {
+      "line": "New York lawmakers are weighing whether every public school in the state should follow the same rules for AI.",
+      "kicker": "Today in AI and education",
+      "headline": "One set of AI rules for New York?",
+      "accent": ["AI", "rules"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "At an Assembly hearing this week, the state teachers union asked for statewide guardrails in K-12 classrooms, and said they are needed now.",
+      "kicker": "What happened",
+      "headline": "Teachers union: guardrails now.",
+      "accent": ["now."],
+      "color": "sky",
+      "pose": 25,
+      "pills": [
+        {"text": "Statewide guardrails", "cue": "guardrails"},
+        {"text": "K-12 classrooms", "cue": "classrooms"}
+      ]
+    },
+    {
+      "line": "The State Education Department pushed back. It says buying AI products is a local district decision, with accountability attached.",
+      "kicker": "The other side",
+      "headline": "State: let districts decide.",
+      "accent": ["districts"],
+      "color": "yellow",
+      "pose": 26
+    },
+    {
+      "line": "So who should decide? One lawmaker warned that families in wealthier districts can push back on risky tech far more easily than families elsewhere.",
+      "kicker": "The big question",
+      "headline": "State rules or local choice?",
+      "accent": ["local"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "For teachers, don't wait for a rulebook. Learn your district's AI policy, ask how tools get vetted, and share what you see in class with decision makers.",
+      "kicker": "For teachers",
+      "headline": "Know your policy. Speak up.",
+      "accent": ["Speak", "up."],
+      "color": "mint",
+      "pose": 34,
+      "pills": [
+        {"text": "Know your district policy", "cue": "policy"},
+        {"text": "Ask how tools are vetted", "cue": "vetted"}
+      ],
+      "pose_changes": [{"cue": "share", "pose": 24}]
+    }
+  ]
+}

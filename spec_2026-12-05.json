@@ -1,0 +1,61 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "voice": "am_michael",
+  "credit": "Source: Rowan University, Lipscomb University",
+  "scenes": [
+    {
+      "line": "A new national council wants to rethink how future teachers are trained for the age of AI.",
+      "kicker": "Today in AI and education",
+      "headline": "Rethinking teacher prep for AI.",
+      "accent": ["teacher", "prep"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Ed3 Global and Deans for Impact brought together twenty-two leaders from universities, community colleges and teacher residencies. They will give feedback on research and on the skills new teachers need.",
+      "kicker": "What happened",
+      "headline": "22 leaders. One new council.",
+      "accent": ["22"],
+      "color": "sky",
+      "pose": 23,
+      "pills": [
+        {"text": "Ed3 Global + Deans for Impact", "cue": "Deans"},
+        {"text": "22 prep leaders", "cue": "twenty-two"},
+        {"text": "Skills new teachers need", "cue": "skills"}
+      ]
+    },
+    {
+      "line": "Why it matters: this group looks at the teacher side of AI, how teachers are trained and credentialed, while keeping human relationships and professional judgment at the center.",
+      "kicker": "Why it matters",
+      "headline": "Humans stay at the center.",
+      "accent": ["Humans"],
+      "color": "yellow",
+      "pose": 10,
+      "pills": [
+        {"text": "Training and credentials", "cue": "credentialed"},
+        {"text": "Professional judgment", "cue": "judgment"}
+      ]
+    },
+    {
+      "line": "So here is the big question. What should every new teacher know about AI before their first day in class?",
+      "kicker": "The big question",
+      "headline": "What should new teachers know?",
+      "accent": ["know?"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "If you are training to teach, do not wait for the guidance. Start practicing with AI tools now, and keep asking how they help students learn.",
+      "kicker": "For future teachers",
+      "headline": "Practice now. Ask what helps learning.",
+      "accent": ["Practice", "learning."],
+      "color": "mint",
+      "pose": 34,
+      "pills": [
+        {"text": "Try AI tools now", "cue": "practicing"},
+        {"text": "Focus on learning", "cue": "students learn"}
+      ],
+      "pose_changes": [{"cue": "keep asking", "pose": 24}]
+    }
+  ]
+}

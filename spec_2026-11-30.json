@@ -1,0 +1,59 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "voice": "am_michael",
+  "credit": "Source: San Luis Obispo Tribune, Wisevoter",
+  "scenes": [
+    {
+      "line": "A California school district wanted to bring AI into its classrooms. Parents hit the brakes.",
+      "kicker": "Today in AI and education",
+      "headline": "Parents push back on school AI.",
+      "accent": ["push", "back"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "San Luis Coastal Unified drafted a plan to teach AI literacy and let teachers pilot AI assignments, starting in high school and reaching younger grades by 2028.",
+      "kicker": "What happened",
+      "headline": "A plan to phase AI in by 2028.",
+      "accent": ["2028."],
+      "color": "sky",
+      "pose": 23,
+      "pills": [
+        {"text": "AI literacy lessons", "cue": "literacy"},
+        {"text": "High school first", "cue": "high school"}
+      ]
+    },
+    {
+      "line": "The catch? Parents say AI is too new, and they worry kids will hand off their thinking to it. So the board held off on a decision until early next year.",
+      "kicker": "The catch",
+      "headline": "Decision on hold.",
+      "accent": ["hold."],
+      "color": "yellow",
+      "pose": 33,
+      "pills": [
+        {"text": "Critical thinking worries", "cue": "thinking"}
+      ]
+    },
+    {
+      "line": "So here is the question for every school. How do you teach about AI without letting it do the learning for students?",
+      "kicker": "The big question",
+      "headline": "Teach AI, or lean on it?",
+      "accent": ["lean"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, bring families in early. Show them how AI fits your lessons, and design tasks where students still do the real thinking.",
+      "kicker": "For teachers",
+      "headline": "Bring families in. Keep thinking human.",
+      "accent": ["families", "human."],
+      "color": "mint",
+      "pose": 34,
+      "pills": [
+        {"text": "Talk with parents early", "cue": "families"},
+        {"text": "Students do the thinking", "cue": "real thinking"}
+      ],
+      "pose_changes": [{"cue": "design tasks", "pose": 24}]
+    }
+  ]
+}

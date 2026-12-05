@@ -1,0 +1,61 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "voice": "am_michael",
+  "credit": "Source: Fairplay",
+  "scenes": [
+    {
+      "line": "Should AI tools stay out of classrooms until they prove they help kids learn? A model school policy says yes.",
+      "kicker": "Today in AI and education",
+      "headline": "Prove it first, then use it in class.",
+      "accent": ["Prove"],
+      "color": "coral",
+      "pose": 25
+    },
+    {
+      "line": "The children's advocacy group Fairplay and its partners wrote the Student-First AI Policy. It blocks AI products in schools unless they pass a strict vetting process.",
+      "kicker": "What happened",
+      "headline": "AI tools: blocked until vetted.",
+      "accent": ["vetted."],
+      "color": "sky",
+      "pose": 23,
+      "pills": [
+        {"text": "Student-First AI Policy", "cue": "Student-First"},
+        {"text": "Strict vetting", "cue": "vetting"}
+      ]
+    },
+    {
+      "line": "To pass, a tool needs independent research showing it beats current methods, strong privacy with no addictive design, and proof it won't deepen inequities.",
+      "kicker": "The bar",
+      "headline": "Three tests.",
+      "accent": ["Three"],
+      "color": "yellow",
+      "pose": 9,
+      "pills": [
+        {"text": "Proven learning gains", "cue": "independent research"},
+        {"text": "Privacy, no addictive design", "cue": "privacy"},
+        {"text": "No added inequity", "cue": "inequities"}
+      ]
+    },
+    {
+      "line": "So here is the question. How many AI tools in your school today could clear that bar?",
+      "kicker": "The big question",
+      "headline": "Would your tools pass?",
+      "accent": ["pass?"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, before you bring in a new AI tool, ask for the evidence. Check how it handles student data, and who it might leave behind.",
+      "kicker": "For teachers",
+      "headline": "Ask for the evidence.",
+      "accent": ["evidence."],
+      "color": "mint",
+      "pose": 28,
+      "pills": [
+        {"text": "Ask for evidence", "cue": "evidence"},
+        {"text": "Check student data", "cue": "student data"}
+      ],
+      "pose_changes": [{"cue": "Check how", "pose": 24}]
+    }
+  ]
+}
