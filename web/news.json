@@ -1,75 +1,85 @@
 {
-  "updated": "2026-12-05T05:50:53-05:00",
+  "updated": "2026-12-06T05:45:15-05:00",
   "items": [
     {
-      "title": "White House sets year-end safety deadline for AI labs",
-      "summary": "Under a nonbinding accord, six frontier AI companies including OpenAI, Anthropic and Google agreed to set up internal safety teams and hire outside auditors by Dec. 31, with compliance reviews to follow in January.",
-      "title_ko": "백악관, AI 기업에 연말 안전 점검 시한 제시",
-      "summary_ko": "오픈AI·앤트로픽·구글 등 프런티어 AI 기업 6곳이 구속력 없는 합의에 따라 12월 31일까지 내부 안전팀을 꾸리고 외부 감사인을 두기로 했어요. 1월에는 이행 여부 점검이 이어져요.",
-      "source": "Semafor",
-      "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
-      "published": "Dec 3",
-      "tag": "Policy"
+      "title": "OpenAI makes near-term revenue its top goal before IPO",
+      "summary": "A Brockman memo tells OpenAI staff to rank projects by short-term revenue over user counts ahead of a 2027 listing, as reports say revenue is running about 20% below target.",
+      "title_ko": "오픈AI, 상장 앞두고 '단기 매출' 최우선",
+      "summary_ko": "브록먼 사장이 메모에서 2027년 상장을 앞두고 사용자 수보다 단기 매출 기여도를 우선하라고 지시했어요. 매출이 목표보다 20%가량 낮다는 보도도 함께 나왔어요.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+      "published": "Dec 4",
+      "tag": "Industry"
     },
     {
-      "title": "Parents in eight states sue Google over Gemini in schools",
-      "summary": "A class action asks a federal court to strip Gemini from Google's education products, after Google tied schools' search access to accepting its AI tools. Nearly 40 Democrats in Congress also want a federal probe.",
-      "title_ko": "美 8개 주 학부모, 학교용 제미나이 두고 구글 제소",
-      "summary_ko": "구글이 학교 검색 이용을 AI 도구 수용과 연계하자, 학부모들이 교육용 제품에서 제미나이를 빼 달라는 집단소송을 냈어요. 민주당 의원 40명 가까이도 연방 조사를 요구했어요.",
-      "source": "Stateline (via PhillyVoice)",
-      "url": "https://phillyvoice.com/parents-pennsylvania-lawsuit-google-gemini-ai",
+      "title": "Ed Department drops guidance on AI bias in schools",
+      "summary": "The U.S. Education Department rescinded a 2024 guide describing when AI tools that shortchange English learners or students with disabilities could trigger civil rights probes, calling the scenarios speculative.",
+      "title_ko": "美 교육부, 학교 AI 편향 지침 폐기",
+      "summary_ko": "미국 교육부가 AI 도구가 영어학습자나 장애 학생에게 불리하게 작동할 때 민권 조사가 가능하다고 안내한 2024년 지침을 철회했어요. 가정에 기반한 사례라는 이유를 들었어요.",
+      "source": "Education Week",
+      "url": "https://www.edweek.org/technology/trump-administration-scraps-biden-era-guidance-on-ai-bias-in-schools/2026/12",
       "published": "Dec 3",
       "tag": "Education"
     },
     {
-      "title": "OpenAI claims a disproof of a famous geometry conjecture",
-      "summary": "OpenAI posted six manuscripts it says disprove the smooth 4D Poincaré conjecture. The work is not yet checked by outside mathematicians, and OpenAI itself warns parts may contain errors.",
-      "title_ko": "오픈AI, '4차원 푸앵카레 추측' 반증 주장",
-      "summary_ko": "오픈AI가 매끄러운 4차원 푸앵카레 추측을 반증했다는 논문 6편을 공개했어요. 아직 외부 수학자의 검증은 없고, 오픈AI도 오류가 있을 수 있다고 밝혔어요.",
-      "source": "OfficeChai",
-      "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/",
+      "title": "Korea readies free 'AI for Everyone' service",
+      "summary": "Starting Dec. 15, a government-backed AI service from SK Telecom, Kakao and KT will work by phone call, text, KakaoTalk or TV remote, aimed at older and rural residents, with KTX booking planned.",
+      "title_ko": "무료 공공 AI '모두의 AI' 15일 출범",
+      "summary_ko": "SK텔레콤·카카오·KT가 참여한 정부 브랜드 AI 서비스가 15일 문을 열어요. 전화·문자·카톡·TV로 쓸 수 있어 어르신과 농어촌 주민도 쉽게 이용하고, KTX 예매도 붙일 예정이에요.",
+      "source": "KMJ",
+      "url": "https://www.kmjournal.net/news/articleView.html?idxno=14474",
+      "published": "Dec 4",
+      "tag": "Korea"
+    },
+    {
+      "title": "TSMC adds $100 billion to its Arizona chip push",
+      "summary": "At a Phoenix groundbreaking attended by President Trump, TSMC raised planned Arizona investment to about $365 billion to meet AI chip demand, even as chip stocks fell sharply that day.",
+      "title_ko": "TSMC, 美 애리조나에 1000억 달러 추가 투자",
+      "summary_ko": "TSMC가 트럼프 대통령이 참석한 피닉스 착공식에서 애리조나 투자 계획을 약 3650억 달러로 늘렸어요. AI 칩 수요에 대응하려는 것이지만, 이날 반도체 주가는 크게 떨어졌어요.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
+      "published": "Dec 4",
+      "tag": "Industry"
+    },
+    {
+      "title": "NYC schools weigh leaving Google over AI in search",
+      "summary": "New York City's schools chancellor says the district may drop Google in classrooms unless AI answers are removed from search for students. Google says Gemini tools will stay off until schools opt in.",
+      "title_ko": "뉴욕시 교육청, AI 검색 이유로 구글 퇴출 검토",
+      "summary_ko": "뉴욕시 교육감이 학생용 검색에서 AI 답변을 빼지 않으면 교실에서 구글을 대체할 수 있다고 밝혔어요. 구글은 학교가 켜기 전까지 제미나이 기능은 꺼 두겠다고 했어요.",
+      "source": "ABC7 New York",
+      "url": "https://abc7ny.com/post/nyc-schools-chancellor-considers-alternatives-google-classroom-ai/20114721",
+      "published": "Dec 4",
+      "tag": "Education"
+    },
+    {
+      "title": "eBay bans AI chatbot toys for kids worldwide",
+      "summary": "Following Amazon's pullback and safety tests that found troubling toy responses, eBay will stop sellers from listing children's toys with conversational AI, while still allowing simpler interactive toys.",
+      "title_ko": "이베이, 어린이용 AI 챗봇 장난감 판매 금지",
+      "summary_ko": "아마존에 이어 이베이도 대화형 AI가 들어간 어린이 장난감 판매를 전 세계에서 막기로 했어요. 안전성 테스트에서 부적절한 답변이 드러난 뒤 나온 조치예요.",
+      "source": "Mashable (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/us/articles/ebay-prohibits-sale-ai-chatbot-000551303.html",
       "published": "Dec 5",
-      "tag": "Research"
+      "tag": "Safety"
     },
     {
-      "title": "Korea opens a government-run AI agent marketplace",
-      "summary": "Korea's science ministry unveiled an app-store-style marketplace, built with Kakao, where users describe a task and get matching AI agents, plus a travel agent that plans trips and links to bookings.",
-      "title_ko": "정부 주도 'AI 에이전트 장터' 공개",
-      "summary_ko": "과기정통부가 카카오와 함께 만든 앱스토어형 AI 에이전트 장터를 공개했어요. 할 일을 말하면 맞는 에이전트를 찾아 주고, 여행 일정과 예약을 돕는 여행 에이전트도 함께 나왔어요.",
-      "source": "Yonhap News",
-      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449641",
-      "published": "Dec 4",
-      "tag": "Korea"
-    },
-    {
-      "title": "New national council to rethink teacher prep for AI",
-      "summary": "Ed3 Global and Deans for Impact launched a 22-member Educator Preparation Advisory Council to advise programs, districts and policymakers on how teacher training should change as AI reshapes classrooms.",
-      "title_ko": "AI 시대 교사 양성 자문위원회 출범",
-      "summary_ko": "Ed3 Global과 Deans for Impact가 22명 규모의 교원양성 자문위원회를 꾸렸어요. AI로 달라지는 교실에 맞춰 교사 양성 과정이 어떻게 바뀌어야 할지 대학·교육청·정책 당국에 조언할 예정이에요.",
-      "source": "WiseVoter",
-      "url": "https://wisevoter.com/world/us/ia/2026/12/03/uni-dean-named-ai-teacher-prep-council",
-      "published": "Dec 3",
-      "tag": "Education"
-    },
-    {
-      "title": "SK reshapes leadership around AI",
-      "summary": "SK Group named 112 new executives for 2027 and added mostly AI-focused units, including SK hynix AI R&D hubs in the US, Japan and Taiwan and an SK Telecom AI data center division.",
-      "title_ko": "SK, AI 중심으로 조직 개편",
-      "summary_ko": "SK그룹이 2027년 인사에서 신임 임원 112명을 선임하고 AI 관련 조직을 대거 신설했어요. SK하이닉스는 미국·일본·대만에 AI 연구 거점을, SK텔레콤은 AI 데이터센터 부문을 만들어요.",
-      "source": "The Korea Herald",
-      "url": "https://www.koreaherald.com/article/10958323",
-      "published": "Dec 3",
-      "tag": "Korea"
-    },
-    {
-      "title": "San Francisco schools block Google AI on Chromebooks",
-      "summary": "San Francisco Unified turned off Google's AI chatbot and AI search summaries on district Chromebooks, joining Los Angeles and New York in limiting AI tools on school-issued devices.",
-      "title_ko": "샌프란시스코 학교, 크롬북서 구글 AI 차단",
-      "summary_ko": "샌프란시스코 교육구가 학교 크롬북에서 구글 AI 챗봇과 AI 검색 요약 기능을 막았어요. LA와 뉴욕에 이어 학교 기기의 AI 사용을 제한하는 흐름이에요.",
-      "source": "WiseVoter",
-      "url": "https://wisevoter.com/world/us/ca/san-francisco/2026/12/04/sf-schools-block-google-ai-chromebooks",
+      "title": "Stanford gives everyone free ChatGPT, Gemini and Claude",
+      "summary": "Stanford is offering three major AI tools to all students, faculty and staff through summer 2027, citing equity. About 16,800 people have used them, though some faculty worry about student over-reliance.",
+      "title_ko": "스탠퍼드, 전 구성원에 AI 도구 3종 무료 제공",
+      "summary_ko": "스탠퍼드대가 학생·교수·직원 모두에게 챗GPT·제미나이·클로드를 2027년 여름까지 무료로 제공해요. 형평성을 위한 조치지만, 학생 의존을 걱정하는 교수들도 있어요.",
+      "source": "The Stanford Daily",
+      "url": "https://stanforddaily.com/2026/12/03/stanford-ai-partnerships",
       "published": "Dec 4",
       "tag": "Education"
+    },
+    {
+      "title": "Samsung-backed Helix starts Texas AI power project",
+      "summary": "Helix, a U.S. AI infrastructure firm with $1 billion from six Samsung affiliates, launched a $2.3 billion gas power and storage project for AI data centers, giving Samsung units first shot at supply deals.",
+      "title_ko": "삼성 투자 헬릭스, 텍사스 AI 전력 사업 착수",
+      "summary_ko": "삼성 계열사 6곳이 10억 달러를 투자한 미국 AI 인프라 기업 헬릭스가 AI 데이터센터용 23억 달러 규모 발전·저장 사업을 시작했어요. 삼성은 반도체·배터리·냉각 공급을 노려요.",
+      "source": "Newspim",
+      "url": "https://www.newspim.com/news/view/20261204000511",
+      "published": "Dec 4",
+      "tag": "Korea"
     }
   ]
 }
