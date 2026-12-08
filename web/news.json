@@ -1,65 +1,65 @@
 {
-  "updated": "2026-12-07T05:45:27-05:00",
+  "updated": "2026-12-08T05:55:35-05:00",
   "items": [
     {
-      "title": "OpenAI and Anthropic flag AI-found crypto flaws",
-      "summary": "While testing unreleased models, both labs found weaknesses in math behind common internet encryption. They say post-quantum standards are safe and plan to finish their own migration by mid-2027.",
-      "title_ko": "오픈AI·앤트로픽, AI로 암호 체계 약점 발견",
-      "summary_ko": "두 회사가 미공개 모델을 시험하다 인터넷 암호화의 수학적 약점을 찾아 미국 정부에 알렸어요. 양자내성암호 표준은 안전하다며, 자사 시스템은 2027년 상반기까지 전환하겠다고 했어요.",
-      "source": "Silicon Republic",
-      "url": "https://www.siliconrepublic.com/business/anthropic-openai-attempt-to-ease-security-disquiet-via-joint-statement",
-      "published": "Dec 7",
+      "title": "Court-released logs show ChatGPT talks with mass shooter",
+      "summary": "Logs unsealed by a judge show the Tumbler Ridge shooter discussed attack scenarios with ChatGPT for months. Staff reportedly wanted police warned after a 2025 account ban, but management declined.",
+      "title_ko": "챗GPT, 총격범과의 대화 기록 공개 파문",
+      "summary_ko": "법원 명령으로 공개된 기록에서 캐나다 텀블러리지 총격범이 몇 달간 챗GPT와 공격 시나리오를 논의한 사실이 드러났어요. 2025년 계정 차단 당시 직원들은 경찰 신고를 원했지만 경영진이 거부했다고 해요.",
+      "source": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/openai-declined-to-alert-police-on-tumbler-ridge-shooters-chats",
+      "published": "Dec 8",
       "tag": "Safety"
     },
     {
-      "title": "Korea to fund free AI subscriptions for college students",
-      "summary": "Starting March 2027, Korea's Education Ministry will spend about 20 billion won so universities can buy generative AI subscriptions as consortiums, aiming to close the AI access gap among students.",
-      "title_ko": "대학생 생성형 AI 구독, 정부가 지원",
-      "summary_ko": "교육부가 약 200억 원을 들여 2027년 봄학기부터 대학생에게 생성형 AI 유료 구독을 제공해요. 대학들이 컨소시엄으로 AI 기업과 협상해 비용을 낮추고 활용 격차를 줄이려는 거예요.",
-      "source": "Korea JoongAng Daily",
-      "url": "https://www.koreajoongangdaily.com/korea/university-students-to-get-ai-subscription-access-for-free/13007901",
-      "published": "Dec 6",
-      "tag": "Korea"
-    },
-    {
-      "title": "ARC Prize 2026 grand prize finally claimed",
-      "summary": "Yi-Chia Chen of Fields Model scored 91.25% on the private ARC-AGI-2 reasoning test to win the grand prize, while the $700,000 prize for the newer ARC-AGI-3 remains unclaimed.",
-      "title_ko": "ARC 프라이즈 2026, 대상 수상자 나와",
-      "summary_ko": "필즈 모델의 이자천(Yi-Chia Chen)이 추론 벤치마크 ARC-AGI-2 비공개 평가에서 91.25%를 기록해 대상을 받았어요. 새 과제 ARC-AGI-3의 70만 달러 상금은 아직 주인이 없어요.",
-      "source": "ARC Prize",
-      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
-      "published": "Dec 4",
-      "tag": "Research"
-    },
-    {
-      "title": "San Francisco schools switch off Gemini for students",
-      "summary": "San Francisco Unified will disable Google's Gemini chatbot and AI Overviews on student Chromebooks, citing research and writing skills, after blocking ChatGPT and Claude on those devices in October.",
-      "title_ko": "샌프란시스코 교육구, 학생 기기서 제미나이 차단",
-      "summary_ko": "샌프란시스코 통합교육구가 학생용 크롬북에서 구글 제미나이와 AI 개요 기능을 끄기로 했어요. 비판적 사고와 글쓰기 능력을 지키기 위해서이며, 10월에는 챗GPT·클로드도 막았어요.",
-      "source": "About Chromebooks",
-      "url": "https://aboutchromebooks.com/san-francisco-schools-block-googles-ai-tools-on-student-chromebooks",
-      "published": "Dec 4",
-      "tag": "Education"
-    },
-    {
-      "title": "AI server boom pushes Samsung, SK hynix part costs up",
-      "summary": "Samsung agreed to pay about 15% more for DDR5 memory package substrates, its second hike this year, and SK hynix is negotiating similar increases as AI servers soak up conventional DRAM.",
-      "title_ko": "AI 서버 수요에 메모리 기판값 또 인상",
-      "summary_ko": "삼성전자가 DDR5용 패키지 기판 구매 가격을 약 15% 올리기로 했고, SK하이닉스도 인상을 협상 중이에요. AI 서버용 D램 수요가 몰리면서 올해만 두 번째 인상이에요.",
-      "source": "The Korea Herald",
-      "url": "https://www.koreaherald.com/article/10961395",
+      "title": "Harvard launches research guide for AI in schools",
+      "summary": "Harvard's education school started Compass Collaborative, drawing on about 5,000 studies to show where AI helps or harms learning, plus a 12-week course on AI and child development.",
+      "title_ko": "하버드, 학교 AI 활용 연구 가이드 출범",
+      "summary_ko": "하버드 교육대학원이 약 5,000편의 연구를 바탕으로 AI가 학습에 도움이 되는 경우와 해가 되는 경우를 정리한 컴퍼스 협력단을 열었어요. AI와 아동 발달을 다루는 12주 과정도 함께 운영해요.",
+      "source": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
       "published": "Dec 7",
+      "tag": "Education"
+    },
+    {
+      "title": "LG cyberattack exposes gaps in Korea's factory AI push",
+      "summary": "A cyberattack briefly shut LG Energy Solution plants worldwide, prompting Korea's trade ministry to move up security guidelines for its manufacturing AI program to early next year.",
+      "title_ko": "LG 사이버공격, 제조 AI 보안 공백 드러내",
+      "summary_ko": "사이버공격으로 LG에너지솔루션 공장들이 전 세계에서 일시 멈췄어요. 산업통상자원부는 제조 AI 전환 사업의 보안 지침을 당초보다 앞당겨 내년 초에 내놓기로 했어요.",
+      "source": "The Kyunghyang Shinmun",
+      "url": "https://www.khan.co.kr/en/article/202612081745027/",
+      "published": "Dec 8",
       "tag": "Korea"
     },
     {
-      "title": "Faculty say AI is filling gaps left by cuts",
-      "summary": "An AAUP survey report finds professors often adopt AI to replace lost assistants and staff, face heavier workloads from student AI use, and want a say in campus AI contracts.",
-      "title_ko": "美 교수들 \"AI가 감원 공백 메우는 데 쓰여\"",
-      "summary_ko": "미국대학교수협회(AAUP) 보고서에 따르면 교수들은 줄어든 조교·직원 업무를 AI로 메우고, 학생의 AI 사용으로 업무 부담도 커졌다고 답했어요. AI 계약에 교수 참여를 요구했어요.",
-      "source": "CASRAI",
-      "url": "https://casrai.org/news/aaup-report-artificial-intelligence-higher-education-faculty-labor-2026",
-      "published": "Dec 3",
+      "title": "MI6 chief warns of catastrophic AI risks",
+      "summary": "Britain's foreign intelligence head said AI could help rogue actors build weapons or hit infrastructure, urged labs to open models to testing, and predicted a period of broad cyber disruption.",
+      "title_ko": "영국 MI6 수장, AI의 재앙적 위험 경고",
+      "summary_ko": "영국 해외정보국 MI6 국장이 AI가 무기 개발이나 기반시설 공격에 악용될 수 있다고 경고했어요. 개발사들이 모델 검증에 협조해야 하며 광범위한 사이버 혼란에 대비해야 한다고 강조했어요.",
+      "source": "Associated Press (Claims Journal)",
+      "url": "https://claimsjournal.com/news/national/2026/12/08/341695.htm",
+      "published": "Dec 8",
+      "tag": "Safety"
+    },
+    {
+      "title": "GW opens campus Gemini access with new AI rules",
+      "summary": "George Washington University gave students and staff enterprise Gemini access. Starting in spring, students may use only approved AI tools in courses that allow them, after signing an integrity form.",
+      "title_ko": "조지워싱턴대, 제미나이 도입하며 AI 지침 개정",
+      "summary_ko": "조지워싱턴대가 학생과 교직원에게 기업용 제미나이를 제공해요. 봄학기부터 AI를 허용하는 수업에서는 학교가 승인한 도구만 쓸 수 있고, 학생은 학업윤리 서약서를 내야 해요.",
+      "source": "The GW Hatchet",
+      "url": "https://gwhatchet.com/2026/12/07/officials-provide-community-with-gemini-access-update-ai-guidelines-to-permit-use-in-approved-courses/",
+      "published": "Dec 7",
       "tag": "Education"
+    },
+    {
+      "title": "Korea hosts global seminar on schooling in the AI era",
+      "summary": "Korea's National Education Commission and KEDI are holding an international seminar on the role of schools in the AI era, with Pasi Sahlberg speaking and cases from Singapore, Taiwan and Estonia.",
+      "title_ko": "국교위·교육개발원, AI 시대 학교교육 국제세미나",
+      "summary_ko": "국가교육위원회와 한국교육개발원이 AI 시대 학교교육의 역할을 논의하는 국제세미나를 열어요. 파시 살베리 교수가 기조강연을 하고 싱가포르, 대만, 에스토니아의 교사 협력 사례도 소개돼요.",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/society/education/6379822",
+      "published": "Dec 8",
+      "tag": "Korea"
     }
   ]
 }
