@@ -42,11 +42,19 @@ Rendering takes about 2 to 3 minutes. The script prints a JSON line with the len
 - Use a different `color` for each scene, and vary the poses.
 - Pronunciation fixes live in `PRON` in `make_short.py` ("pedagogy" is said peda-GO-jee).
 
+## Look
+
+The default is the light theme (soft off-white page, navy text, deeper accent colours), which hides
+any leftover white around the avatar cut-outs. Add `"theme": "dark"` to a spec for the original
+dark look.
+
 ## Henry's own voice (Gemini TTS)
 
-Add these to a spec to narrate with Henry's cloned voice instead of Kokoro:
+Henry's cloned voice is the default narration. A spec can name it explicitly:
 
     "tts": "gemini", "voice": "voice_vmu9msbal8bs", "fallback_voice": "am_michael"
+
+Use `"tts": "kokoro"` (with a Kokoro voice such as `"voice": "am_michael"`) only for the standard voice.
 
 - The daily cloud session cannot reach the Gemini API, so the script asks GitHub Actions
   instead: it pushes the narration to a new `tts/*` branch, the workflow

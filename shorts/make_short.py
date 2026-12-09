@@ -132,7 +132,7 @@ def use_layout(fmt):
 _bl = {}
 def blob(c, r):
     if (c, r) not in _bl:
-        s = 2 * r + 240; im = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+        s = 2 * r + 240; im = Image.new("RGBA", (s, s), c + (0,))   # transparent pixels keep the blob colour so the blur never greys the edge
         ImageDraw.Draw(im).ellipse((120, 120, 120 + 2 * r, 120 + 2 * r), fill=c + (BLOB_A,))
         _bl[(c, r)] = im.filter(ImageFilter.GaussianBlur(100))
     return _bl[(c, r)]
@@ -201,7 +201,7 @@ _glow = None
 def stage(im):
     global _glow
     if _glow is None:
-        g = Image.new("RGBA", (1000, 1000), (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse((150, 150, 850, 850), fill=GLOW_RGBA)
+        g = Image.new("RGBA", (1000, 1000), GLOW_RGBA[:3] + (0,)); ImageDraw.Draw(g).ellipse((150, 150, 850, 850), fill=GLOW_RGBA)
         _glow = g.filter(ImageFilter.GaussianBlur(110))
     im.paste(_glow, L["GLOW"], _glow)
     cx, fy, sw = L["AV_CX"], L["AV_FEET"], L["SHADOW_W"]
@@ -235,6 +235,7 @@ def tts(lines, voice, speed, outdir):
     return durs, sr
 
 GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
+HENRY_VOICE = "voice_vmu9msbal8bs"
 
 def decode_audio(data, mime):
     """Gemini sends either raw 16-bit PCM (audio/L16;rate=...) or a whole WAV file. Reading a WAV
@@ -378,16 +379,22 @@ def music(dur, path):
 # ---------------- main ----------------
 def main(spec_path, out_path):
     spec = json.load(open(spec_path))
-    use_theme(spec.get("theme", "dark"))
+    use_theme(spec.get("theme", "light"))
     fmt = spec.get("format", "portrait"); use_layout(fmt); land = fmt == "landscape"
     scenes = spec["scenes"]
     assert (3 <= len(scenes) <= 40) if land else (3 <= len(scenes) <= 7), "portrait: 3 to 7 scenes; landscape: 3 to 40"
     work = os.path.splitext(out_path)[0] + "_work"; os.makedirs(work, exist_ok=True)
     lines = [s["line"] for s in scenes]
-    speed = float(spec.get("speed", 1.1)); voice = spec.get("voice", "am_michael")
+    speed = float(spec.get("speed", 1.1))
+    # Henry's own Gemini voice is the default; "tts": "kokoro" uses the standard voice only.
+    sv = spec.get("voice", "")
+    use_gemini = spec.get("tts", "gemini") == "gemini"
+    voice = sv if sv.startswith("voice_") else HENRY_VOICE
+    fallback = spec.get("fallback_voice") or (sv if sv and not sv.startswith("voice_") else "am_michael")
+    if not use_gemini: voice = sv if sv and not sv.startswith("voice_") else fallback
     LEAD, TAIL = 0.25, 0.45
     voice_used = None
-    if spec.get("tts") == "gemini":
+    if use_gemini:
         try:
             ND, SR = tts_gemini_any(lines, voice, work, spec.get("tts_model"))
             pad = len(ND) * (LEAD + TAIL) + 0.9; speed = 1.0
@@ -396,8 +403,8 @@ def main(spec_path, out_path):
                 ND = tempo(work, len(ND), speed)
             total = sum(ND) + pad; voice_used = "gemini:" + voice
         except Exception as e:
-            print(f"WARNING: Gemini voice failed ({e}); using Kokoro {spec.get('fallback_voice', 'am_michael')}", file=sys.stderr)
-            voice = spec.get("fallback_voice", "am_michael"); speed = float(spec.get("speed", 1.1))
+            print(f"WARNING: Gemini voice failed ({e}); using Kokoro {fallback}", file=sys.stderr)
+            voice = fallback; speed = float(spec.get("speed", 1.1))
     while voice_used is None:
         ND, SR = tts(lines, voice, speed, work)
         total = sum(LEAD + d + TAIL for d in ND) + 0.9
