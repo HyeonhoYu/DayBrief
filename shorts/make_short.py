@@ -262,7 +262,11 @@ def tts_gemini_github(lines, voice, outdir, model=None, wait=600):
     d = tempfile.mkdtemp(prefix="tts_req_")
     git("init", "-q", "-b", "req", cwd=d)
     json.dump({"lines": lines, "voice": voice, "model": model or GEMINI_TTS_MODEL}, open(os.path.join(d, "request.json"), "w"))
-    git("add", "request.json", cwd=d)
+    # a push only starts a workflow that is in the pushed commit, so the request carries it too
+    wf = os.path.join(".github", "workflows", "gemini-voice.yml")
+    os.makedirs(os.path.join(d, ".github", "workflows"))
+    shutil.copy(os.path.join(git("-C", HERE, "rev-parse", "--show-toplevel"), wf), os.path.join(d, wf))
+    git("add", "request.json", wf, cwd=d)
     git("-c", "user.name=DayBrief Bot", "-c", "user.email=bot@daybrief", "commit", "-q", "-m", "Gemini voice request", cwd=d)
     sent = git("rev-parse", "HEAD", cwd=d)
     git("push", "-q", origin, f"HEAD:refs/heads/{branch}", cwd=d)
