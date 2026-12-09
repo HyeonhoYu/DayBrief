@@ -215,6 +215,20 @@ def tts(lines, voice, speed, outdir):
 
 GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
 
+def decode_audio(data, mime):
+    """Gemini sends either raw 16-bit PCM (audio/L16;rate=...) or a whole WAV file. Reading a WAV
+    header as samples makes a loud click, so files are parsed properly."""
+    import io
+    import soundfile as sf
+    if data[:4] == b"RIFF" or "wav" in mime.lower():
+        a, sr = sf.read(io.BytesIO(data), dtype="float32")
+        return (a.mean(axis=1) if a.ndim > 1 else a), sr
+    sr = 24000
+    for p in mime.split(";"):
+        if p.strip().lower().startswith("rate="): sr = int(p.split("=", 1)[1])
+    order = ">i2" if "endian=big" in mime.lower() else "<i2"
+    return np.frombuffer(data[: len(data) // 2 * 2], dtype=order).astype(np.float32) / 32768, sr
+
 def tts_gemini(lines, voice, outdir, model=None):
     """Henry's own cloned voice through the Gemini API (REST, no SDK needed).
     The key comes from a cloud-environment network secret that the agent proxy attaches to requests
@@ -241,9 +255,10 @@ def tts_gemini(lines, voice, outdir, model=None):
                 if attempt == 2: raise RuntimeError(f"scene {i + 1}: {e} {detail}")
                 print(f"gemini retry {i}: {e} {detail}", file=sys.stderr); time.sleep(3 * (attempt + 1))
         pcm = base64.b64decode(part["data"]); mime = part.get("mimeType", "")
-        for p in mime.split(";"):
-            if p.strip().lower().startswith("rate="): sr = int(p.split("=", 1)[1])
-        a = np.frombuffer(pcm[: len(pcm) // 2 * 2], dtype="<i2").astype(np.float32) / 32768
+        if os.environ.get("TTS_KEEP_RAW"):
+            open(os.path.join(outdir, f"raw{i:02d}.bin"), "wb").write(pcm)
+            open(os.path.join(outdir, f"raw{i:02d}.mime"), "w").write(mime)
+        a, sr = decode_audio(pcm, mime)
         idx = np.where(np.abs(a) > 0.01)[0]
         if len(idx) == 0: raise RuntimeError(f"silent audio for scene {i + 1}")
         a = a[max(0, idx[0] - int(.03 * sr)):idx[-1] + int(.08 * sr)]

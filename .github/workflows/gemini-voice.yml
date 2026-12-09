@@ -29,6 +29,7 @@ jobs:
       - name: Make the audio
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TTS_KEEP_RAW: "1"
         run: python3 code/shorts/gemini_tts.py request/request.json request/audio
       - name: Send the audio back
         working-directory: request
