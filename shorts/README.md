@@ -48,10 +48,13 @@ Add these to a spec to narrate with Henry's cloned voice instead of Kokoro:
 
     "tts": "gemini", "voice": "voice_vmu9msbal8bs", "fallback_voice": "am_michael"
 
-- The API key is a network secret on the cloud environment (host
-  `generativelanguage.googleapis.com`, header `x-goog-api-key`), which the agent proxy attaches to
-  requests, so no variable is needed. Locally, set `GEMINI_API_KEY` instead. No extra packages.
-  Never put the key in this repository: it is public.
+- The daily cloud session cannot reach the Gemini API, so the script asks GitHub Actions
+  instead: it pushes the narration to a new `tts/*` branch, the workflow
+  `.github/workflows/gemini-voice.yml` makes the audio with the `GEMINI_API_KEY` repository secret
+  (Settings > Secrets and variables > Actions) and pushes it back, and the script waits up to
+  10 minutes for it. The workflow deletes older `tts/*` branches. If the Gemini API is reachable
+  directly (`GEMINI_API_KEY` set locally, or a network secret), that is used first.
+- Never put the key in this repository: it is public.
 - Model: `gemini-3.8-flash-tts` (override with `"tts_model"`). One request per scene.
 - If the key is missing or the API fails after 3 tries, the script warns and renders with the
   Kokoro `fallback_voice`, so the video is still made. The printed JSON has `"voice_used"`.

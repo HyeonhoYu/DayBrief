@@ -250,6 +250,48 @@ def tts_gemini(lines, voice, outdir, model=None):
         sf.write(os.path.join(outdir, f"v{i:02d}.wav"), a, sr); durs.append(len(a) / sr)
     return durs, sr
 
+def tts_gemini_github(lines, voice, outdir, model=None, wait=600):
+    """Ask the GitHub Actions workflow (.github/workflows/gemini-voice.yml) to make the Gemini audio,
+    for sessions that cannot reach the Gemini API. Pushes the narration to a new tts/* branch, waits
+    for the workflow to push audio/ back, and copies the wav files into outdir."""
+    import tempfile, time, secrets, shutil
+    import soundfile as sf
+    git = lambda *a, cwd=None: subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
+    origin = git("-C", HERE, "remote", "get-url", "origin")
+    branch = f"tts/{time.strftime('%Y%m%d-%H%M%S')}-{secrets.token_hex(3)}"
+    d = tempfile.mkdtemp(prefix="tts_req_")
+    git("init", "-q", "-b", "req", cwd=d)
+    json.dump({"lines": lines, "voice": voice, "model": model or GEMINI_TTS_MODEL}, open(os.path.join(d, "request.json"), "w"))
+    git("add", "request.json", cwd=d)
+    git("-c", "user.name=DayBrief Bot", "-c", "user.email=bot@daybrief", "commit", "-q", "-m", "Gemini voice request", cwd=d)
+    sent = git("rev-parse", "HEAD", cwd=d)
+    git("push", "-q", origin, f"HEAD:refs/heads/{branch}", cwd=d)
+    print(f"gemini: requested audio on GitHub branch {branch}", file=sys.stderr)
+    t0 = time.time()
+    while time.time() - t0 < wait:
+        time.sleep(15)
+        try: head = git("ls-remote", origin, f"refs/heads/{branch}").split()
+        except subprocess.CalledProcessError: continue
+        if head and head[0] != sent:
+            git("fetch", "-q", "--depth", "1", origin, f"refs/heads/{branch}", cwd=d)
+            git("checkout", "-q", "FETCH_HEAD", cwd=d)
+            st = json.load(open(os.path.join(d, "audio", "status.json")))
+            if not st.get("ok"): raise RuntimeError("GitHub workflow: " + st.get("error", "unknown error"))
+            durs, sr = [], 24000
+            for i in range(len(lines)):
+                p = os.path.join(outdir, f"v{i:02d}.wav"); shutil.copy(os.path.join(d, "audio", f"v{i:02d}.wav"), p)
+                info = sf.info(p); durs.append(info.frames / info.samplerate); sr = info.samplerate
+            return durs, sr
+    raise RuntimeError(f"GitHub workflow gave no audio within {wait // 60} minutes (branch {branch})")
+
+def tts_gemini_any(lines, voice, outdir, model=None):
+    """Gemini voice: the API directly if this machine can reach it, otherwise through GitHub Actions."""
+    try:
+        return tts_gemini(lines, voice, outdir, model)
+    except Exception as e:
+        print(f"gemini direct failed ({str(e)[:120]}); trying GitHub Actions", file=sys.stderr)
+        return tts_gemini_github(lines, voice, outdir, model)
+
 def tempo(outdir, n, factor):
     """Speed the recorded scene audio up by `factor` without changing pitch."""
     import soundfile as sf
@@ -304,7 +346,7 @@ def main(spec_path, out_path):
     voice_used = None
     if spec.get("tts") == "gemini":
         try:
-            ND, SR = tts_gemini(lines, voice, work, spec.get("tts_model"))
+            ND, SR = tts_gemini_any(lines, voice, work, spec.get("tts_model"))
             pad = len(ND) * (LEAD + TAIL) + 0.9; speed = 1.0
             if not land and sum(ND) + pad > 59.0:
                 speed = round(min(1.25, sum(ND) / (59.0 - pad)) + 0.005, 3)
