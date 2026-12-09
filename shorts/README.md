@@ -48,9 +48,10 @@ Add these to a spec to narrate with Henry's cloned voice instead of Kokoro:
 
     "tts": "gemini", "voice": "voice_vmu9msbal8bs", "fallback_voice": "am_michael"
 
-- Needs `pip install --break-system-packages -q google-genai`, the `GEMINI_API_KEY` environment
-  variable, and network access to `generativelanguage.googleapis.com`. Never put the key in this
-  repository: it is public.
+- The API key is a network secret on the cloud environment (host
+  `generativelanguage.googleapis.com`, header `x-goog-api-key`), which the agent proxy attaches to
+  requests, so no variable is needed. Locally, set `GEMINI_API_KEY` instead. No extra packages.
+  Never put the key in this repository: it is public.
 - Model: `gemini-3.8-flash-tts` (override with `"tts_model"`). One request per scene.
 - If the key is missing or the API fails after 3 tries, the script warns and renders with the
   Kokoro `fallback_voice`, so the video is still made. The printed JSON has `"voice_used"`.

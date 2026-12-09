@@ -216,35 +216,37 @@ def tts(lines, voice, speed, outdir):
 GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
 
 def tts_gemini(lines, voice, outdir, model=None):
-    """Henry's own cloned voice through the Gemini API. Needs GEMINI_API_KEY and
-    `pip install google-genai`. Raises on any failure so the caller can fall back to Kokoro."""
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key: raise RuntimeError("GEMINI_API_KEY is not set")
-    from google import genai
-    from google.genai import types
+    """Henry's own cloned voice through the Gemini API (REST, no SDK needed).
+    The key comes from a cloud-environment network secret that the agent proxy attaches to requests
+    for generativelanguage.googleapis.com, or from GEMINI_API_KEY if that is set.
+    Raises on any failure so the caller can fall back to Kokoro."""
+    import base64, time
     import soundfile as sf
-    client = genai.Client(api_key=key, http_options=types.HttpOptions(api_version="v1beta"))
-    cfg = types.GenerateContentConfig(temperature=1, response_modalities=["audio"],
-                                      speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(voice=voice)))
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model or GEMINI_TTS_MODEL}:generateContent"
+    headers = {"Content-Type": "application/json"}
+    if os.environ.get("GEMINI_API_KEY"): headers["x-goog-api-key"] = os.environ["GEMINI_API_KEY"]
     durs, sr = [], 24000
     for i, line in enumerate(lines):
-        pcm = bytearray(); mime = ""
+        body = json.dumps({"contents": [{"role": "user", "parts": [{"text": "## Transcript:\n" + line}]}],
+                           "generationConfig": {"temperature": 1, "responseModalities": ["AUDIO"],
+                                                "speechConfig": {"voiceConfig": {"voice": voice}}}}).encode()
         for attempt in range(3):
             try:
-                pcm = bytearray()
-                for ch in client.models.generate_content_stream(model=model or GEMINI_TTS_MODEL, config=cfg,
-                        contents=[types.Content(role="user", parts=[types.Part.from_text(text="## Transcript:\n" + line)])]):
-                    if ch.parts and ch.parts[0].inline_data and ch.parts[0].inline_data.data:
-                        pcm.extend(ch.parts[0].inline_data.data); mime = ch.parts[0].inline_data.mime_type or mime
-                if pcm: break
+                req = urllib.request.Request(url, data=body, headers=headers, method="POST")
+                with urllib.request.urlopen(req, timeout=120) as r: res = json.load(r)
+                part = next(p["inlineData"] for p in res["candidates"][0]["content"]["parts"] if "inlineData" in p)
+                break
             except Exception as e:
-                if attempt == 2: raise
-                print(f"gemini retry {i}: {e}", file=sys.stderr)
-        if not pcm: raise RuntimeError(f"no audio for scene {i + 1}")
+                detail = e.read().decode()[:300] if hasattr(e, "read") else ""
+                if attempt == 2: raise RuntimeError(f"scene {i + 1}: {e} {detail}")
+                print(f"gemini retry {i}: {e} {detail}", file=sys.stderr); time.sleep(3 * (attempt + 1))
+        pcm = base64.b64decode(part["data"]); mime = part.get("mimeType", "")
         for p in mime.split(";"):
             if p.strip().lower().startswith("rate="): sr = int(p.split("=", 1)[1])
-        a = np.frombuffer(bytes(pcm[: len(pcm) // 2 * 2]), dtype="<i2").astype(np.float32) / 32768
-        idx = np.where(np.abs(a) > 0.01)[0]; a = a[max(0, idx[0] - int(.03 * sr)):idx[-1] + int(.08 * sr)]
+        a = np.frombuffer(pcm[: len(pcm) // 2 * 2], dtype="<i2").astype(np.float32) / 32768
+        idx = np.where(np.abs(a) > 0.01)[0]
+        if len(idx) == 0: raise RuntimeError(f"silent audio for scene {i + 1}")
+        a = a[max(0, idx[0] - int(.03 * sr)):idx[-1] + int(.08 * sr)]
         sf.write(os.path.join(outdir, f"v{i:02d}.wav"), a, sr); durs.append(len(a) / sr)
     return durs, sr
 
