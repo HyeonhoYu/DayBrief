@@ -42,6 +42,20 @@ Rendering takes about 2 to 3 minutes. The script prints a JSON line with the len
 - Use a different `color` for each scene, and vary the poses.
 - Pronunciation fixes live in `PRON` in `make_short.py` ("pedagogy" is said peda-GO-jee).
 
+## Henry's own voice (Gemini TTS)
+
+Add these to a spec to narrate with Henry's cloned voice instead of Kokoro:
+
+    "tts": "gemini", "voice": "voice_vmu9msbal8bs", "fallback_voice": "am_michael"
+
+- Needs `pip install --break-system-packages -q google-genai`, the `GEMINI_API_KEY` environment
+  variable, and network access to `generativelanguage.googleapis.com`. Never put the key in this
+  repository: it is public.
+- Model: `gemini-3.8-flash-tts` (override with `"tts_model"`). One request per scene.
+- If the key is missing or the API fails after 3 tries, the script warns and renders with the
+  Kokoro `fallback_voice`, so the video is still made. The printed JSON has `"voice_used"`.
+- Speed is kept natural; the audio is sped up (no pitch change) only if a Short would pass 59 s.
+
 ## Pose catalog (`poses/poseNN.png`)
 
 59 poses of the same avatar, all standing. Pick the pose that matches what the narration says in

@@ -213,6 +213,51 @@ def tts(lines, voice, speed, outdir):
         sf.write(os.path.join(outdir, f"v{i:02d}.wav"), a, sr); durs.append(len(a) / sr)
     return durs, sr
 
+GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
+
+def tts_gemini(lines, voice, outdir, model=None):
+    """Henry's own cloned voice through the Gemini API. Needs GEMINI_API_KEY and
+    `pip install google-genai`. Raises on any failure so the caller can fall back to Kokoro."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key: raise RuntimeError("GEMINI_API_KEY is not set")
+    from google import genai
+    from google.genai import types
+    import soundfile as sf
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(api_version="v1beta"))
+    cfg = types.GenerateContentConfig(temperature=1, response_modalities=["audio"],
+                                      speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(voice=voice)))
+    durs, sr = [], 24000
+    for i, line in enumerate(lines):
+        pcm = bytearray(); mime = ""
+        for attempt in range(3):
+            try:
+                pcm = bytearray()
+                for ch in client.models.generate_content_stream(model=model or GEMINI_TTS_MODEL, config=cfg,
+                        contents=[types.Content(role="user", parts=[types.Part.from_text(text="## Transcript:\n" + line)])]):
+                    if ch.parts and ch.parts[0].inline_data and ch.parts[0].inline_data.data:
+                        pcm.extend(ch.parts[0].inline_data.data); mime = ch.parts[0].inline_data.mime_type or mime
+                if pcm: break
+            except Exception as e:
+                if attempt == 2: raise
+                print(f"gemini retry {i}: {e}", file=sys.stderr)
+        if not pcm: raise RuntimeError(f"no audio for scene {i + 1}")
+        for p in mime.split(";"):
+            if p.strip().lower().startswith("rate="): sr = int(p.split("=", 1)[1])
+        a = np.frombuffer(bytes(pcm[: len(pcm) // 2 * 2]), dtype="<i2").astype(np.float32) / 32768
+        idx = np.where(np.abs(a) > 0.01)[0]; a = a[max(0, idx[0] - int(.03 * sr)):idx[-1] + int(.08 * sr)]
+        sf.write(os.path.join(outdir, f"v{i:02d}.wav"), a, sr); durs.append(len(a) / sr)
+    return durs, sr
+
+def tempo(outdir, n, factor):
+    """Speed the recorded scene audio up by `factor` without changing pitch."""
+    import soundfile as sf
+    durs = []
+    for i in range(n):
+        p = os.path.join(outdir, f"v{i:02d}.wav"); q = p + ".tmp.wav"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", p, "-filter:a", f"atempo={factor:.3f}", q], check=True)
+        os.replace(q, p); info = sf.info(p); durs.append(info.frames / info.samplerate)
+    return durs
+
 def music(dur, path):
     sr = 44100; n = int(sr * dur); t = np.arange(n) / sr
     beat = 60 / 92; bar = beat * 4
@@ -254,10 +299,22 @@ def main(spec_path, out_path):
     lines = [s["line"] for s in scenes]
     speed = float(spec.get("speed", 1.1)); voice = spec.get("voice", "am_michael")
     LEAD, TAIL = 0.25, 0.45
-    while True:
+    voice_used = None
+    if spec.get("tts") == "gemini":
+        try:
+            ND, SR = tts_gemini(lines, voice, work, spec.get("tts_model"))
+            pad = len(ND) * (LEAD + TAIL) + 0.9; speed = 1.0
+            if not land and sum(ND) + pad > 59.0:
+                speed = round(min(1.25, sum(ND) / (59.0 - pad)) + 0.005, 3)
+                ND = tempo(work, len(ND), speed)
+            total = sum(ND) + pad; voice_used = "gemini:" + voice
+        except Exception as e:
+            print(f"WARNING: Gemini voice failed ({e}); using Kokoro {spec.get('fallback_voice', 'am_michael')}", file=sys.stderr)
+            voice = spec.get("fallback_voice", "am_michael"); speed = float(spec.get("speed", 1.1))
+    while voice_used is None:
         ND, SR = tts(lines, voice, speed, work)
         total = sum(LEAD + d + TAIL for d in ND) + 0.9
-        if land or total <= 59.0 or speed >= 1.25: break
+        if land or total <= 59.0 or speed >= 1.25: voice_used = "kokoro:" + voice; break
         speed = round(speed + 0.05, 2)
     if not land and total > 59.5: print(f"WARNING: video is {total:.1f}s; shorten the lines")
     n = len(scenes)
@@ -424,7 +481,7 @@ def main(spec_path, out_path):
             lf = font(BLACK, 54); lw = lf.getlength(th["label"]) + 60
             dd.rounded_rectangle((110, y + 20, 110 + lw, y + 110), 45, fill=tcol); dd.text((140, y + 32), th["label"], font=lf, fill=INK)
         tim.convert("RGB").resize((1280, 720), Image.LANCZOS).save(os.path.splitext(out_path)[0] + "_thumb.jpg", quality=90)
-    print(json.dumps({"out": out_path, "seconds": round(TOTAL, 1), "speed": speed, "bytes": os.path.getsize(out_path), "scene_starts": [round(x, 1) for x in OFFS]}))
+    print(json.dumps({"out": out_path, "seconds": round(TOTAL, 1), "speed": speed, "voice_used": voice_used, "bytes": os.path.getsize(out_path), "scene_starts": [round(x, 1) for x in OFFS]}))
 
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])
