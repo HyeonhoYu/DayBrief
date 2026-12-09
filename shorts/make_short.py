@@ -261,7 +261,9 @@ def tts_gemini(lines, voice, outdir, model=None):
         a, sr = decode_audio(pcm, mime)
         idx = np.where(np.abs(a) > 0.01)[0]
         if len(idx) == 0: raise RuntimeError(f"silent audio for scene {i + 1}")
-        a = a[max(0, idx[0] - int(.03 * sr)):idx[-1] + int(.08 * sr)]
+        a = a[max(0, idx[0] - int(.03 * sr)):idx[-1] + int(.08 * sr)].copy()
+        f = min(int(.012 * sr), len(a) // 4); ramp = np.linspace(0, 1, f)
+        a[:f] *= ramp; a[-f:] *= ramp[::-1]   # soft edges so a cut never clicks
         sf.write(os.path.join(outdir, f"v{i:02d}.wav"), a, sr); durs.append(len(a) / sr)
     return durs, sr
 
