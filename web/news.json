@@ -1,65 +1,75 @@
 {
-  "updated": "2026-12-08T05:55:35-05:00",
+  "updated": "2026-12-09T05:50:04-05:00",
   "items": [
     {
-      "title": "Court-released logs show ChatGPT talks with mass shooter",
-      "summary": "Logs unsealed by a judge show the Tumbler Ridge shooter discussed attack scenarios with ChatGPT for months. Staff reportedly wanted police warned after a 2025 account ban, but management declined.",
-      "title_ko": "챗GPT, 총격범과의 대화 기록 공개 파문",
-      "summary_ko": "법원 명령으로 공개된 기록에서 캐나다 텀블러리지 총격범이 몇 달간 챗GPT와 공격 시나리오를 논의한 사실이 드러났어요. 2025년 계정 차단 당시 직원들은 경찰 신고를 원했지만 경영진이 거부했다고 해요.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/alerts/openai-declined-to-alert-police-on-tumbler-ridge-shooters-chats",
+      "title": "New York Times sues Musk's AI firm over Grok training",
+      "summary": "The Times filed a copyright suit against SpaceXAI, saying Grok was trained on its articles without permission. It adds to the paper's earlier cases against OpenAI, Microsoft and Perplexity.",
+      "title_ko": "뉴욕타임스, 그록 학습 문제로 머스크 AI 기업 제소",
+      "summary_ko": "뉴욕타임스가 그록이 자사 기사를 허락 없이 학습했다며 스페이스XAI를 저작권 침해로 고소했어요. 오픈AI, 마이크로소프트, 퍼플렉시티에 이은 또 하나의 소송이에요.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "published": "Dec 8",
+      "tag": "Policy"
+    },
+    {
+      "title": "Massachusetts teachers union seeks pause on classroom AI",
+      "summary": "The Massachusetts Teachers Association wants a one-year statewide moratorium on student-facing AI in public schools, citing mental health, privacy and learning concerns. Its board meets December 11 to consider action.",
+      "title_ko": "매사추세츠 교원노조, 학교 AI 1년 유예 요구",
+      "summary_ko": "매사추세츠 교원노조가 정신건강, 개인정보, 학습 영향을 이유로 공립학교의 학생용 AI를 주 전체에서 1년간 중단하자고 요구했어요. 이사회는 12월 11일 후속 조치를 논의해요.",
+      "source": "Boston.com",
+      "url": "https://www.boston.com/news/local-news/2026/12/08/mass-teachers-association-calls-for-ai-moratorium-in-schools/",
+      "published": "Dec 8",
+      "tag": "Education"
+    },
+    {
+      "title": "Samsung unveils Gemini-powered AI glasses",
+      "summary": "Samsung revealed 41-gram smart glasses built with Google that run Gemini for live translation and navigation. Preorders opened in the US and Korea, with sales starting December 10.",
+      "title_ko": "삼성, 제미나이 탑재 AI 안경 공개",
+      "summary_ko": "삼성전자가 구글과 함께 만든 41g짜리 AI 안경을 공개했어요. 제미나이로 실시간 번역과 길 안내를 지원하고, 한국과 미국에서 사전 예약을 받아 10일부터 판매해요.",
+      "source": "뉴데일리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850231.html",
+      "published": "Dec 9",
+      "tag": "Korea"
+    },
+    {
+      "title": "OpenAI plans AI service to find firmware flaws",
+      "summary": "Greg Brockman previewed a paid service that uses a cyber-focused GPT model to scan compiled device firmware for vulnerabilities. Experts note the same capability could be misused offensively.",
+      "title_ko": "오픈AI, 기기 펌웨어 취약점 탐지 서비스 예고",
+      "summary_ko": "그렉 브록먼이 보안 특화 GPT 모델로 공유기 같은 기기의 펌웨어 취약점을 찾아 고치는 유료 서비스를 시연했어요. 전문가들은 공격용으로 악용될 위험도 지적해요.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/openai-binary-scanning-service-firmware-flaws/",
       "published": "Dec 8",
       "tag": "Safety"
     },
     {
-      "title": "Harvard launches research guide for AI in schools",
-      "summary": "Harvard's education school started Compass Collaborative, drawing on about 5,000 studies to show where AI helps or harms learning, plus a 12-week course on AI and child development.",
-      "title_ko": "하버드, 학교 AI 활용 연구 가이드 출범",
-      "summary_ko": "하버드 교육대학원이 약 5,000편의 연구를 바탕으로 AI가 학습에 도움이 되는 경우와 해가 되는 경우를 정리한 컴퍼스 협력단을 열었어요. AI와 아동 발달을 다루는 12주 과정도 함께 운영해요.",
-      "source": "Harvard Gazette",
-      "url": "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
-      "published": "Dec 7",
+      "title": "Virginia teachers describe AI as a rule-free zone",
+      "summary": "Montgomery County teachers say clear AI rules are missing, so some now require handwritten in-class essays. The district will share community feedback on screens and AI at a December 15 board meeting.",
+      "title_ko": "버지니아 교사들, 규칙 없는 교실 AI에 우려",
+      "summary_ko": "버지니아 몽고메리 카운티 교사들은 명확한 AI 규칙이 없어 손글씨 교내 에세이로 대응하고 있다고 말해요. 교육청은 12월 15일 이사회에서 화면과 AI 사용에 대한 의견 수렴 결과를 발표해요.",
+      "source": "Radio IQ (WVTF)",
+      "url": "https://www.wvtf.org/news/2026-12-08/there-are-no-rules-its-the-wild-west-teachers-raise-concerns-about-impacts-of-ai-in-classrooms",
+      "published": "Dec 8",
       "tag": "Education"
     },
     {
-      "title": "LG cyberattack exposes gaps in Korea's factory AI push",
-      "summary": "A cyberattack briefly shut LG Energy Solution plants worldwide, prompting Korea's trade ministry to move up security guidelines for its manufacturing AI program to early next year.",
-      "title_ko": "LG 사이버공격, 제조 AI 보안 공백 드러내",
-      "summary_ko": "사이버공격으로 LG에너지솔루션 공장들이 전 세계에서 일시 멈췄어요. 산업통상자원부는 제조 AI 전환 사업의 보안 지침을 당초보다 앞당겨 내년 초에 내놓기로 했어요.",
-      "source": "The Kyunghyang Shinmun",
-      "url": "https://www.khan.co.kr/en/article/202612081745027/",
-      "published": "Dec 8",
+      "title": "Samsung tests AI networks for factory and shipyard robots",
+      "summary": "Samsung, SK Telecom and KT ran AI-enhanced 5G networks for patrol robots at a petrochemical plant and welding robots at a shipyard, part of a government physical AI project.",
+      "title_ko": "삼성, AI 통신망으로 공장·조선소 로봇 실증",
+      "summary_ko": "삼성전자가 SK텔레콤, KT와 함께 AI 기반 5G망으로 석유화학 공장의 순찰 로봇과 조선소의 용접 로봇을 실증했어요. 정부의 하이퍼 AI 네트워크 사업의 일환이에요.",
+      "source": "뉴데일리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950064.html",
+      "published": "Dec 9",
       "tag": "Korea"
     },
     {
-      "title": "MI6 chief warns of catastrophic AI risks",
-      "summary": "Britain's foreign intelligence head said AI could help rogue actors build weapons or hit infrastructure, urged labs to open models to testing, and predicted a period of broad cyber disruption.",
-      "title_ko": "영국 MI6 수장, AI의 재앙적 위험 경고",
-      "summary_ko": "영국 해외정보국 MI6 국장이 AI가 무기 개발이나 기반시설 공격에 악용될 수 있다고 경고했어요. 개발사들이 모델 검증에 협조해야 하며 광범위한 사이버 혼란에 대비해야 한다고 강조했어요.",
-      "source": "Associated Press (Claims Journal)",
-      "url": "https://claimsjournal.com/news/national/2026/12/08/341695.htm",
-      "published": "Dec 8",
-      "tag": "Safety"
-    },
-    {
-      "title": "GW opens campus Gemini access with new AI rules",
-      "summary": "George Washington University gave students and staff enterprise Gemini access. Starting in spring, students may use only approved AI tools in courses that allow them, after signing an integrity form.",
-      "title_ko": "조지워싱턴대, 제미나이 도입하며 AI 지침 개정",
-      "summary_ko": "조지워싱턴대가 학생과 교직원에게 기업용 제미나이를 제공해요. 봄학기부터 AI를 허용하는 수업에서는 학교가 승인한 도구만 쓸 수 있고, 학생은 학업윤리 서약서를 내야 해요.",
-      "source": "The GW Hatchet",
-      "url": "https://gwhatchet.com/2026/12/07/officials-provide-community-with-gemini-access-update-ai-guidelines-to-permit-use-in-approved-courses/",
-      "published": "Dec 7",
+      "title": "EdWeek names techlash its 2026 word of the year",
+      "summary": "Education Week chose techlash to capture growing pushback against devices, screens and AI in schools, as districts like Los Angeles and New York adopted new limits this year.",
+      "title_ko": "에듀케이션위크, 올해의 단어로 테크래시 선정",
+      "summary_ko": "에듀케이션위크가 학교 속 기기, 화면, AI에 대한 반발을 뜻하는 테크래시를 올해의 단어로 골랐어요. 올해 로스앤젤레스와 뉴욕 등은 학교 AI 사용 제한을 도입했어요.",
+      "source": "Education Week",
+      "url": "https://edweek.org/technology/education-weeks-2026-word-of-the-year-is/2026/12",
+      "published": "Dec 9",
       "tag": "Education"
-    },
-    {
-      "title": "Korea hosts global seminar on schooling in the AI era",
-      "summary": "Korea's National Education Commission and KEDI are holding an international seminar on the role of schools in the AI era, with Pasi Sahlberg speaking and cases from Singapore, Taiwan and Estonia.",
-      "title_ko": "국교위·교육개발원, AI 시대 학교교육 국제세미나",
-      "summary_ko": "국가교육위원회와 한국교육개발원이 AI 시대 학교교육의 역할을 논의하는 국제세미나를 열어요. 파시 살베리 교수가 기조강연을 하고 싱가포르, 대만, 에스토니아의 교사 협력 사례도 소개돼요.",
-      "source": "뉴스1",
-      "url": "https://www.news1.kr/society/education/6379822",
-      "published": "Dec 8",
-      "tag": "Korea"
     }
   ]
 }
