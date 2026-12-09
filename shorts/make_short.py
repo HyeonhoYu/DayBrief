@@ -40,6 +40,27 @@ BLACK = "InterDisplay-Black.otf"; BOLD = "InterDisplay-Bold.otf"; SEMI = "InterD
 INK = (14, 22, 40); TEXT = (246, 243, 236); MUTED = (150, 164, 186)
 COLORS = {"yellow": (255, 201, 74), "coral": (255, 104, 88), "mint": (88, 222, 176), "sky": (104, 164, 255), "lilac": (178, 140, 255)}
 CARD2 = (40, 56, 86)
+# theme-dependent colours (see use_theme); defaults are the original dark look
+BG_TOP = (14, 22, 40); BG_BOT = (22, 28, 58); GRID = (24, 34, 56); BAR_BG = (45, 60, 88)
+PILL_TEXT = INK; STROKE = (10, 14, 26); PART_MIX = 0.25; GLOW_RGBA = (255, 214, 150, 70); BLOB_A = 80
+THEMES = {
+    "dark": dict(TEXT=(246, 243, 236), MUTED=(150, 164, 186), BG_TOP=(14, 22, 40), BG_BOT=(22, 28, 58), GRID=(24, 34, 56),
+                 BAR_BG=(45, 60, 88), PILL_TEXT=(14, 22, 40), STROKE=(10, 14, 26), PART_MIX=0.25,
+                 GLOW_RGBA=(255, 214, 150, 70), BLOB_A=80,
+                 COLORS={"yellow": (255, 201, 74), "coral": (255, 104, 88), "mint": (88, 222, 176), "sky": (104, 164, 255), "lilac": (178, 140, 255)}),
+    # light: soft off-white page, navy text, deeper accents that read on a light background
+    "light": dict(TEXT=(24, 32, 56), MUTED=(108, 116, 134), BG_TOP=(250, 248, 243), BG_BOT=(240, 237, 230), GRID=(234, 230, 222),
+                  BAR_BG=(224, 220, 212), PILL_TEXT=(255, 255, 255), STROKE=(255, 255, 255), PART_MIX=0.10,
+                  GLOW_RGBA=(255, 226, 180, 90), BLOB_A=55,
+                  COLORS={"yellow": (196, 128, 0), "coral": (222, 72, 56), "mint": (16, 146, 106), "sky": (38, 106, 214), "lilac": (122, 80, 210)}),
+}
+def use_theme(name):
+    global TEXT, MUTED, BG_TOP, BG_BOT, GRID, BAR_BG, PILL_TEXT, STROKE, PART_MIX, GLOW_RGBA, BLOB_A
+    th = THEMES.get(name, THEMES["dark"])
+    TEXT, MUTED, BG_TOP, BG_BOT, GRID = th["TEXT"], th["MUTED"], th["BG_TOP"], th["BG_BOT"], th["GRID"]
+    BAR_BG, PILL_TEXT, STROKE, PART_MIX = th["BAR_BG"], th["PILL_TEXT"], th["STROKE"], th["PART_MIX"]
+    GLOW_RGBA, BLOB_A = th["GLOW_RGBA"], th["BLOB_A"]
+    COLORS.clear(); COLORS.update(th["COLORS"]); _bl.clear()
 
 def cl(p): return max(0.0, min(1.0, p))
 def eout(p): p = cl(p); return 1 - (1 - p) ** 3
@@ -92,7 +113,7 @@ def pill(label, color, size=40):
     im = Image.new("RGBA", (w * 2, h * 2), (0, 0, 0, 0))
     ImageDraw.Draw(im).rounded_rectangle((0, 0, w * 2, h * 2), h, fill=color)
     im = im.resize((w, h), Image.LANCZOS)
-    ImageDraw.Draw(im).text((35, 18), label, font=fnt, fill=INK)
+    ImageDraw.Draw(im).text((35, 18), label, font=fnt, fill=PILL_TEXT)
     return im
 
 # ---------------- background ----------------
@@ -100,11 +121,11 @@ BASE = None; PARTS = []
 def use_layout(fmt):
     global L, W, H, X0, X1, CW, PH, BASE, PARTS, _glow
     L = LAYOUTS[fmt]; W, H, X0, X1, PH = L["W"], L["H"], L["X0"], L["X1"], L["PH"]; CW = X1 - X0
-    BASE = Image.new("RGB", (W, H), INK); g = ImageDraw.Draw(BASE)
+    BASE = Image.new("RGB", (W, H), BG_TOP); g = ImageDraw.Draw(BASE)
     for y in range(H):
-        k = y / H; g.line([(0, y), (W, y)], fill=(int(14 + 8 * k), int(22 + 6 * k), int(40 + 18 * k)))
-    for gx in range(0, W, 90): g.line([(gx, 0), (gx, H)], fill=(24, 34, 56))
-    for gy in range(0, H, 90): g.line([(0, gy), (W, gy)], fill=(24, 34, 56))
+        k = y / H; g.line([(0, y), (W, y)], fill=tuple(int(BG_TOP[c] + (BG_BOT[c] - BG_TOP[c]) * k) for c in range(3)))
+    for gx in range(0, W, 90): g.line([(gx, 0), (gx, H)], fill=GRID)
+    for gy in range(0, H, 90): g.line([(0, gy), (W, gy)], fill=GRID)
     rnd = random.Random(7)
     PARTS = [(rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(3, 7), rnd.uniform(10, 30), rnd.random() * 6) for _ in range(40)]
     _glow = None; _scaled.clear()
@@ -112,7 +133,7 @@ _bl = {}
 def blob(c, r):
     if (c, r) not in _bl:
         s = 2 * r + 240; im = Image.new("RGBA", (s, s), (0, 0, 0, 0))
-        ImageDraw.Draw(im).ellipse((120, 120, 120 + 2 * r, 120 + 2 * r), fill=c + (80,))
+        ImageDraw.Draw(im).ellipse((120, 120, 120 + 2 * r, 120 + 2 * r), fill=c + (BLOB_A,))
         _bl[(c, r)] = im.filter(ImageFilter.GaussianBlur(100))
     return _bl[(c, r)]
 def background(T, a1, a2):
@@ -123,7 +144,7 @@ def background(T, a1, a2):
     d = ImageDraw.Draw(im)
     for x, y, r, sp, ph in PARTS:
         yy = (y - T * sp) % H; a = 0.5 + 0.5 * math.sin(T * 1.3 + ph)
-        d.ellipse((x - r, yy - r, x + r, yy + r), fill=tuple(int(INK[k] + (TEXT[k] - INK[k]) * 0.25 * a) for k in range(3)))
+        d.ellipse((x - r, yy - r, x + r, yy + r), fill=tuple(int(BG_TOP[k] + (TEXT[k] - BG_TOP[k]) * PART_MIX * a) for k in range(3)))
     return im
 
 def wipe(im, t, color):
@@ -180,7 +201,7 @@ _glow = None
 def stage(im):
     global _glow
     if _glow is None:
-        g = Image.new("RGBA", (1000, 1000), (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse((150, 150, 850, 850), fill=(255, 214, 150, 70))
+        g = Image.new("RGBA", (1000, 1000), (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse((150, 150, 850, 850), fill=GLOW_RGBA)
         _glow = g.filter(ImageFilter.GaussianBlur(110))
     im.paste(_glow, L["GLOW"], _glow)
     cx, fy, sw = L["AV_CX"], L["AV_FEET"], L["SHADOW_W"]
@@ -357,6 +378,7 @@ def music(dur, path):
 # ---------------- main ----------------
 def main(spec_path, out_path):
     spec = json.load(open(spec_path))
+    use_theme(spec.get("theme", "dark"))
     fmt = spec.get("format", "portrait"); use_layout(fmt); land = fmt == "landscape"
     scenes = spec["scenes"]
     assert (3 <= len(scenes) <= 40) if land else (3 <= len(scenes) <= 7), "portrait: 3 to 7 scenes; landscape: 3 to 40"
@@ -436,7 +458,7 @@ def main(spec_path, out_path):
     def cap_img(s):
         if s not in _ci:
             tw = int(cf.getlength(s)); im = Image.new("RGBA", (tw + 60, 110), (0, 0, 0, 0))
-            ImageDraw.Draw(im).text((30, 18), s, font=cf, fill=TEXT, stroke_width=9, stroke_fill=(10, 14, 26)); _ci[s] = im
+            ImageDraw.Draw(im).text((30, 18), s, font=cf, fill=TEXT, stroke_width=9, stroke_fill=STROKE); _ci[s] = im
         return _ci[s]
 
     random.seed(3); BL = []; tt = 1.2
@@ -474,12 +496,12 @@ def main(spec_path, out_path):
         d.text((X0, L["SERIES_Y"]), series, font=font(BOLD, 34), fill=MUTED)
         by = L["BAR_Y"]
         if land:
-            d.rounded_rectangle((X0, by, X1, by + 10), 5, fill=(45, 60, 88))
+            d.rounded_rectangle((X0, by, X1, by + 10), 5, fill=BAR_BG)
             d.rounded_rectangle((X0, by, X0 + max(10, CW * cl(T / TOTAL)), by + 10), 5, fill=COLORS["yellow"])
         else:
             gap = 12; sw = (CW - gap * (n - 1)) / n
             for q in range(n):
-                x = X0 + q * (sw + gap); d.rounded_rectangle((x, by, x + sw, by + 10), 5, fill=(45, 60, 88))
+                x = X0 + q * (sw + gap); d.rounded_rectangle((x, by, x + sw, by + 10), 5, fill=BAR_BG)
                 fl = 1 if q < i else (cl(t / dur) if q == i else 0)
                 if fl > 0: d.rounded_rectangle((x, by, x + max(10, sw * fl), by + 10), 5, fill=COLORS["yellow"])
         ex = 1 - eout((t - (dur - 0.3)) / 0.3) if t > dur - 0.3 else 1
@@ -540,11 +562,11 @@ def main(spec_path, out_path):
             x = 110
             for w in ln.split():
                 c = tcol if w.lower().strip(".,?!:") in acc else TEXT
-                dd.text((x, y), w, font=f, fill=c, stroke_width=6, stroke_fill=(10, 14, 26)); x += f.getlength(w + " ")
+                dd.text((x, y), w, font=f, fill=c, stroke_width=6, stroke_fill=STROKE); x += f.getlength(w + " ")
             y += 160
         if th.get("label"):
             lf = font(BLACK, 54); lw = lf.getlength(th["label"]) + 60
-            dd.rounded_rectangle((110, y + 20, 110 + lw, y + 110), 45, fill=tcol); dd.text((140, y + 32), th["label"], font=lf, fill=INK)
+            dd.rounded_rectangle((110, y + 20, 110 + lw, y + 110), 45, fill=tcol); dd.text((140, y + 32), th["label"], font=lf, fill=PILL_TEXT)
         tim.convert("RGB").resize((1280, 720), Image.LANCZOS).save(os.path.splitext(out_path)[0] + "_thumb.jpg", quality=90)
     print(json.dumps({"out": out_path, "seconds": round(TOTAL, 1), "speed": speed, "voice_used": voice_used, "bytes": os.path.getsize(out_path), "scene_starts": [round(x, 1) for x in OFFS]}))
 
