@@ -1,85 +1,65 @@
 {
-  "updated": "2026-12-10T05:45:11-05:00",
+  "updated": "2026-12-11T05:50:00-05:00",
   "items": [
     {
-      "title": "Google opens Gemini business agent to all, adds Claude",
-      "summary": "Google began a global rollout of its Gemini agent for companies of every size. Admins can now plug in Anthropic's Claude models, with OpenAI models expected in preview next week.",
-      "title_ko": "구글, 제미나이 업무 에이전트 전면 개방하고 클로드 탑재",
-      "summary_ko": "구글이 모든 규모의 기업을 대상으로 제미나이 업무용 에이전트를 전 세계에 단계적으로 공개했어요. 관리자는 이제 앤트로픽의 클로드 모델을 쓸 수 있고, 오픈AI 모델도 다음 주 미리보기로 추가될 예정이에요.",
-      "source": "TECHi",
-      "url": "https://www.techi.com/google-gemini-agent-global-rollout-claude-openai-models/",
+      "title": "ChatGPT adds steps to cut off violent conversations",
+      "summary": "OpenAI, working with the group Moonshot, now warns users fixated on violence, can end risky chats, and may pause accounts for 24 hours. Parents of linked teen accounts may be notified.",
+      "title_ko": "챗GPT, 폭력적 대화 차단 단계 도입",
+      "summary_ko": "오픈AI가 안전단체 문샷과 함께 폭력에 집착하는 사용자에게 경고하고, 위험한 대화를 종료하며, 계정을 24시간 정지할 수 있는 조치를 도입했어요. 연결된 청소년 계정의 보호자에게도 알림이 갈 수 있어요.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
       "published": "Dec 9",
-      "tag": "Industry"
+      "tag": "Safety"
     },
     {
-      "title": "Korea sets 10-year exam ban for AI cheating",
-      "summary": "The National Assembly voted 222-0 to bar students caught in serious cheating on the CSAT or university entrance exams, including with AI devices, from retesting for 10 years instead of one.",
-      "title_ko": "수능 AI 부정행위, 응시 제한 10년으로 강화",
-      "summary_ko": "국회가 AI 기기 사용 등 수능과 대입 시험의 중대한 부정행위자를 1년이 아닌 10년간 응시하지 못하게 하는 고등교육법 개정안을 222대 0으로 통과시켰어요.",
-      "source": "The Korea Herald",
-      "url": "https://www.koreaherald.com/article/10966078",
-      "published": "Dec 10",
-      "tag": "Korea"
-    },
-    {
-      "title": "Study links teacher AI materials to lower student motivation",
-      "summary": "A year-long working paper across 14 Turkish schools found students lost some intrinsic motivation when teachers built lessons with a GPT tool. Average test scores held steady, but weaker teachers' students slipped.",
-      "title_ko": "교사의 AI 수업자료, 학생 학습 동기 낮춰",
-      "summary_ko": "튀르키예 14개 학교에서 1년간 진행한 연구에서 교사가 GPT 도구로 수업자료를 만들자 학생의 내적 동기가 떨어졌어요. 평균 성적은 비슷했지만, 역량이 낮은 교사의 학생들은 성적이 하락했어요.",
-      "source": "Gadget Review via Yahoo News",
-      "url": "https://www.yahoo.com/news/science/articles/students-less-motivated-learn-teachers-181056753.html",
-      "published": "Dec 9",
-      "tag": "Education"
-    },
-    {
-      "title": "Claude helps spot a possible new dwarf planet",
-      "summary": "A Toronto PhD student used Claude to search public telescope data, and within hours it flagged an object roughly 700 to 900 km wide. An MIT team independently found the same candidate.",
-      "title_ko": "클로드, 새 왜소행성 후보 발견에 기여",
-      "summary_ko": "토론토대 박사과정생이 클로드로 공개 망원경 데이터를 분석하자 몇 시간 만에 지름 약 700에서 900km의 천체를 찾아냈어요. MIT 연구팀도 같은 후보를 독립적으로 확인했어요.",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "published": "Dec 9",
-      "tag": "Research"
-    },
-    {
-      "title": "Digital Promise releases free AI literacy pathways",
-      "summary": "The nonprofit launched free toolkits that take students from middle school AI basics to high school credentials, with classroom routines, a teacher workbook and prompts on bias and privacy.",
-      "title_ko": "디지털 프로미스, 무료 AI 리터러시 경로 공개",
-      "summary_ko": "비영리단체 디지털 프로미스가 중학교 AI 기초부터 고등학교 자격 과정까지 잇는 무료 교육 자료를 내놨어요. 수업 루틴, 교사용 워크북, 편향과 개인정보를 다루는 활동이 포함돼요.",
-      "source": "PR Newswire",
-      "url": "https://prnewswire.com/news-releases/digital-promise-launches-free-ai-ready-learning-pathways-to-prepare-students-for-an-ai-driven-workforce-302961379.html",
-      "published": "Dec 9",
-      "tag": "Education"
-    },
-    {
-      "title": "Samsung and SK Hynix rally on AI memory demand",
-      "summary": "Samsung rose about 4.6% and SK Hynix about 6.1% in early Seoul trading, as analysts pointed to server memory shortages driven by US big tech's AI buildout.",
-      "title_ko": "AI 메모리 수요에 삼성전자·SK하이닉스 급등",
-      "summary_ko": "10일 장 초반 삼성전자는 약 4.6%, SK하이닉스는 약 6.1% 올랐어요. 증권가는 미국 빅테크의 AI 투자로 서버 메모리 공급 부족이 이어지고 있다고 분석했어요.",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121009376",
-      "published": "Dec 10",
-      "tag": "Korea"
-    },
-    {
-      "title": "Meta's Muse Ember 1.1 gets smarter and cheaper",
-      "summary": "Meta's updated model scored five points higher on an independent intelligence index at lower cost per task, though its hallucination rate on a knowledge test rose.",
-      "title_ko": "메타 뮤즈 엠버 1.1, 성능 높이고 비용 낮춰",
-      "summary_ko": "메타의 새 모델이 독립 평가 지수에서 이전보다 5점 높은 점수를 받았고 작업당 비용도 줄었어요. 다만 지식 평가에서 환각 비율은 오히려 높아졌어요.",
-      "source": "Artificial Analysis",
-      "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
-      "published": "Dec 9",
-      "tag": "Models"
-    },
-    {
-      "title": "Principals weigh when to slow down school AI",
-      "summary": "Education Week reports that teacher AI use may be leveling off as cheating, abusive deepfakes and privacy worries mount, while at least 11 states now have comprehensive school AI policies.",
-      "title_ko": "학교 AI, 속도 조절 고민하는 교장들",
-      "summary_ko": "에듀케이션위크는 부정행위, 악의적 딥페이크, 개인정보 우려가 커지면서 교사의 AI 사용 증가세가 주춤하고 있다고 전했어요. 현재 최소 11개 주가 학교 AI 종합 정책을 마련했어요.",
+      "title": "50+ education groups press Google on school search",
+      "summary": "Unions, PTA and district leaders asked Google to let schools turn off AI Overviews while keeping Search, pause Workspace for Education changes, and hold listening sessions with educators.",
+      "title_ko": "교육단체 50여 곳, 구글에 학교 검색 정책 재고 요구",
+      "summary_ko": "교원노조, 학부모단체, 교육감 단체 등이 구글에 AI 개요 없이도 학교에서 검색을 쓸 수 있게 해 달라고 요청했어요. 교육용 워크스페이스 변경을 멈추고 교육자 의견을 듣는 자리도 요구했어요.",
       "source": "Education Week",
-      "url": "https://www.edweek.org/leadership/ai-in-schools-in-2026-6-lessons-for-principals-on-when-to-hit-the-brakes/2026/12",
+      "url": "https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12",
+      "published": "Dec 10",
+      "tag": "Education"
+    },
+    {
+      "title": "Microsoft asks Congress for power to halt risky AI",
+      "summary": "Brad Smith urged a bipartisan law by mid-2027 requiring government testing of frontier models, with authority to delay dangerous releases, plus compute customer checks and AI incident planning.",
+      "title_ko": "마이크로소프트, 위험 AI 출시 중단 권한 입법 촉구",
+      "summary_ko": "브래드 스미스 사장이 2027년 상반기까지 최첨단 AI 모델을 정부가 평가하고 위험한 출시는 늦출 수 있게 하는 초당적 법안을 의회에 요구했어요. 컴퓨팅 구매 고객 확인과 AI 사고 대비도 포함됐어요.",
+      "source": "GeekWire",
+      "url": "https://geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases",
+      "published": "Dec 8",
+      "tag": "Policy"
+    },
+    {
+      "title": "Korea debates teachers' final say over AI grading",
+      "summary": "A KEDI policy forum on Dec 12 examines legal grounds for teachers to review AI-generated scores, protection of student data, and how private edtech algorithms shape learning paths.",
+      "title_ko": "AI 채점, 최종 평가는 교사가… 법제 논의",
+      "summary_ko": "한국교육개발원이 12일 정책포럼을 열고 AI가 낸 평가 결과를 교사가 검토해 최종 판단하는 법적 근거를 논의해요. 학생 교육데이터 보호와 민간 에듀테크 알고리즘의 영향도 다뤄요.",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261211000214",
+      "published": "Dec 11",
+      "tag": "Korea"
+    },
+    {
+      "title": "Massachusetts teachers union seeks school AI pause",
+      "summary": "The 117,000-member MTA wants a one-year statewide moratorium on student-facing AI, citing mental health, privacy and student-teacher bonds. Its board takes up the proposal on Dec 11.",
+      "title_ko": "매사추세츠 교원노조, 학교 AI 일시 중단 요구",
+      "summary_ko": "조합원 11만 7천 명의 매사추세츠 교원노조가 학생용 AI를 1년간 주 전체에서 중단하자고 제안했어요. 정신건강, 개인정보, 사제 관계를 이유로 들었고 11일 이사회에서 논의해요.",
+      "source": "Boston.com",
+      "url": "https://www.boston.com/news/local-news/2026/12/08/mass-teachers-association-calls-for-ai-moratorium-in-schools/",
       "published": "Dec 8",
       "tag": "Education"
+    },
+    {
+      "title": "Naver readies its AI agent Bud for launch",
+      "summary": "Naver's personal agent could debut as soon as Dec 16, linking to its maps, Place, Pay and shopping services to compete with Google and Meta agents already in Korea.",
+      "title_ko": "네이버 AI 에이전트 '버드', 이르면 16일 출시",
+      "summary_ko": "네이버의 개인 AI 에이전트가 이르면 16일 공개될 예정이에요. 지도, 플레이스, 네이버페이, 쇼핑과 연동해 이미 국내에 진출한 구글, 메타의 에이전트와 경쟁해요.",
+      "source": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/business/2026/12/11/navers-ai-agent-bud-set-to-launch-as-early-as-dec-16",
+      "published": "Dec 11",
+      "tag": "Korea"
     }
   ]
 }
