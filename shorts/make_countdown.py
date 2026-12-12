@@ -9,8 +9,11 @@ Spec:
 {
   "voice": "Zephyr",                          Gemini preset voice (or Henry's "voice_..." id)
   "tts_style": "Excited, fast, ...",          speaking direction for every line
+  "voice_pitch": 3,                           optional: raise the voice this many semitones (sounds younger)
   "art_style": "bright 3D cartoon, ...",      added to every picture prompt
-  "mascot": true,                             the channel mascot (shorts/mascot) hosts every scene
+  "mascot": true,                             Mochi, the channel mascot (shorts/mascot), hosts every scene
+  "mascot_hat": "santa",                      optional hat from shorts/mascot/props (fits the topic)
+  "mascot_outfit": "mittens",                 optional outfit folder (red mittens) for cold or holiday topics
   "images_dir": "optional folder with i00.png... to reuse pictures instead of making new ones",
   "scenes": [
     {"line": "Narration", "badge": "#5", "title": "The Early Bird", "image": "picture prompt",
@@ -213,14 +216,36 @@ MASCOT_POSES = ["wave", "point", "shock", "laugh", "think", "thumbs", "shrug", "
 MASCOT_LAYOUT = ("Keep the top fifth as simple background with no faces. Put the main subject and faces between 20% and 50% "
                  "of the height. Keep the lower half calm and simple (floor, table top or ground) with nothing important in it, "
                  "because a host character and captions will stand there.")
-MASCOT_H, MASCOT_FEET, CAP_Y_MASCOT = 600, 1735, 1035
+MASCOT_H, MASCOT_FEET, CAP_Y_MASCOT = 430, 1735, 1035
 
-def load_mascot():
+MASCOT_HATS = sorted(f[:-4] for f in os.listdir(os.path.join(MASCOT_DIR, "props"))) if os.path.isdir(os.path.join(MASCOT_DIR, "props")) else []
+
+def with_hat(im, hat):
+    """Put a hat sticker on Mochi's head: sized to the head, sitting a little over the top edge."""
+    a = np.asarray(im)[:, :, 3]
+    ys, xs = np.where(a > 40)
+    top = ys.min(); band = xs[ys < top + max(8, int(0.25 * (ys.max() - top)))]
+    cx = (band.min() + band.max()) / 2 if len(band) else im.width / 2
+    w = int(0.62 * (xs.max() - xs.min()))
+    h_im = hat.resize((w, int(hat.height * w / hat.width)), Image.LANCZOS)
+    sink = int(0.22 * h_im.height)
+    extra = max(0, h_im.height - sink - top)
+    out = Image.new("RGBA", (im.width, im.height + extra), (0, 0, 0, 0))
+    out.paste(im, (0, extra), im)
+    out.alpha_composite(h_im, (int(cx - w / 2), top + extra - h_im.height + sink))
+    return out
+
+def load_mascot(hat=None, outfit=None):
+    """outfit "mittens" uses shorts/mascot/mittens/; hat is a name from shorts/mascot/props/ (or None)."""
+    folder = os.path.join(MASCOT_DIR, outfit) if outfit and os.path.isdir(os.path.join(MASCOT_DIR, outfit)) else MASCOT_DIR
+    hat_im = Image.open(os.path.join(MASCOT_DIR, "props", hat + ".png")).convert("RGBA") if hat in MASCOT_HATS else None
     out = {}
     for pose in MASCOT_POSES:
-        out[pose] = {k: Image.open(os.path.join(MASCOT_DIR, f"{pose}_{k}.png")).convert("RGBA") for k in ("base", "blink", "mouth")}
-        sc = MASCOT_H / out[pose]["base"].height
-        for k, im in out[pose].items(): out[pose][k] = im.resize((int(im.width * sc), MASCOT_H), Image.LANCZOS)
+        out[pose] = {}
+        for k in ("base", "blink", "mouth"):
+            im = Image.open(os.path.join(folder, f"{pose}_{k}.png")).convert("RGBA")
+            im = im.resize((int(im.width * MASCOT_H / im.height), MASCOT_H), Image.LANCZOS)
+            out[pose][k] = with_hat(im, hat_im) if hat_im else im
     return out
 
 def mascot_shadow():
@@ -264,6 +289,13 @@ def main(spec_path, out_path):
             print(f"WARNING: Gemini voice failed ({str(e)[:200]}); using Kokoro {spec['fallback_voice']}", file=sys.stderr)
             durs, vsr = kokoro_tts(lines, spec["fallback_voice"], float(spec.get("speed", 1.12)), work)
             voice_used = "kokoro:" + spec["fallback_voice"]
+    # optional younger sound: raise pitch and formants together (rubberband), in semitones
+    if spec.get("voice_pitch"):
+        ratio = 2 ** (float(spec["voice_pitch"]) / 12)
+        for i in range(len(lines)):
+            src = os.path.join(work, f"v{i:02d}.wav"); tmp = os.path.join(work, f"p{i:02d}.wav")
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-af", f"rubberband=pitch={ratio:.4f}:formant=shifted", tmp], check=True)
+            os.replace(tmp, src)
     gap = 0.12
     starts, t = [], 0.25
     for d in durs: starts.append(t); t += d + gap
@@ -277,7 +309,7 @@ def main(spec_path, out_path):
     loud = np.array([np.sqrt(np.mean(vtrack[int(f / FPS * vsr):int((f + 1) / FPS * vsr)] ** 2)) for f in range(nf)])
     talk = loud > 0.03
     lenv = np.convolve(loud / (loud.max() + 1e-9), np.ones(3) / 3, "same")
-    mascot = load_mascot() if spec.get("mascot") else None
+    mascot = load_mascot(spec.get("mascot_hat"), spec.get("mascot_outfit")) if spec.get("mascot") else None
     shadow = mascot_shadow()
     blink_t = set(int(x * FPS) for x in np.arange(1.7, total, 2.9))
     mouth_state = {"open": False, "hold": 0}

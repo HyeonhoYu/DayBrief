@@ -8,11 +8,14 @@ Change this file to change how the videos look and sound.
 Paper puppet countdown style (chosen 2026-12-12). Render with `shorts/make_countdown.py`
 (see its docstring) and `"mascot": true`. Example spec: `trends/example_countdown.json`.
 
-- Mascot: the channel's own girl character (big head, mustard beanie, teal hoodie), already drawn
-  in `shorts/mascot/` as 8 poses: wave, point, shock, laugh, think, thumbs, shrug, whisper.
-  Give every scene a `"pose"` that fits the line: hook "wave" or "point", surprising item "shock",
-  funny item "laugh", "think" for a question, "whisper" right before #1, "thumbs" or "shrug" to close.
-  Never draw the mascot in the scene pictures; the renderer adds her.
+- Mascot: Mochi, the channel's round white rice-cake character, drawn in `shorts/mascot/` as 8 poses:
+  wave, point, shock, laugh, think, thumbs, shrug, whisper. Introduce her by name now and then
+  ("Mochi's top 5..."). Give every scene a `"pose"` that fits the line: hook "wave" or "point",
+  surprising item "shock", funny item "laugh", "think" for a question, "whisper" right before #1,
+  "thumbs" or "shrug" to close. Never draw Mochi in the scene pictures; the renderer adds her.
+- Dress Mochi for the topic: `"mascot_hat"` from `shorts/mascot/props/` (beanie, bunny, chef, crown,
+  gradcap, party, santa, sunhat, witch) and, for cold or winter topics, `"mascot_outfit": "mittens"`.
+  Vary it from day to day; leave the hat out when nothing fits.
 - `"art_style"`: "Handmade paper cut-out collage style, layered construction paper with visible paper
   texture, torn edges and soft drop shadows, flat warm colors" plus a few words for the topic.
   Picture prompts describe a scene, never a real person or a brand.

@@ -62,5 +62,7 @@
     }
   ],
   "mascot": true,
-  "fallback_voice": "af_heart"
+  "fallback_voice": "af_heart",
+  "mascot_hat": "santa",
+  "mascot_outfit": "mittens"
 }
