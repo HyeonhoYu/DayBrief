@@ -1,0 +1,57 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "voice": "am_michael",
+  "credit": "Source: The Harvard Crimson, Education Week",
+  "scenes": [
+    {
+      "line": "Harvard just launched a guide to show where AI helps kids learn, and where it gets in the way.",
+      "kicker": "Today in AI and education",
+      "headline": "Harvard maps where AI helps kids.",
+      "accent": ["helps"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "It's called Compass Collaborative. One tool draws on more than five thousand studies. Pick your role, a child's age, and an area of development, and it shows what the research says.",
+      "kicker": "What happened",
+      "headline": "5,000+ studies. One tool.",
+      "accent": ["5,000+"],
+      "color": "sky",
+      "pose": 27,
+      "pills": [
+        {"text": "5,000+ pieces of research", "cue": "five thousand"},
+        {"text": "Guidance by age", "cue": "Pick your role"}
+      ],
+      "pose_changes": [{"cue": "Pick your role", "pose": 16}]
+    },
+    {
+      "line": "The catch? It doesn't hand you rules. It gives context, so you still make the call.",
+      "kicker": "The catch",
+      "headline": "No rules. Just evidence.",
+      "accent": ["evidence."],
+      "color": "yellow",
+      "pose": 6
+    },
+    {
+      "line": "So the big question for schools: are we choosing AI tools based on how children grow, or based on hype?",
+      "kicker": "The big question",
+      "headline": "Evidence or hype?",
+      "accent": ["hype?"],
+      "color": "lilac",
+      "pose": 26
+    },
+    {
+      "line": "Teachers, before your next AI lesson, check what the research says for your students' age. Then decide if the tool truly helps them learn.",
+      "kicker": "For teachers",
+      "headline": "Check the research. Then decide.",
+      "accent": ["research."],
+      "color": "mint",
+      "pose": 34,
+      "pills": [
+        {"text": "Match tools to age", "cue": "students' age"},
+        {"text": "Does it help learning?", "cue": "truly helps"}
+      ],
+      "pose_changes": [{"cue": "Then decide", "pose": 24}]
+    }
+  ]
+}

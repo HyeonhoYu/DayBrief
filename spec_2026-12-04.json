@@ -1,0 +1,56 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "voice": "am_michael",
+  "credit": "Source: Education Week, The Hill",
+  "scenes": [
+    {
+      "line": "The U.S. Education Department just withdrew its guidance on bias in classroom AI tools.",
+      "kicker": "Today in AI and education",
+      "headline": "Feds drop AI bias guidance for schools.",
+      "accent": ["bias"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "It was one of 118 guidance documents rescinded this week. The 2024 advice described when civil rights officials might investigate a school's AI tool, like grading software giving weaker feedback to English learners.",
+      "kicker": "What happened",
+      "headline": "118 documents rescinded.",
+      "accent": ["rescinded."],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "118 documents withdrawn", "cue": "118"},
+        {"text": "2024 AI bias advice", "cue": "2024"}
+      ]
+    },
+    {
+      "line": "The department called those scenarios speculative. But researchers say some examples, including grading, are grounded in research.",
+      "kicker": "The catch",
+      "headline": "Speculative, or real?",
+      "accent": ["real?"],
+      "color": "yellow",
+      "pose": 26
+    },
+    {
+      "line": "So with less federal guidance, who checks whether an AI tool treats every student fairly?",
+      "kicker": "The big question",
+      "headline": "Who checks AI for fairness?",
+      "accent": ["fairness?"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "For teachers, the message is simple. Keep checking AI tools yourself. Compare the feedback different students get, and flag anything that looks unfair.",
+      "kicker": "For teachers",
+      "headline": "Check AI feedback for every student.",
+      "accent": ["every"],
+      "color": "mint",
+      "pose": 28,
+      "pills": [
+        {"text": "Compare AI feedback", "cue": "Compare"},
+        {"text": "Flag unfair results", "cue": "flag"}
+      ],
+      "pose_changes": [{"cue": "flag", "pose": 24}]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_vmu9msbal8bs",
+  "fallback_voice": "am_michael",
+  "credit": "Source: The Hechinger Report, KQED MindShift",
+  "scenes": [
+    {
+      "line": "When teachers let AI write their lessons, students may enjoy class less.",
+      "kicker": "Today in AI and education",
+      "headline": "AI lessons, less interest?",
+      "accent": ["less"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Researchers at the University of Pennsylvania ran a ten week trial with one hundred ninety three teachers and over two thousand eight hundred students in Turkey. Some, picked at random, got a ChatGPT assistant for notes, assignments and exams.",
+      "kicker": "What happened",
+      "headline": "193 teachers, 10 weeks",
+      "accent": ["10", "weeks"],
+      "color": "sky",
+      "pose": 27,
+      "pills": [{"text": "2,800+ students", "cue": "students"}, {"text": "ChatGPT assistant", "cue": "ChatGPT"}]
+    },
+    {
+      "line": "Their students found class less interesting. Average scores held steady, but for weaker teachers, results dropped. The draft is not peer reviewed yet.",
+      "kicker": "The catch",
+      "headline": "Motivation took a hit",
+      "accent": ["hit"],
+      "color": "yellow",
+      "pose": 49,
+      "pills": [{"text": "Not peer reviewed", "cue": "draft"}]
+    },
+    {
+      "line": "So here is the question. Is AI a first draft we improve, or a finished lesson we just hand out?",
+      "kicker": "The question",
+      "headline": "Draft or finished lesson?",
+      "accent": ["Draft"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, use AI to start, never to finish. Add your own stories, your examples, and your voice before it reaches students.",
+      "kicker": "For teachers",
+      "headline": "Start with AI. Finish with you.",
+      "accent": ["you."],
+      "color": "mint",
+      "pose": 34
+    }
+  ]
+}

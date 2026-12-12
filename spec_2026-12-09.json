@@ -1,0 +1,62 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_vmu9msbal8bs",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Boston.com, GovTech",
+  "scenes": [
+    {
+      "line": "The biggest teachers union in Massachusetts wants to hit pause on classroom AI for a full year.",
+      "kicker": "Today in AI and education",
+      "headline": "Teachers union: pause classroom AI.",
+      "accent": ["pause"],
+      "color": "coral",
+      "pose": 25
+    },
+    {
+      "line": "The Massachusetts Teachers Association, with about one hundred seventeen thousand members, is asking state lawmakers for a one-year moratorium on student-facing AI, until stronger rules are in place.",
+      "kicker": "What happened",
+      "headline": "A one-year moratorium.",
+      "accent": ["one-year"],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "117,000 members", "cue": "seventeen thousand"},
+        {"text": "Student-facing AI only", "cue": "student-facing"}
+      ]
+    },
+    {
+      "line": "Their reasons? Student mental health, privacy, and the bond between teachers and students. A poll the union cited found about seventy percent of voters would back the pause.",
+      "kicker": "Why it matters",
+      "headline": "Health. Privacy. Relationships.",
+      "accent": ["Privacy."],
+      "color": "yellow",
+      "pose": 33,
+      "pills": [
+        {"text": "About 70% of voters agree", "cue": "seventy percent"}
+      ],
+      "pose_changes": [{"cue": "A poll", "pose": 53}]
+    },
+    {
+      "line": "But here's the catch. AI is often built right into tools schools already use. So what would a pause actually switch off?",
+      "kicker": "The big question",
+      "headline": "What would a pause turn off?",
+      "accent": ["off?"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, don't wait for the vote. List the AI features inside your classroom tools, and ask how each one truly serves your students.",
+      "kicker": "For teachers",
+      "headline": "Know the AI in your tools.",
+      "accent": ["AI"],
+      "color": "mint",
+      "pose": 34,
+      "pills": [
+        {"text": "List your AI features", "cue": "List the AI"},
+        {"text": "Does it serve students?", "cue": "truly serves"}
+      ],
+      "pose_changes": [{"cue": "and ask", "pose": 24}]
+    }
+  ]
+}

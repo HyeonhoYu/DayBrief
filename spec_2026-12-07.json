@@ -1,0 +1,60 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "voice": "am_michael",
+  "credit": "Source: Korea JoongAng Daily",
+  "scenes": [
+    {
+      "line": "South Korea will help pay for college students' AI subscriptions, starting with the spring semester in March.",
+      "kicker": "Today in AI and education",
+      "headline": "Korea funds student AI access.",
+      "accent": ["AI", "access."],
+      "color": "coral",
+      "pose": 45
+    },
+    {
+      "line": "The Education Ministry is putting in about twenty billion won, roughly fifteen million dollars. Universities team up and negotiate with AI companies as a group, and schools share the cost.",
+      "kicker": "What happened",
+      "headline": "One deal, many campuses.",
+      "accent": ["many"],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "About $15 million", "cue": "fifteen million"},
+        {"text": "Schools buy as a group", "cue": "as a group"}
+      ],
+      "pose_changes": [{"cue": "team up", "pose": 56}]
+    },
+    {
+      "line": "The goal is fairness. Advanced AI features often cost money, so access depended on what students or their school could afford.",
+      "kicker": "Why it matters",
+      "headline": "Closing the AI access gap.",
+      "accent": ["gap."],
+      "color": "yellow",
+      "pose": 26,
+      "pills": [
+        {"text": "Paid features cost money", "cue": "cost money"}
+      ]
+    },
+    {
+      "line": "Here is the question. If every student has the same AI tools, does the gap move to who knows how to use them well?",
+      "kicker": "The big question",
+      "headline": "Equal tools, equal skills?",
+      "accent": ["skills?"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "For teachers, access is only step one. Teach students when AI helps their learning, and when it gets in the way.",
+      "kicker": "For teachers",
+      "headline": "Access is only step one.",
+      "accent": ["step", "one."],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "When AI helps learning", "cue": "helps"},
+        {"text": "When it gets in the way", "cue": "in the way"}
+      ],
+      "pose_changes": [{"cue": "Teach students", "pose": 24}]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_vmu9msbal8bs",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Times Higher Education, AFP",
+  "scenes": [
+    {
+      "line": "England's university watchdog says AI is putting the value of a degree at risk.",
+      "kicker": "Today in AI and education",
+      "headline": "AI puts degrees at risk",
+      "accent": ["risk"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "The Office for Students talked with about 300 students and staff at over 120 institutions. AI use was everywhere, and some unsupervised work was done with AI in minutes, for similar grades.",
+      "kicker": "What happened",
+      "headline": "Done in minutes, same grade",
+      "accent": ["minutes,"],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "120+ institutions", "cue": "120"},
+        {"text": "Finished in minutes", "cue": "minutes"}
+      ],
+      "pose_changes": [{"cue": "minutes", "pose": 6}]
+    },
+    {
+      "line": "So the regulator wants more secure assessment, like in-person exams, presentations and oral exams. It doesn't ban AI, but says AI-free tests often work best.",
+      "kicker": "The response",
+      "headline": "Back to the exam room",
+      "accent": ["exam", "room"],
+      "color": "yellow",
+      "pose": 26,
+      "pills": [
+        {"text": "In-person exams", "cue": "in-person"},
+        {"text": "Oral exams", "cue": "oral"}
+      ]
+    },
+    {
+      "line": "That raises a big question for every school. If a chatbot can finish the task, what is the task really measuring?",
+      "kicker": "The big question",
+      "headline": "What is the task measuring?",
+      "accent": ["measuring?"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "For teachers, the takeaway is clear. Build in moments where students show their thinking live, like a quick talk or a draft written in class.",
+      "kicker": "For teachers",
+      "headline": "Let students show their thinking",
+      "accent": ["thinking"],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "Short talks", "cue": "quick talk"},
+        {"text": "Drafts in class", "cue": "draft"}
+      ],
+      "pose_changes": [{"cue": "draft", "pose": 24}]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "voice": "am_michael",
+  "credit": "Source: Chalkbeat",
+  "scenes": [
+    {
+      "line": "New York City schools just switched off Google's AI search features for students, and the standoff with Google is heating up.",
+      "kicker": "Today in AI and education",
+      "headline": "NYC schools switch off Google AI.",
+      "accent": ["off"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Chancellor Kamar Samuels says Google AI is blocked on school devices while talks continue. Google has warned it could cut off Search in the new year.",
+      "kicker": "What happened",
+      "headline": "Blocked on school devices.",
+      "accent": ["Blocked"],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "AI off on school devices", "cue": "blocked"},
+        {"text": "Search cutoff threatened", "cue": "warned"}
+      ]
+    },
+    {
+      "line": "Here's the catch. Google says there is no version of its Search without AI. And switching is hard, because schools lean on Google Classroom.",
+      "kicker": "The catch",
+      "headline": "No Search without AI?",
+      "accent": ["without"],
+      "color": "yellow",
+      "pose": 6
+    },
+    {
+      "line": "If one company bundles AI into everything, can schools still choose what students use?",
+      "kicker": "The big question",
+      "headline": "Who gets to choose?",
+      "accent": ["choose?"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "For teachers, check which AI features are built into your everyday tools, and teach students to question any answer a search engine hands them.",
+      "kicker": "For teachers",
+      "headline": "Check tools. Question answers.",
+      "accent": ["Question"],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "Audit built-in AI", "cue": "check which"},
+        {"text": "Question search answers", "cue": "teach students"}
+      ],
+      "pose_changes": [{"cue": "teach students", "pose": 24}]
+    }
+  ]
+}
