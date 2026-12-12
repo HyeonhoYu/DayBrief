@@ -10,10 +10,12 @@ Spec:
   "voice": "Zephyr",                          Gemini preset voice (or Henry's "voice_..." id)
   "tts_style": "Excited, fast, ...",          speaking direction for every line
   "art_style": "bright 3D cartoon, ...",      added to every picture prompt
+  "mascot": true,                             the channel mascot (shorts/mascot) hosts every scene
   "images_dir": "optional folder with i00.png... to reuse pictures instead of making new ones",
   "scenes": [
     {"line": "Narration", "badge": "#5", "title": "The Early Bird", "image": "picture prompt",
-     "color": "yellow | coral | mint | sky | lilac", "sticker": "optional tilted label (hook scene)"}
+     "color": "yellow | coral | mint | sky | lilac", "sticker": "optional tilted label (hook scene)",
+     "pose": "wave | point | shock | laugh | think | thumbs | shrug | whisper"   (mascot pose)}
   ]
 }
 Pictures and voice are made through GitHub Actions (gemini-image.yml, gemini-voice.yml) when the
@@ -27,7 +29,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from make_short import tts_gemini_any  # noqa: E402
+from make_short import tts_gemini_any, tts as kokoro_tts  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
 CX = 500                       # content centre, left of the Shorts buttons
@@ -205,6 +207,27 @@ def music(dur):
     return out / (np.max(np.abs(out)) + 1e-9) * 0.5
 
 
+# ---------------- mascot puppet ----------------
+MASCOT_DIR = os.path.join(HERE, "mascot")
+MASCOT_POSES = ["wave", "point", "shock", "laugh", "think", "thumbs", "shrug", "whisper"]
+MASCOT_LAYOUT = ("Keep the top fifth as simple background with no faces. Put the main subject and faces between 20% and 50% "
+                 "of the height. Keep the lower half calm and simple (floor, table top or ground) with nothing important in it, "
+                 "because a host character and captions will stand there.")
+MASCOT_H, MASCOT_FEET, CAP_Y_MASCOT = 600, 1735, 1035
+
+def load_mascot():
+    out = {}
+    for pose in MASCOT_POSES:
+        out[pose] = {k: Image.open(os.path.join(MASCOT_DIR, f"{pose}_{k}.png")).convert("RGBA") for k in ("base", "blink", "mouth")}
+        sc = MASCOT_H / out[pose]["base"].height
+        for k, im in out[pose].items(): out[pose][k] = im.resize((int(im.width * sc), MASCOT_H), Image.LANCZOS)
+    return out
+
+def mascot_shadow():
+    sh = np.zeros((60, 440, 4), np.uint8); cv2.ellipse(sh, (220, 30), (200, 20), 0, 0, 360, (0, 0, 0, 90), -1)
+    return cv2.GaussianBlur(sh, (31, 31), 0)
+
+
 # ---------------- main ----------------
 def main(spec_path, out_path):
     import soundfile as sf
@@ -217,9 +240,10 @@ def main(spec_path, out_path):
     if not img_dir:
         img_dir = os.path.join(work, "img")
         style = spec.get("art_style", "")
-        prompts = [(s["image"] + (". " + style if style else "") +
-                    ". Vertical 9:16 composition. Keep the top quarter of the frame as simple background (ceiling, sky or wall) with no faces in it, and put the main subject and faces in the middle of the frame. No text, no letters, no logos, no watermark.")
-                   for s in scenes]
+        layout = (MASCOT_LAYOUT if spec.get("mascot") else
+                  "Keep the top quarter of the frame as simple background (ceiling, sky or wall) with no faces in it, and put the main subject and faces in the middle of the frame.")
+        prompts = [(s["image"] + (". " + style if style else "") + ". Vertical 9:16 composition. " + layout +
+                    " No text, no letters, no logos, no watermark.") for s in scenes]
         model = images_github(prompts, img_dir)
     else:
         model = "reused"
@@ -227,12 +251,36 @@ def main(spec_path, out_path):
 
     # voice
     lines = [s["line"] for s in scenes]
-    durs, vsr = tts_gemini_any(lines, spec.get("voice", "Zephyr"), work, spec.get("tts_model"), spec.get("tts_style"))
+    voice_used = "gemini:" + spec.get("voice", "Zephyr")
+    if spec.get("tts") == "kokoro":
+        durs, vsr = kokoro_tts(lines, spec.get("fallback_voice", "af_heart"), float(spec.get("speed", 1.12)), work)
+        voice_used = "kokoro:" + spec.get("fallback_voice", "af_heart")
+    else:
+        try:
+            durs, vsr = tts_gemini_any(lines, spec.get("voice", "Zephyr"), work, spec.get("tts_model"), spec.get("tts_style"))
+        except Exception as e:
+            if not spec.get("fallback_voice"): raise
+            # for example the daily Gemini voice quota: say so loudly, then use the free Kokoro voice
+            print(f"WARNING: Gemini voice failed ({str(e)[:200]}); using Kokoro {spec['fallback_voice']}", file=sys.stderr)
+            durs, vsr = kokoro_tts(lines, spec["fallback_voice"], float(spec.get("speed", 1.12)), work)
+            voice_used = "kokoro:" + spec["fallback_voice"]
     gap = 0.12
     starts, t = [], 0.25
     for d in durs: starts.append(t); t += d + gap
     total = t + 0.6
     nf = int(total * FPS)
+    vtrack = np.zeros(int(total * vsr) + vsr)
+    for i, s0 in enumerate(starts):
+        a, _ = sf.read(os.path.join(work, f"v{i:02d}.wav"))
+        if a.ndim > 1: a = a.mean(1)
+        j = int(s0 * vsr); vtrack[j:j + len(a)] += a[:len(vtrack) - j]
+    loud = np.array([np.sqrt(np.mean(vtrack[int(f / FPS * vsr):int((f + 1) / FPS * vsr)] ** 2)) for f in range(nf)])
+    talk = loud > 0.03
+    lenv = np.convolve(loud / (loud.max() + 1e-9), np.ones(3) / 3, "same")
+    mascot = load_mascot() if spec.get("mascot") else None
+    shadow = mascot_shadow()
+    blink_t = set(int(x * FPS) for x in np.arange(1.7, total, 2.9))
+    mouth_state = {"open": False, "hold": 0}
 
     # word timings (proportional to word length, pauses after punctuation)
     chunks = []  # (t0, t1, words, word_times, scene)
@@ -307,13 +355,30 @@ def main(spec_path, out_path):
         if st is not None and ts > 0.5:
             si2 = scaled(st, ease_back((ts - 0.5) / 0.35))
             overlay(frame, si2, int(CX - si2.width / 2), int(max(y, 660) + 60 - si2.height / 2))
+        # mascot: pops in each scene, flaps its mouth with the voice, bounces, sways, blinks
+        if mascot:
+            pose = scenes[si].get("pose") or MASCOT_POSES[si % len(MASCOT_POSES)]
+            if pose not in mascot: pose = "point"
+            if mouth_state["hold"] <= 0:
+                mouth_state["open"] = (not mouth_state["open"]) if talk[fi] else False; mouth_state["hold"] = 3
+            mouth_state["hold"] -= 1
+            blinking = any(fi - b in (0, 1, 2) for b in blink_t)
+            pup = mascot[pose]["blink" if blinking else ("mouth" if mouth_state["open"] else "base")]
+            e = lenv[fi]; pin = ease_back(ts / 0.35)
+            pw_, ph_ = max(1, int(pup.width * (1 + 0.035 * e) * pin)), max(1, int(pup.height * (1 - 0.035 * e) * pin))
+            pimg = pup.resize((pw_, ph_), Image.BICUBIC)
+            ang = 2.5 * math.sin(2 * math.pi * tt / 1.4) + 4 * e * math.sin(2 * math.pi * tt * 2.2)
+            pimg = pimg.rotate(ang, resample=Image.BICUBIC, expand=True)
+            feet = MASCOT_FEET - int(24 * e) - int(10 * abs(math.sin(2 * math.pi * tt / 0.7)) * (1 if talk[fi] else 0.3))
+            overlay(frame, shadow, CX - 220, MASCOT_FEET - 30)
+            overlay(frame, pimg, int(CX - pimg.width / 2), feet - pimg.height)
         # caption
         for ci, c in enumerate(chunks):
             if c[0] <= tt < c[1]:
                 k = max([j for j, wtj in enumerate(c[3]) if wtj <= tt] or [0])
                 ci_img = caption(ci, k)
                 ci_img = scaled(ci_img, 0.85 + 0.15 * ease_back((tt - c[0]) / 0.18))
-                overlay(frame, ci_img, int(CX - ci_img.width / 2), int(1250 - ci_img.height / 2))
+                overlay(frame, ci_img, int(CX - ci_img.width / 2), int((CAP_Y_MASCOT if mascot else 1250) - ci_img.height / 2))
                 break
         # flash on each cut
         if si > 0 and ts < 0.12:
@@ -349,7 +414,7 @@ def main(spec_path, out_path):
     if spec.get("keep_images_to"):
         os.makedirs(spec["keep_images_to"], exist_ok=True)
         for i in range(len(scenes)): shutil.copy(os.path.join(img_dir, f"i{i:02d}.png"), spec["keep_images_to"])
-    print(json.dumps({"out": out_path, "seconds": round(total, 1), "voice": spec.get("voice"), "image_model": model,
+    print(json.dumps({"out": out_path, "seconds": round(total, 1), "voice_used": voice_used, "image_model": model,
                       "bytes": os.path.getsize(out_path), "scene_starts": [round(s, 1) for s in starts]}))
 
 

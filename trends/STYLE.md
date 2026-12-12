@@ -5,20 +5,29 @@ Change this file to change how the videos look and sound.
 
 ## Status
 
-Countdown style (chosen 2026-12-12). Render with `shorts/make_countdown.py` (see its docstring):
-full-screen AI picture per scene, badge and title at the top, word-by-word captions, sound effects.
-Example spec: `trends/example_countdown.json`.
+Paper puppet countdown style (chosen 2026-12-12). Render with `shorts/make_countdown.py`
+(see its docstring) and `"mascot": true`. Example spec: `trends/example_countdown.json`.
 
+- Mascot: the channel's own girl character (big head, mustard beanie, teal hoodie), already drawn
+  in `shorts/mascot/` as 8 poses: wave, point, shock, laugh, think, thumbs, shrug, whisper.
+  Give every scene a `"pose"` that fits the line: hook "wave" or "point", surprising item "shock",
+  funny item "laugh", "think" for a question, "whisper" right before #1, "thumbs" or "shrug" to close.
+  Never draw the mascot in the scene pictures; the renderer adds her.
+- `"art_style"`: "Handmade paper cut-out collage style, layered construction paper with visible paper
+  texture, torn edges and soft drop shadows, flat warm colors" plus a few words for the topic.
+  Picture prompts describe a scene, never a real person or a brand.
 - Voice: Gemini preset "Zephyr" with
   `"tts_style": "Excited, upbeat and fast, like a fun YouTube Shorts host who can't wait to tell you something. Big energy, playful smile in the voice."`
+  and `"fallback_voice": "af_heart"`. The Gemini voice has a daily quota; if the render says it fell
+  back to Kokoro, still send the video but tell Henry that the backup voice was used and why.
   Do not use Henry's own voice or Henry's avatar for these videos.
-- `"art_style"`: bright, colorful 3D animated movie style that fits the topic, cinematic lighting.
-  Picture prompts describe a scene, never a real person or a brand.
 - Structure: hook scene (badge "TOP 5" or a short label, a title, a "Wait for #1" style sticker),
   then a countdown from #5 (or #3) to #1 with the best item last, then a closing scene
   (badge "?", title as a question). About 30 to 45 seconds, 6 or 7 scenes, 90 to 120 words.
 - Mix in a "Can you guess?" quiz format about twice a week: the hook asks the question,
   each scene gives one clue or option, and the answer comes last.
+- Check stills: captions must not cover faces; reject and re-make a picture with broken hands,
+  extra limbs or stray text.
 
 ## Content rules (always)
 
