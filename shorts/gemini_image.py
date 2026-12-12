@@ -1,7 +1,8 @@
 """Make scene pictures with a Gemini image model. Runs on GitHub Actions (.github/workflows/gemini-image.yml).
 
 Usage:  python3 gemini_image.py request.json out_dir
-request.json: {"prompts": ["scene 1 picture", ...], "model": "" (optional), "aspect": "9:16"}
+request.json: {"prompts": ["scene 1 picture", {"text": "same picture, eyes closed", "refs": ["i00.png"]}, ...],
+              "model": "" (optional), "aspect": "9:16"}
 Writes out_dir/i00.png ... and out_dir/status.json ({"ok": true, "model": ...} or {"ok": false, "error": ...}).
 With no model given, it lists the models this key can use and picks the newest image model.
 Always exits 0 so the workflow can send the status back.
@@ -34,10 +35,12 @@ def pick_models():
     return sorted(names, key=lambda n: (ver(n), "flash" in n, "preview" not in n), reverse=True)
 
 
-def one(model, prompt, aspect):
+def one(model, prompt, aspect, refs=()):
+    """refs: paths of pictures to edit or match (for example an earlier picture of the same character)."""
     cfg = {"responseModalities": ["IMAGE"]}
     if aspect: cfg["imageConfig"] = {"aspectRatio": aspect}
-    res = req(f"models/{model}:generateContent", {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg})
+    parts = [{"inlineData": {"mimeType": "image/png", "data": base64.b64encode(open(r, "rb").read()).decode()}} for r in refs]
+    res = req(f"models/{model}:generateContent", {"contents": [{"parts": parts + [{"text": prompt}]}], "generationConfig": cfg})
     for p in res["candidates"][0]["content"]["parts"]:
         if "inlineData" in p:
             return base64.b64decode(p["inlineData"]["data"])
@@ -49,8 +52,14 @@ def main(req_path, out_dir):
     status = {"ok": False}
     try:
         r = json.load(open(req_path))
-        prompts = [str(x) for x in r["prompts"]]
-        assert 1 <= len(prompts) <= 12, "1 to 12 prompts"
+        # a prompt is text, or {"text": ..., "refs": ["i00.png" (made earlier in this run) or "refs/x.png" (sent with the request)]}
+        prompts = r["prompts"]
+        base = os.path.dirname(os.path.abspath(req_path))
+        def parts_of(p):
+            if isinstance(p, str): return p, []
+            refs = [os.path.join(out_dir, x) if re.fullmatch(r"i\d\d\.png", x) else os.path.join(base, x) for x in p.get("refs", [])]
+            return p["text"], refs
+        assert 1 <= len(prompts) <= 16, "1 to 16 prompts"
         if not os.environ.get("GEMINI_API_KEY"):
             raise RuntimeError("GEMINI_API_KEY secret is not set in the GitHub repository")
         models = [r["model"]] if r.get("model") else pick_models()
@@ -59,7 +68,7 @@ def main(req_path, out_dir):
         used, errors = None, []
         for model in models[:4]:
             try:
-                data = one(model, prompts[0], aspect)
+                data = one(model, *parts_of(prompts[0])[:1], aspect, parts_of(prompts[0])[1])
                 used = model; break
             except Exception as e:
                 detail = e.read().decode()[:200] if hasattr(e, "read") else ""
@@ -69,7 +78,8 @@ def main(req_path, out_dir):
         for i, p in enumerate(prompts[1:], 1):
             for attempt in range(3):
                 try:
-                    open(os.path.join(out_dir, f"i{i:02d}.png"), "wb").write(one(used, p, aspect)); break
+                    text, refs = parts_of(p)
+                    open(os.path.join(out_dir, f"i{i:02d}.png"), "wb").write(one(used, text, aspect, refs)); break
                 except Exception as e:
                     if attempt == 2: raise RuntimeError(f"picture {i + 1}: {e}")
                     time.sleep(4 * (attempt + 1))

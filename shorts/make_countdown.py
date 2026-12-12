@@ -47,10 +47,16 @@ def images_github(prompts, outdir, wait=900):
     d = tempfile.mkdtemp(prefix="img_req_")
     git("init", "-q", "-b", "req", cwd=d)
     json.dump({"prompts": prompts, "aspect": "9:16"}, open(os.path.join(d, "request.json"), "w"))
+    for p in prompts:  # pictures sent along to edit or match
+        for ref in (p.get("refs", []) if isinstance(p, dict) else []):
+            if ref.startswith("refs/"):
+                os.makedirs(os.path.join(d, "refs"), exist_ok=True)
+                shutil.copy(p["local"][ref], os.path.join(d, ref))
+    git_files = ["request.json"] + (["refs"] if os.path.isdir(os.path.join(d, "refs")) else [])
     wf = os.path.join(".github", "workflows", "gemini-image.yml")
     os.makedirs(os.path.join(d, ".github", "workflows"))
     shutil.copy(os.path.join(git("-C", HERE, "rev-parse", "--show-toplevel"), wf), os.path.join(d, wf))
-    git("add", "request.json", wf, cwd=d)
+    git("add", *git_files, wf, cwd=d)
     git("-c", "user.name=DayBrief Bot", "-c", "user.email=bot@daybrief", "commit", "-q", "-m", "Gemini image request", cwd=d)
     sent = git("rev-parse", "HEAD", cwd=d)
     git("push", "-q", origin, f"HEAD:refs/heads/{branch}", cwd=d)
