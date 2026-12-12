@@ -1,0 +1,57 @@
+{
+  "voice": "Zephyr",
+  "tts_style": "Excited, upbeat and fast, like a fun YouTube Shorts host who can't wait to tell you something. Big energy, playful smile in the voice.",
+  "art_style": "Bright, colorful 3D animated movie style, cozy holiday party lighting with string lights, expressive funny faces, cinematic",
+  "scenes": [
+    {
+      "line": "Every holiday party has these five people. And number one? That might be you.",
+      "badge": "TOP 5",
+      "title": "Holiday party types",
+      "sticker": "Wait for #1",
+      "color": "coral",
+      "image": "A lively crowded holiday house party in a living room, friends laughing, sweaters, a decorated tree, wide shot"
+    },
+    {
+      "line": "Number five, the early bird. Shows up twenty minutes early and starts setting up chairs nobody asked for.",
+      "badge": "#5",
+      "title": "The Early Bird",
+      "color": "yellow",
+      "image": "A cheerful person arriving very early at an empty holiday party venue, setting up folding chairs alone while the host looks surprised in the doorway"
+    },
+    {
+      "line": "Number four, the playlist boss. Grabs the speaker, then skips every song after ten seconds.",
+      "badge": "#4",
+      "title": "The Playlist Boss",
+      "color": "sky",
+      "image": "A confident person holding a phone next to a big party speaker, pressing skip, while guests mid-dance look annoyed"
+    },
+    {
+      "line": "Number three, the gift detective. Shakes every box and guesses what is inside before anyone opens it.",
+      "badge": "#3",
+      "title": "The Gift Detective",
+      "color": "mint",
+      "image": "A curious person holding a wrapped present to their ear and shaking it, a magnifying glass in the other hand, pile of gifts under a tree"
+    },
+    {
+      "line": "Number two, the ghost. Laughing with everyone one minute, gone the next. No goodbye!",
+      "badge": "#2",
+      "title": "The Ghost",
+      "color": "lilac",
+      "image": "A person tiptoeing out of the front door with their coat, sneaking away from a busy holiday party behind them, comic sneaky pose"
+    },
+    {
+      "line": "And number one, the snack guardian. Parks by the food table and never, ever leaves.",
+      "badge": "#1",
+      "title": "The Snack Guardian",
+      "color": "yellow",
+      "image": "A happy person standing guard next to a holiday snack table, plate piled impossibly high with cookies and treats, cheeks full"
+    },
+    {
+      "line": "So, which one are you? Tell me in the comments!",
+      "badge": "?",
+      "title": "Which one are you?",
+      "color": "coral",
+      "image": "Five different funny party guests posing together for a group photo at a holiday party, confetti in the air"
+    }
+  ]
+}
