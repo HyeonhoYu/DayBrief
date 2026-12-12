@@ -40,18 +40,16 @@ def font(s):
 
 
 # ---------------- pictures through GitHub Actions ----------------
-def images_github(prompts, outdir, wait=900):
+def images_github(prompts, outdir, wait=900, ref_files=None):
     git = lambda *a, cwd=None: subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
     origin = git("-C", HERE, "remote", "get-url", "origin")
     branch = f"img/{time.strftime('%Y%m%d-%H%M%S')}-{secrets.token_hex(3)}"
     d = tempfile.mkdtemp(prefix="img_req_")
     git("init", "-q", "-b", "req", cwd=d)
     json.dump({"prompts": prompts, "aspect": "9:16"}, open(os.path.join(d, "request.json"), "w"))
-    for p in prompts:  # pictures sent along to edit or match
-        for ref in (p.get("refs", []) if isinstance(p, dict) else []):
-            if ref.startswith("refs/"):
-                os.makedirs(os.path.join(d, "refs"), exist_ok=True)
-                shutil.copy(p["local"][ref], os.path.join(d, ref))
+    for name, local in (ref_files or {}).items():  # pictures sent along to edit or match, named "refs/x.png"
+        os.makedirs(os.path.join(d, "refs"), exist_ok=True)
+        shutil.copy(local, os.path.join(d, name))
     git_files = ["request.json"] + (["refs"] if os.path.isdir(os.path.join(d, "refs")) else [])
     wf = os.path.join(".github", "workflows", "gemini-image.yml")
     os.makedirs(os.path.join(d, ".github", "workflows"))
