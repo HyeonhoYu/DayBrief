@@ -1,6 +1,6 @@
 {
-  "voice": "Zephyr",
-  "tts_style": "Excited, upbeat and fast, like a fun YouTube Shorts host who can't wait to tell you something. Big energy, playful smile in the voice.",
+  "voice": "Laomedeia",
+  "tts_style": "Speak like a cheerful, giggly little girl about eight years old: high, bright and bouncy, excited and fast, full of wonder, a playful smile in the voice.",
   "art_style": "Handmade paper cut-out collage style, layered construction paper with visible paper texture, torn edges and soft drop shadows, flat warm colors, cozy holiday party",
   "scenes": [
     {
@@ -62,7 +62,5 @@
     }
   ],
   "mascot": true,
-  "fallback_voice": "af_heart",
-  "mascot_hat": "santa",
-  "mascot_outfit": "mittens"
+  "fallback_voice": "af_heart"
 }

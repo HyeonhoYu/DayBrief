@@ -8,19 +8,18 @@ Change this file to change how the videos look and sound.
 Paper puppet countdown style (chosen 2026-12-12). Render with `shorts/make_countdown.py`
 (see its docstring) and `"mascot": true`. Example spec: `trends/example_countdown.json`.
 
-- Mascot: Mochi, the channel's round white rice-cake character, drawn in `shorts/mascot/` as 8 poses:
-  wave, point, shock, laugh, think, thumbs, shrug, whisper. Introduce her by name now and then
-  ("Mochi's top 5..."). Give every scene a `"pose"` that fits the line: hook "wave" or "point",
-  surprising item "shock", funny item "laugh", "think" for a question, "whisper" right before #1,
-  "thumbs" or "shrug" to close. Never draw Mochi in the scene pictures; the renderer adds her.
-- Dress Mochi for the topic: `"mascot_hat"` from `shorts/mascot/props/` (beanie, bunny, chef, crown,
-  gradcap, party, santa, sunhat, witch) and, for cold or winter topics, `"mascot_outfit": "mittens"`.
-  Vary it from day to day; leave the hat out when nothing fits.
+- Mascot: the channel's own girl character (big head, mustard beanie, teal hoodie), drawn in
+  `shorts/mascot/` as 8 poses: wave, point, shock, laugh, think, thumbs, shrug, whisper.
+  Her name is not decided yet, so do not name her. Give every scene a `"pose"` that fits the line:
+  hook "wave" or "point", surprising item "shock", funny item "laugh", "think" for a question,
+  "whisper" right before #1, "thumbs" or "shrug" to close. Never draw her in the scene pictures;
+  the renderer adds her. (Mochi, a rice-cake mascot with hats and mittens, is kept in
+  `shorts/mascot_mochi/` but is not used unless Henry asks.)
 - `"art_style"`: "Handmade paper cut-out collage style, layered construction paper with visible paper
   texture, torn edges and soft drop shadows, flat warm colors" plus a few words for the topic.
   Picture prompts describe a scene, never a real person or a brand.
-- Voice: Gemini preset "Zephyr" with
-  `"tts_style": "Excited, upbeat and fast, like a fun YouTube Shorts host who can't wait to tell you something. Big energy, playful smile in the voice."`
+- Voice: Gemini preset "Laomedeia" with
+  `"tts_style": "Speak like a cheerful, giggly little girl about eight years old: high, bright and bouncy, excited and fast, full of wonder, a playful smile in the voice."`
   and `"fallback_voice": "af_heart"`. The Gemini voice has a daily quota; if the render says it fell
   back to Kokoro, still send the video but tell Henry that the backup voice was used and why.
   Do not use Henry's own voice or Henry's avatar for these videos.

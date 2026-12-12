@@ -11,9 +11,10 @@ Spec:
   "tts_style": "Excited, fast, ...",          speaking direction for every line
   "voice_pitch": 3,                           optional: raise the voice this many semitones (sounds younger)
   "art_style": "bright 3D cartoon, ...",      added to every picture prompt
-  "mascot": true,                             Mochi, the channel mascot (shorts/mascot), hosts every scene
-  "mascot_hat": "santa",                      optional hat from shorts/mascot/props (fits the topic)
-  "mascot_outfit": "mittens",                 optional outfit folder (red mittens) for cold or holiday topics
+  "mascot": true,                             the channel mascot (shorts/mascot, the girl) hosts every scene
+  "mascot_set": "mascot_mochi",               optional: use another mascot folder (Mochi is kept for later)
+  "mascot_hat": "santa",                      optional hat from the set's props/ folder (Mochi only)
+  "mascot_outfit": "mittens",                 optional outfit subfolder (Mochi only)
   "images_dir": "optional folder with i00.png... to reuse pictures instead of making new ones",
   "scenes": [
     {"line": "Narration", "badge": "#5", "title": "The Early Bird", "image": "picture prompt",
@@ -216,9 +217,17 @@ MASCOT_POSES = ["wave", "point", "shock", "laugh", "think", "thumbs", "shrug", "
 MASCOT_LAYOUT = ("Keep the top fifth as simple background with no faces. Put the main subject and faces between 20% and 50% "
                  "of the height. Keep the lower half calm and simple (floor, table top or ground) with nothing important in it, "
                  "because a host character and captions will stand there.")
-MASCOT_H, MASCOT_FEET, CAP_Y_MASCOT = 430, 1745, 975
 
-MASCOT_HATS = sorted(f[:-4] for f in os.listdir(os.path.join(MASCOT_DIR, "props"))) if os.path.isdir(os.path.join(MASCOT_DIR, "props")) else []
+def mascot_config(folder):
+    """Each mascot folder has mascot.json: name, height, feet (y of the feet), caption_y."""
+    cfg = {"height": 600, "feet": 1735, "caption_y": 1035}
+    p = os.path.join(folder, "mascot.json")
+    if os.path.exists(p): cfg.update(json.load(open(p)))
+    return cfg
+
+def mascot_hats(folder):
+    d = os.path.join(folder, "props")
+    return sorted(f[:-4] for f in os.listdir(d)) if os.path.isdir(d) else []
 
 def with_hat(im, hat):
     """Put a hat sticker on Mochi's head: sized to the head, sitting a little over the top edge."""
@@ -235,18 +244,21 @@ def with_hat(im, hat):
     out.alpha_composite(h_im, (int(cx - w / 2), top + extra - h_im.height + sink))
     return out
 
-def load_mascot(hat=None, outfit=None):
-    """outfit "mittens" uses shorts/mascot/mittens/; hat is a name from shorts/mascot/props/ (or None)."""
-    folder = os.path.join(MASCOT_DIR, outfit) if outfit and os.path.isdir(os.path.join(MASCOT_DIR, outfit)) else MASCOT_DIR
-    hat_im = Image.open(os.path.join(MASCOT_DIR, "props", hat + ".png")).convert("RGBA") if hat in MASCOT_HATS else None
+def load_mascot(hat=None, outfit=None, mset=None):
+    """mset: mascot folder name under shorts/ ("mascot" by default, "mascot_mochi" for Mochi).
+    outfit: a subfolder of it (Mochi has "mittens"); hat: a name from its props/ folder, if it has one."""
+    base_dir = os.path.join(HERE, mset) if mset else MASCOT_DIR
+    cfg = mascot_config(base_dir); H_ = cfg["height"]
+    folder = os.path.join(base_dir, outfit) if outfit and os.path.isdir(os.path.join(base_dir, outfit)) else base_dir
+    hat_im = Image.open(os.path.join(base_dir, "props", hat + ".png")).convert("RGBA") if hat in mascot_hats(base_dir) else None
     out = {}
     for pose in MASCOT_POSES:
         out[pose] = {}
         for k in ("base", "blink", "mouth"):
             im = Image.open(os.path.join(folder, f"{pose}_{k}.png")).convert("RGBA")
-            im = im.resize((int(im.width * MASCOT_H / im.height), MASCOT_H), Image.LANCZOS)
+            im = im.resize((int(im.width * H_ / im.height), H_), Image.LANCZOS)
             out[pose][k] = with_hat(im, hat_im) if hat_im else im
-    return out
+    return out, cfg
 
 def mascot_shadow():
     sh = np.zeros((60, 440, 4), np.uint8); cv2.ellipse(sh, (220, 30), (200, 20), 0, 0, 360, (0, 0, 0, 90), -1)
@@ -309,7 +321,7 @@ def main(spec_path, out_path):
     loud = np.array([np.sqrt(np.mean(vtrack[int(f / FPS * vsr):int((f + 1) / FPS * vsr)] ** 2)) for f in range(nf)])
     talk = loud > 0.03
     lenv = np.convolve(loud / (loud.max() + 1e-9), np.ones(3) / 3, "same")
-    mascot = load_mascot(spec.get("mascot_hat"), spec.get("mascot_outfit")) if spec.get("mascot") else None
+    mascot, mcfg = load_mascot(spec.get("mascot_hat"), spec.get("mascot_outfit"), spec.get("mascot_set")) if spec.get("mascot") else (None, {})
     shadow = mascot_shadow()
     blink_t = set(int(x * FPS) for x in np.arange(1.7, total, 2.9))
     mouth_state = {"open": False, "hold": 0}
@@ -401,8 +413,8 @@ def main(spec_path, out_path):
             pimg = pup.resize((pw_, ph_), Image.BICUBIC)
             ang = 2.5 * math.sin(2 * math.pi * tt / 1.4) + 4 * e * math.sin(2 * math.pi * tt * 2.2)
             pimg = pimg.rotate(ang, resample=Image.BICUBIC, expand=True)
-            feet = MASCOT_FEET - int(24 * e) - int(10 * abs(math.sin(2 * math.pi * tt / 0.7)) * (1 if talk[fi] else 0.3))
-            overlay(frame, shadow, CX - 220, MASCOT_FEET - 30)
+            feet = mcfg["feet"] - int(24 * e) - int(10 * abs(math.sin(2 * math.pi * tt / 0.7)) * (1 if talk[fi] else 0.3))
+            overlay(frame, shadow, CX - 220, mcfg["feet"] - 30)
             overlay(frame, pimg, int(CX - pimg.width / 2), feet - pimg.height)
         # caption
         for ci, c in enumerate(chunks):
@@ -410,7 +422,7 @@ def main(spec_path, out_path):
                 k = max([j for j, wtj in enumerate(c[3]) if wtj <= tt] or [0])
                 ci_img = caption(ci, k)
                 ci_img = scaled(ci_img, 0.85 + 0.15 * ease_back((tt - c[0]) / 0.18))
-                overlay(frame, ci_img, int(CX - ci_img.width / 2), int((CAP_Y_MASCOT if mascot else 1250) - ci_img.height / 2))
+                overlay(frame, ci_img, int(CX - ci_img.width / 2), int((mcfg.get("caption_y", 1035) if mascot else 1250) - ci_img.height / 2))
                 break
         # flash on each cut
         if si > 0 and ts < 0.12:
