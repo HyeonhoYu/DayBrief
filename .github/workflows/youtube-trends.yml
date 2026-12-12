@@ -1,0 +1,46 @@
+# Collects today's popular YouTube videos (US and South Korea) for Henry's hobby Shorts.
+# The cloud session cannot reach the YouTube API, so this job does it with the
+# YOUTUBE_API_KEY repository secret and saves the results on the trends-data branch
+# (trends/latest.json, trends/latest.md and one dated JSON per day).
+name: YouTube trends
+
+on:
+  schedule:
+    - cron: "17 10 * * *"   # every day, about 5:17 am in Indiana
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-trends
+  cancel-in-progress: false
+
+jobs:
+  trends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the script from main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: code
+      - name: Collect the trends
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 code/trends/fetch_trends.py out
+      - name: Save them on the trends-data branch
+        run: |
+          git clone -q --depth 1 --branch trends-data \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data \
+            || { git init -q data && git -C data checkout -q -b trends-data \
+                 && git -C data remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; }
+          mkdir -p data/trends
+          cp out/* data/trends/
+          cd data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add trends
+          git commit -q -m "YouTube trends $(date -u +%F)" || echo "nothing new"
+          git push -q origin HEAD:trends-data
