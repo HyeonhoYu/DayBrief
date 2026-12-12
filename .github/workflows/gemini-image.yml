@@ -1,0 +1,44 @@
+# Makes scene pictures for a hobby Short with a Gemini image model. The cloud session cannot reach
+# the Gemini API, so make_countdown.py pushes the picture prompts to an img/* branch; this job makes
+# the pictures with the GEMINI_API_KEY repository secret and pushes them back to the same branch.
+name: Gemini images
+
+on:
+  push:
+    branches: ["img/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the scripts from main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: code
+      - name: Get the request
+        uses: actions/checkout@v4
+        with:
+          path: request
+      - name: Make the pictures
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 code/shorts/gemini_image.py request/request.json request/images
+      - name: Send the pictures back
+        working-directory: request
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images
+          git commit -q -m "Gemini images"
+          git push -q origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Remove older request branches
+        working-directory: request
+        run: |
+          for b in $(git ls-remote --heads origin 'img/*' | awk '{print $2}' | sed 's#refs/heads/##'); do
+            if [ "$b" != "$GITHUB_REF_NAME" ]; then git push -q origin --delete "$b" || true; fi
+          done
