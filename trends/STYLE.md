@@ -5,7 +5,7 @@ Change this file to change how the videos look and sound.
 
 ## Status
 
-Paper puppet countdown style (chosen 2026-12-12). Render with `shorts/make_countdown.py`
+Paper puppet style with Juni (chosen 2026-12-12); videos follow trending TOPICS (decided 2026-12-12). Render with `shorts/make_countdown.py`
 (see its docstring) and `"mascot": true`. Example spec: `trends/example_countdown.json`.
 
 - Mascot: Juni, the channel's own girl character (big head, mustard beanie, teal hoodie), drawn in
@@ -23,23 +23,30 @@ Paper puppet countdown style (chosen 2026-12-12). Render with `shorts/make_count
   and `"fallback_voice": "af_heart"`. The Gemini voice has a daily quota; if the render says it fell
   back to Kokoro, still send the video but tell Henry that the backup voice was used and why.
   Do not use Henry's own voice or Henry's avatar for these videos.
-- Structure: hook scene (badge "TOP 5" or a short label, a title, a "Wait for #1" style sticker),
-  then a countdown from #5 (or #3) to #1 with the best item last, then a closing scene
-  (badge "?", title as a question). About 30 to 45 seconds, 6 or 7 scenes, 90 to 120 words.
-- Mix in a "Can you guess?" quiz format about twice a week: the hook asks the question,
-  each scene gives one clue or option, and the answer comes last.
+- Format follows the topic (the topic itself always comes from the trends, see below):
+  - a "why / how" question topic: an explainer, hook scene asking the question, 3 to 5 scenes that
+    answer it step by step (badges like "WHY?", "FACT 1", "THE TWIST"), closing scene with a question.
+  - a topic with several things in it: a countdown, hook scene ("TOP 5", a "Wait for #1" sticker),
+    #5 (or #3) to #1 with the best last, closing scene (badge "?").
+  - a topic that is fun to guess: "Can you guess?", the hook asks, each scene gives a clue or
+    option, the answer comes last.
+  About 30 to 45 seconds, 5 to 7 scenes, 80 to 120 words.
 - Check stills: captions must not cover faces; reject and re-make a picture with broken hands,
   extra limbs or stray text.
 
 ## Content rules (always)
 
 - English only, 30 to 55 seconds.
-- Pick the topic from today's `trends-data` branch (`trends/latest.md`, `trends/latest.json`).
-  Prefer fast risers (views per hour) that can be remade as an original explainer, list, quiz or
-  "why does this happen" video. Skip music, gaming streams, celebrity gossip, news about real
-  private people, anything violent or shocking, and Korean TV content that does not translate.
-- Take only the topic and the format. New script, new visuals. Never copy a script, title,
-  footage or thumbnail.
+- Follow the TOPIC of today's trends, not only the format: pick a fast-rising video
+  (views per hour) from `trends/latest.md` / `trends/latest.json` on the `trends-data` branch and
+  make our own video about the same subject (same question, same thing, same event type).
+  Skip topics that cannot be done well or safely: music videos, gaming streams, celebrity gossip,
+  real accidents, crimes or private people, anything violent or shocking, and Korean TV content
+  that does not translate. Then take the next fast riser. Rising Shorts and the category charts
+  are usually the best sources.
+- Make it ours: new script in our own words, new pictures, facts checked with web search.
+  Never copy the source video's script, title, footage or thumbnail.
+- In the message to Henry, name the source video (title and link) whose topic was followed.
 - Factual claims are checked with web search first; no invented facts.
 - First line is the hook: a question or a surprising promise in under 2 seconds.
 - End with a question that invites comments.

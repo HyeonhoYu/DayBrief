@@ -18,8 +18,7 @@ Run it by hand from the Actions tab (YouTube trends > Run workflow).
 ## Making a hobby Short from the trends
 
 - All Shorts are in English, voiced in Henry's own voice, rendered with `shorts/make_short.py`.
-- Take only the topic and the format (hook, structure, length) from a popular video.
-  Write a new script, new visuals and new facts checked against real sources.
+- Follow the topic of a popular video (same subject), in our own format and words.
   Never copy another video's script, footage, thumbnail or title.
 - Korean trends: explain the context for an English-speaking viewer; skip Korean TV shows and
   celebrity gossip that do not translate.
