@@ -214,7 +214,7 @@ def main(spec_path, out_path):
         img_dir = os.path.join(work, "img")
         style = spec.get("art_style", "")
         prompts = [(s["image"] + (". " + style if style else "") +
-                    ". Vertical 9:16 composition, main subject in the upper-middle, no text, no letters, no logos, no watermark.")
+                    ". Vertical 9:16 composition. Keep the top quarter of the frame as simple background (ceiling, sky or wall) with no faces in it, and put the main subject and faces in the middle of the frame. No text, no letters, no logos, no watermark.")
                    for s in scenes]
         model = images_github(prompts, img_dir)
     else:
