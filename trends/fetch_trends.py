@@ -5,6 +5,7 @@ because the daily cloud session cannot reach the YouTube API.
 
 Two lists per region:
   popular        the official "most popular" chart (videos.list chart=mostPopular), 1 unit a page
+  popular_by_category  the same chart for non-gaming, non-music categories
   rising_shorts  Shorts (under 4 min) posted in the last 48 hours with the most views
                  (search.list, 100 units), then their stats (videos.list, 1 unit)
 Each video gets views per hour since posting, so fast risers stand out.
@@ -13,12 +14,14 @@ are marked "skip" with the reason, not removed, so the data stays complete.
 
 Usage:  python3 trends/fetch_trends.py OUT_DIR
 Writes OUT_DIR/YYYY-MM-DD.json, OUT_DIR/latest.json and OUT_DIR/latest.md.
-Free quota is 10,000 units a day; one run uses about 210.
+Free quota is 10,000 units a day; one run uses about 230.
 """
 import os, sys, json, re, datetime, urllib.request, urllib.parse, urllib.error
 
 API = "https://www.googleapis.com/youtube/v3/"
-REGIONS = {"US": "en", "KR": "ko"}
+REGIONS = {"US": ("en", "#shorts"), "KR": ("ko", "#쇼츠")}
+# popular chart per category too, because the overall chart is now mostly gaming and music
+CHART_CATEGORIES = ["24", "23", "22", "26", "28", "15", "17", "27"]
 CATEGORIES = {
     "1": "Film & Animation", "2": "Autos & Vehicles", "10": "Music", "15": "Pets & Animals",
     "17": "Sports", "19": "Travel & Events", "20": "Gaming", "22": "People & Blogs", "23": "Comedy",
@@ -26,10 +29,11 @@ CATEGORIES = {
     "28": "Science & Technology", "29": "Nonprofits & Activism",
 }
 TRAILER = re.compile(r"\b(official )?(trailer|teaser)\b|예고편|티저", re.I)
+LIVE = re.compile(r"\bLIVE\b|livestream|생방송|라이브", re.I)
 MV = re.compile(r"\b(official (music )?video|M/?V)\b|뮤직비디오", re.I)
 
 
-def call(endpoint, **params):
+def call(endpoint, soft=False, **params):
     params["key"] = os.environ["YOUTUBE_API_KEY"]
     url = API + endpoint + "?" + urllib.parse.urlencode(params)
     try:
@@ -37,6 +41,9 @@ def call(endpoint, **params):
             return json.load(r)
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", "replace")[:500]
+        if soft:
+            print(f"  (skipped {endpoint} {params.get('videoCategoryId', '')}: {e.code})")
+            return {}
         raise SystemExit(f"YouTube API error {e.code} on {endpoint}: {body}")
 
 
@@ -56,7 +63,7 @@ def describe(item, now):
     cat = CATEGORIES.get(sn.get("categoryId", ""), sn.get("categoryId", ""))
     title = sn.get("title", "")
     skip = None
-    if sn.get("liveBroadcastContent", "none") != "none" or "liveStreamingDetails" in item:
+    if sn.get("liveBroadcastContent", "none") != "none" or LIVE.search(title) or dur > 3 * 3600:
         skip = "live stream"
     elif cat == "Music" or MV.search(title):
         skip = "music video"
@@ -105,10 +112,21 @@ def popular(region, now):
     return items
 
 
-def rising_shorts(region, lang, now):
+def popular_by_category(region, now):
+    out, seen = [], set()
+    for cat in CHART_CATEGORIES:
+        r = call("videos", soft=True, part="snippet,statistics,contentDetails", chart="mostPopular",
+                 regionCode=region, videoCategoryId=cat, maxResults=25)
+        for it in r.get("items", []):
+            if it["id"] not in seen:
+                seen.add(it["id"]); out.append(describe(it, now))
+    return out
+
+
+def rising_shorts(region, lang, query, now):
     after = (now - datetime.timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
     r = call("search", part="id", type="video", order="viewCount", videoDuration="short",
-             publishedAfter=after, regionCode=region, relevanceLanguage=lang, maxResults=50, q="#shorts")
+             publishedAfter=after, regionCode=region, relevanceLanguage=lang, maxResults=50, q=query)
     ids = [it["id"]["videoId"] for it in r.get("items", []) if it.get("id", {}).get("videoId")]
     vids = details(ids, now)
     return sorted(vids, key=lambda v: v["views_per_hour"], reverse=True)
@@ -118,7 +136,8 @@ def markdown(data):
     lines = [f"# YouTube trends {data['date']}", "",
              "Ranked by views per hour since posting. Skipped videos are left out of these tables.", ""]
     for region, lists in data["regions"].items():
-        for name, label in (("rising_shorts", "Rising Shorts (last 48 h)"), ("popular", "Popular chart")):
+        for name, label in (("rising_shorts", "Rising Shorts (last 48 h)"), ("popular", "Popular chart"),
+                            ("popular_by_category", "Popular by category (not gaming or music)")):
             rows = [v for v in lists[name] if not v["skip"]]
             rows = sorted(rows, key=lambda v: v["views_per_hour"], reverse=True)[:20]
             lines += [f"## {region}: {label}", "", "| # | Title | Channel | Category | Views | Views/h | Length |",
@@ -136,10 +155,11 @@ def main(out_dir):
         raise SystemExit("YOUTUBE_API_KEY is not set")
     now = datetime.datetime.now(datetime.timezone.utc)
     data = {"date": now.strftime("%Y-%m-%d"), "fetched_at": now.isoformat(timespec="seconds"), "regions": {}}
-    for region, lang in REGIONS.items():
-        data["regions"][region] = {"popular": popular(region, now), "rising_shorts": rising_shorts(region, lang, now)}
-        p, s = data["regions"][region]["popular"], data["regions"][region]["rising_shorts"]
-        print(f"{region}: {len(p)} popular, {len(s)} rising shorts")
+    for region, (lang, query) in REGIONS.items():
+        data["regions"][region] = {"popular": popular(region, now),
+                                   "popular_by_category": popular_by_category(region, now),
+                                   "rising_shorts": rising_shorts(region, lang, query, now)}
+        print(region + ": " + ", ".join(f"{len(v)} {k}" for k, v in data["regions"][region].items()))
     os.makedirs(out_dir, exist_ok=True)
     for name in (data["date"] + ".json", "latest.json"):
         with open(os.path.join(out_dir, name), "w", encoding="utf-8") as f:
