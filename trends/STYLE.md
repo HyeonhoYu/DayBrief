@@ -8,9 +8,9 @@ Change this file to change how the videos look and sound.
 Paper puppet countdown style (chosen 2026-12-12). Render with `shorts/make_countdown.py`
 (see its docstring) and `"mascot": true`. Example spec: `trends/example_countdown.json`.
 
-- Mascot: the channel's own girl character (big head, mustard beanie, teal hoodie), drawn in
+- Mascot: Juni, the channel's own girl character (big head, mustard beanie, teal hoodie), drawn in
   `shorts/mascot/` as 8 poses: wave, point, shock, laugh, think, thumbs, shrug, whisper.
-  Her name is not decided yet, so do not name her. Give every scene a `"pose"` that fits the line:
+  Her name is Juni. Open with her name now and then ("Juni here!" or "Juni's top 5..."). Give every scene a `"pose"` that fits the line:
   hook "wave" or "point", surprising item "shock", funny item "laugh", "think" for a question,
   "whisper" right before #1, "thumbs" or "shrug" to close. Never draw her in the scene pictures;
   the renderer adds her. (Mochi, a rice-cake mascot with hats and mittens, is kept in
