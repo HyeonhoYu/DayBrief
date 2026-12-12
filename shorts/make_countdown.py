@@ -216,7 +216,7 @@ MASCOT_POSES = ["wave", "point", "shock", "laugh", "think", "thumbs", "shrug", "
 MASCOT_LAYOUT = ("Keep the top fifth as simple background with no faces. Put the main subject and faces between 20% and 50% "
                  "of the height. Keep the lower half calm and simple (floor, table top or ground) with nothing important in it, "
                  "because a host character and captions will stand there.")
-MASCOT_H, MASCOT_FEET, CAP_Y_MASCOT = 430, 1735, 1035
+MASCOT_H, MASCOT_FEET, CAP_Y_MASCOT = 430, 1745, 975
 
 MASCOT_HATS = sorted(f[:-4] for f in os.listdir(os.path.join(MASCOT_DIR, "props"))) if os.path.isdir(os.path.join(MASCOT_DIR, "props")) else []
 
