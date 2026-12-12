@@ -251,7 +251,7 @@ def decode_audio(data, mime):
     order = ">i2" if "endian=big" in mime.lower() else "<i2"
     return np.frombuffer(data[: len(data) // 2 * 2], dtype=order).astype(np.float32) / 32768, sr
 
-def tts_gemini(lines, voice, outdir, model=None):
+def tts_gemini(lines, voice, outdir, model=None, style=None):
     """Henry's own cloned voice through the Gemini API (REST, no SDK needed).
     The key comes from a cloud-environment network secret that the agent proxy attaches to requests
     for generativelanguage.googleapis.com, or from GEMINI_API_KEY if that is set.
@@ -263,9 +263,13 @@ def tts_gemini(lines, voice, outdir, model=None):
     if os.environ.get("GEMINI_API_KEY"): headers["x-goog-api-key"] = os.environ["GEMINI_API_KEY"]
     durs, sr = [], 24000
     for i, line in enumerate(lines):
-        body = json.dumps({"contents": [{"role": "user", "parts": [{"text": "## Transcript:\n" + line}]}],
+        v = voice[i] if isinstance(voice, list) else voice
+        # Henry's cloned voice ids start with "voice_"; anything else is a Gemini preset name (Zephyr, Leda...)
+        vc = {"voice": v} if str(v).startswith("voice_") else {"prebuiltVoiceConfig": {"voiceName": v}}
+        text = ("## Style:\n" + style + "\n\n" if style else "") + "## Transcript:\n" + line
+        body = json.dumps({"contents": [{"role": "user", "parts": [{"text": text}]}],
                            "generationConfig": {"temperature": 1, "responseModalities": ["AUDIO"],
-                                                "speechConfig": {"voiceConfig": {"voice": voice}}}}).encode()
+                                                "speechConfig": {"voiceConfig": vc}}}).encode()
         for attempt in range(3):
             try:
                 req = urllib.request.Request(url, data=body, headers=headers, method="POST")
@@ -289,7 +293,7 @@ def tts_gemini(lines, voice, outdir, model=None):
         sf.write(os.path.join(outdir, f"v{i:02d}.wav"), a, sr); durs.append(len(a) / sr)
     return durs, sr
 
-def tts_gemini_github(lines, voice, outdir, model=None, wait=600):
+def tts_gemini_github(lines, voice, outdir, model=None, wait=600, style=None):
     """Ask the GitHub Actions workflow (.github/workflows/gemini-voice.yml) to make the Gemini audio,
     for sessions that cannot reach the Gemini API. Pushes the narration to a new tts/* branch, waits
     for the workflow to push audio/ back, and copies the wav files into outdir."""
@@ -300,7 +304,7 @@ def tts_gemini_github(lines, voice, outdir, model=None, wait=600):
     branch = f"tts/{time.strftime('%Y%m%d-%H%M%S')}-{secrets.token_hex(3)}"
     d = tempfile.mkdtemp(prefix="tts_req_")
     git("init", "-q", "-b", "req", cwd=d)
-    json.dump({"lines": lines, "voice": voice, "model": model or GEMINI_TTS_MODEL}, open(os.path.join(d, "request.json"), "w"))
+    json.dump({"lines": lines, "voice": voice, "model": model or GEMINI_TTS_MODEL, "style": style}, open(os.path.join(d, "request.json"), "w"))
     # a push only starts a workflow that is in the pushed commit, so the request carries it too
     wf = os.path.join(".github", "workflows", "gemini-voice.yml")
     os.makedirs(os.path.join(d, ".github", "workflows"))
@@ -327,13 +331,15 @@ def tts_gemini_github(lines, voice, outdir, model=None, wait=600):
             return durs, sr
     raise RuntimeError(f"GitHub workflow gave no audio within {wait // 60} minutes (branch {branch})")
 
-def tts_gemini_any(lines, voice, outdir, model=None):
-    """Gemini voice: the API directly if this machine can reach it, otherwise through GitHub Actions."""
+def tts_gemini_any(lines, voice, outdir, model=None, style=None):
+    """Gemini voice: the API directly if this machine can reach it, otherwise through GitHub Actions.
+    voice: Henry's "voice_..." id, a Gemini preset name such as "Zephyr", or a list with one per line.
+    style: optional speaking direction, for example "Excited, fast, like a fun YouTube host"."""
     try:
-        return tts_gemini(lines, voice, outdir, model)
+        return tts_gemini(lines, voice, outdir, model, style)
     except Exception as e:
         print(f"gemini direct failed ({str(e)[:120]}); trying GitHub Actions", file=sys.stderr)
-        return tts_gemini_github(lines, voice, outdir, model)
+        return tts_gemini_github(lines, voice, outdir, model, style=style)
 
 def tempo(outdir, n, factor):
     """Speed the recorded scene audio up by `factor` without changing pitch."""
@@ -396,7 +402,7 @@ def main(spec_path, out_path):
     voice_used = None
     if use_gemini:
         try:
-            ND, SR = tts_gemini_any(lines, voice, work, spec.get("tts_model"))
+            ND, SR = tts_gemini_any(lines, voice, work, spec.get("tts_model"), spec.get("tts_style"))
             pad = len(ND) * (LEAD + TAIL) + 0.9; speed = 1.0
             if not land and sum(ND) + pad > 59.0:
                 speed = round(min(1.25, sum(ND) / (59.0 - pad)) + 0.005, 3)

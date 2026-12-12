@@ -19,7 +19,7 @@ def main(req_path, out_dir):
         if not os.environ.get("GEMINI_API_KEY"):
             raise RuntimeError("GEMINI_API_KEY secret is not set in the GitHub repository")
         from make_short import tts_gemini
-        durs, sr = tts_gemini(lines, req.get("voice", "voice_vmu9msbal8bs"), out_dir, req.get("model"))
+        durs, sr = tts_gemini(lines, req.get("voice", "voice_vmu9msbal8bs"), out_dir, req.get("model"), req.get("style"))
         status = {"ok": True, "durations": [round(d, 3) for d in durs], "rate": sr,
                   "mime": open(os.path.join(out_dir, "raw00.mime")).read() if os.path.exists(os.path.join(out_dir, "raw00.mime")) else ""}
     except Exception as e:
