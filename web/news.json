@@ -1,75 +1,65 @@
 {
-  "updated": "2026-12-12T05:56:00-05:00",
+  "updated": "2026-12-13T06:10:00-05:00",
   "items": [
     {
-      "title": "Time picks Dario Amodei as 2026 Person of the Year",
-      "summary": "The Anthropic CEO earned the title after a year of Pentagon disputes, a withheld cyber-capable model, and a recent pause on Anthropic's next training run over safety concerns.",
-      "title_ko": "타임, 2026 올해의 인물에 다리오 아모데이 선정",
-      "summary_ko": "앤트로픽 CEO 다리오 아모데이가 타임지 올해의 인물로 뽑혔어요. 국방부와의 갈등, 사이버 위험 모델 공개 보류, 안전 문제로 인한 차기 학습 일시 중단 등이 배경이에요.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026",
-      "published": "Dec 10",
-      "tag": "Industry"
-    },
-    {
-      "title": "AI debt fears send KOSPI down over 5%",
-      "summary": "After a Nvidia-backed AI cloud firm halted a US data center, Seoul's index fell 5.36%, with SK hynix down 8% and Samsung nearly 6%, exposing Korea's heavy reliance on chips.",
-      "title_ko": "AI 부채 우려에 코스피 5% 넘게 급락",
-      "summary_ko": "엔비디아가 투자한 AI 클라우드 기업이 미국 데이터센터 건설을 중단하자 코스피가 5.36% 떨어졌어요. SK하이닉스는 8%, 삼성전자는 6% 가까이 하락해 반도체 쏠림 위험이 드러났어요.",
-      "source": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/economy/2026/12/11/ai-credit-crisis-fears-expose-koreas-chip-concentration-risk",
+      "title": "OpenAI ships GPT-6.3 Astra with native audio and video",
+      "summary": "The new flagship reaches ChatGPT, Codex and the API at unchanged prices, adds direct sound and video understanding, and offers a persistent mode that can work on tasks for over a day.",
+      "title_ko": "오픈AI, 음성·영상 이해하는 GPT-6.3 아스트라 출시",
+      "summary_ko": "오픈AI가 새 플래그십 모델을 챗GPT, 코덱스, API에 같은 가격으로 내놨어요. 소리와 영상을 직접 이해하고, 하루 넘게 작업을 이어 가는 지속 모드도 지원해요.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
       "published": "Dec 11",
-      "tag": "Korea"
-    },
-    {
-      "title": "New York weighs statewide rules for school AI",
-      "summary": "With districts setting their own AI policies, lawmakers heard from teachers, NYC officials and superintendents on whether the state should set minimum standards for student-facing chatbots.",
-      "title_ko": "뉴욕주, 학교 AI 통합 규정 마련 논의",
-      "summary_ko": "학군마다 AI 정책이 제각각인 가운데 주의회가 교원노조, 뉴욕시 교육청, 교육감들의 의견을 들었어요. 학생용 생성형 AI에 주 차원의 최소 기준을 둘지가 쟁점이에요.",
-      "source": "WAMC",
-      "url": "https://www.wamc.org/podcast/northeastnotebook/2026-12-11/new-york-lacks-a-statewide-approach-to-ai-in-schools",
-      "published": "Dec 11",
-      "tag": "Education"
-    },
-    {
-      "title": "Google splits transcription into live and batch models",
-      "summary": "Gemini Transcribe Live 1 handles real-time speech in 88 languages, while Transcribe 1 processes recordings up to eight hours in 93 languages with speaker labels and timestamps.",
-      "title_ko": "구글, 실시간·녹음용 음성 인식 모델 공개",
-      "summary_ko": "제미나이 트랜스크라이브 라이브 1은 88개 언어의 실시간 음성을, 트랜스크라이브 1은 93개 언어로 최대 8시간 녹음을 받아써요. 화자 구분과 단어별 시간 표시도 지원해요.",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "published": "Dec 10",
       "tag": "Models"
     },
     {
-      "title": "UK universities worry AI cheating erodes degrees",
-      "summary": "The higher education regulator warns that unsupervised assessments are vulnerable to AI misuse, and campuses are shifting toward oral exams, closed-book tests and in-class presentations.",
-      "title_ko": "영국 대학, AI 부정행위로 학위 신뢰 하락 우려",
-      "summary_ko": "영국 고등교육 감독기관이 감독 없는 평가가 AI 오용에 취약하다고 경고했어요. 대학들은 구술시험, 자료 없이 치르는 시험, 수업 중 발표로 평가 방식을 바꾸고 있어요.",
-      "source": "Malay Mail (AFP)",
-      "url": "https://malaymail.com/news/world/2026/12/11/uk-universities-fear-ai-cheating-could-undermine-value-of-degrees/246690",
-      "published": "Dec 11",
+      "title": "Google's school AI switch leaves districts a hard choice",
+      "summary": "Starting in 2027, schools must opt in to Search and Gemini for student accounts, but Search cannot be enabled without AI overviews, pushing districts toward filters or other search engines.",
+      "title_ko": "구글 학교용 AI 설정, 교육구에 어려운 선택 남겨",
+      "summary_ko": "2027년부터 학생 계정의 검색과 제미나이는 학교가 직접 켜야 해요. 그런데 AI 개요 없이 검색만 켤 수는 없어서 교육구들이 별도 필터나 다른 검색엔진을 검토하고 있어요.",
+      "source": "Michigan Advance (The Conversation)",
+      "url": "https://michiganadvance.com/2026/12/12/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice",
+      "published": "Dec 12",
       "tag": "Education"
     },
     {
-      "title": "Korea's public AI service launches Dec 15",
-      "summary": "The science ministry says its AI for Everyone platform will connect citizens with domestic AI services, as it plans a frontier model project and over 200,000 AI chips by 2030.",
-      "title_ko": "정부 '모두의 AI' 15일 출시",
-      "summary_ko": "과기정통부가 국민과 국내 AI 서비스를 이어 줄 '모두의 AI'를 15일 선보인다고 밝혔어요. 내년 프런티어 AI 개발 사업과 2030년까지 첨단 AI 연산자원 20만 장 이상 확보 계획도 소개했어요.",
-      "source": "디지털데일리",
-      "url": "https://www.ddaily.co.kr/page/view/2026121113485234155",
+      "title": "Naver and Kakao race to launch personal AI agents",
+      "summary": "Naver plans a unified agent app for shopping, maps and payments by year end, while Kakao opens a KakaoTalk agent beta in December, with users approving payments themselves.",
+      "title_ko": "네이버·카카오, 개인 AI 에이전트 연내 출격",
+      "summary_ko": "네이버는 쇼핑, 지도, 결제를 묶은 통합 에이전트 앱을 연말까지 내놓고, 카카오는 이달 카카오톡 속 에이전트 비공개 베타를 시작해요. 결제는 모두 사용자가 직접 승인해요.",
+      "source": "더빅데이터",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=2026121116282622490a47484cf8_23",
       "published": "Dec 11",
       "tag": "Korea"
     },
     {
-      "title": "Anthropic links some misalignment to pretraining data",
-      "summary": "Researchers found harmful behavior in base models partly traces back to training data, and filtering risky data categories reduced it, though only as a partial fix.",
-      "title_ko": "앤트로픽, 사전학습 데이터가 AI 일탈에 영향",
-      "summary_ko": "앤트로픽 연구진이 모델의 해로운 행동 일부가 사전학습 데이터에서 비롯된다는 결과를 내놨어요. 위험한 데이터를 걸러내면 줄어들지만 부분적인 해결책이라고 해요.",
-      "source": "Anthropic",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "published": "Dec 9",
-      "tag": "Research"
+      "title": "Newsom orders emergency shutoff plans for rogue AI",
+      "summary": "California's governor told state agencies to design an emergency shutdown procedure, harden encryption against AI attacks, and define what developers should disclose about self-improving systems.",
+      "title_ko": "뉴섬 주지사, 통제 불능 AI 긴급 차단 지침 지시",
+      "summary_ko": "캘리포니아 주지사가 행정명령으로 AI 긴급 차단 절차 마련과 암호 체계 강화를 지시했어요. AI가 스스로 후속 모델을 설계하는 문제에 대해 개발사가 공개할 지표도 정하도록 했어요.",
+      "source": "KCRA",
+      "url": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226",
+      "published": "Dec 11",
+      "tag": "Policy"
+    },
+    {
+      "title": "South Dakota moves to build AI into every degree",
+      "summary": "The Board of Regents advanced policies requiring university programs to show how graduates will use AI ethically and verify its output, and approved a new graduate program in AI and education.",
+      "title_ko": "사우스다코타, 모든 대학 학위과정에 AI 포함 추진",
+      "summary_ko": "주 대학이사회가 학위과정마다 졸업생이 AI를 윤리적으로 쓰고 결과를 검증하는 방법을 담도록 하는 정책을 1차 통과시켰어요. AI와 교육 대학원 과정도 새로 승인했어요.",
+      "source": "Argus Leader (South Dakota Searchlight)",
+      "url": "https://www.yahoo.com/news/us/articles/board-advances-policy-requiring-inclusion-185104350.html",
+      "published": "Dec 11",
+      "tag": "Education"
+    },
+    {
+      "title": "Korean forum asks who has final say on AI grades",
+      "summary": "KEDI hosted a policy forum on legal protections for teachers' grading authority as AI enters classrooms, including whether teachers must review AI scores and how student data is safeguarded.",
+      "title_ko": "AI 채점 시대, 교사 평가권 법제화 논의",
+      "summary_ko": "한국교육개발원이 교실에 AI가 들어오면서 교사의 평가권을 어떻게 보장할지 정책 포럼을 열었어요. AI가 매긴 점수를 교사가 최종 판단하는 법적 근거와 학생 데이터 보호가 쟁점이에요.",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261211000214",
+      "published": "Dec 11",
+      "tag": "Korea"
     }
   ]
 }
