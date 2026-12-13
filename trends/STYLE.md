@@ -31,6 +31,10 @@ Paper puppet style with Juni (chosen 2026-12-12); videos follow trending TOPICS 
   - a topic that is fun to guess: "Can you guess?", the hook asks, each scene gives a clue or
     option, the answer comes last.
   About 30 to 45 seconds, 5 to 7 scenes, 80 to 120 words.
+- Thumbnail: add `"keep_images_to": "<folder>"` to the spec, then run
+  `python3 shorts/make_hobby_thumb.py spec.json <folder>/i00.png thumb.jpg` (1080x1920 JPG). Give the spec a
+  `"thumbnail"` field: `{"title": 3 to 5 punchy words, "accent": [one word], "badge", "color", "pose"}`.
+  Check that the title and Juni do not overlap.
 - Check stills: captions must not cover faces; reject and re-make a picture with broken hands,
   extra limbs or stray text.
 
