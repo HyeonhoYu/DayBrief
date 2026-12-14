@@ -52,7 +52,7 @@ dark look.
 
 Henry's cloned voice is the default narration. A spec can name it explicitly:
 
-    "tts": "gemini", "voice": "voice_vmu9msbal8bs", "fallback_voice": "am_michael"
+    "tts": "gemini", "voice": "voice_hpqiwu7uw0z1", "fallback_voice": "am_michael"
 
 Use `"tts": "kokoro"` (with a Kokoro voice such as `"voice": "am_michael"`) only for the standard voice.
 

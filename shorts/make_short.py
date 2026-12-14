@@ -235,7 +235,7 @@ def tts(lines, voice, speed, outdir):
     return durs, sr
 
 GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
-HENRY_VOICE = "voice_vmu9msbal8bs"
+HENRY_VOICE = "voice_hpqiwu7uw0z1"
 
 def decode_audio(data, mime):
     """Gemini sends either raw 16-bit PCM (audio/L16;rate=...) or a whole WAV file. Reading a WAV
