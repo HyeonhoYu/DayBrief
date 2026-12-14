@@ -11,8 +11,8 @@ Spec:
   "tts_style": "Excited, fast, ...",          speaking direction for every line
   "voice_pitch": 3,                           optional: raise the voice this many semitones (sounds younger)
   "art_style": "bright 3D cartoon, ...",      added to every picture prompt
-  "mascot": true,                             the channel mascot (shorts/mascot, the girl) hosts every scene
-  "mascot_set": "mascot_mochi",               optional: use another mascot folder (Mochi is kept for later)
+  "mascot": true,                             the channel mascot (shorts/mascot, 3D baby Juni) hosts every scene
+  "mascot_set": "mascot_mochi",               optional: use another mascot folder (mascot_paper = old paper Juni, mascot_mochi = Mochi)
   "mascot_hat": "santa",                      optional hat from the set's props/ folder (Mochi only)
   "mascot_outfit": "mittens",                 optional outfit subfolder (Mochi only)
   "images_dir": "optional folder with i00.png... to reuse pictures instead of making new ones",

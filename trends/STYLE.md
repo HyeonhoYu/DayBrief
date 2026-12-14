@@ -5,11 +5,14 @@ Change this file to change how the videos look and sound.
 
 ## Status
 
-Paper puppet style with Juni (chosen 2026-12-12); videos follow trending TOPICS (decided 2026-12-12). Render with `shorts/make_countdown.py`
+Paper cut-out scenes with Juni as a soft 3D baby character (3D Juni chosen 2026-12-14; paper style chosen 2026-12-12); videos follow trending TOPICS (decided 2026-12-12). Render with `shorts/make_countdown.py`
 (see its docstring) and `"mascot": true`. Example spec: `trends/example_countdown.json`.
 
-- Mascot: Juni, the channel's own girl character (big head, mustard beanie, teal hoodie), drawn in
-  `shorts/mascot/` as 8 poses: wave, point, shock, laugh, think, thumbs, shrug, whisper.
+- Mascot: Juni, the channel's own girl character, now a soft 3D chibi baby (huge head, chubby cheeks,
+  mustard beanie with a pompom, chestnut bob, teal fluffy hoodie, white sneakers) with a white sticker outline,
+  in `shorts/mascot/` as 8 poses: wave, point, shock, laugh, think, thumbs, shrug, whisper.
+  Source renders are in `shorts/mascot/src/`; rebuild the layers with `shorts/mascot/build_mascot.py`.
+  The old paper-cut Juni is kept in `shorts/mascot_paper/` (use `"mascot_set": "mascot_paper"` only if Henry asks).
   Her name is Juni. Open with her name now and then ("Juni here!" or "Juni's top 5..."). Give every scene a `"pose"` that fits the line:
   hook "wave" or "point", surprising item "shock", funny item "laugh", "think" for a question,
   "whisper" right before #1, "thumbs" or "shrug" to close. Never draw her in the scene pictures;
