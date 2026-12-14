@@ -22,6 +22,16 @@
       "tag": "Korea"
     },
     {
+      "title": "Instructor-built AI tools raised exam scores in 19-university trial",
+      "summary": "In a preregistered trial with about 7,200 students in 55 STEM classes, AI tools designed by the course instructors improved scores on in-person, no-AI exams by roughly 0.3 SD. Preprint; abstract available.",
+      "title_ko": "교수자가 직접 설계한 AI, 19개 대학 실험서 학습 효과 입증",
+      "summary_ko": "19개 대학 STEM 강좌 55개, 학생 약 7,200명을 대상으로 한 사전등록 무작위 실험에서 교수자가 만든 AI 도구가 AI 없이 치르는 대면 시험 성적을 약 0.3 표준편차 높였어요. 동료 심사 전 프리프린트이고 초록을 바로 볼 수 있어요.",
+      "source": "arXiv (preprint)",
+      "url": "https://arxiv.org/pdf/2611.19099",
+      "published": "Nov 2026",
+      "tag": "Research"
+    },
+    {
       "title": "UK regulator warns AI cheating threatens degree value",
       "summary": "England's Office for Students says many assessments are open to undetectable AI misuse, and universities are shifting to oral exams, closed-book tests and in-class presentations.",
       "title_ko": "영국, AI 부정행위로 학위 신뢰도 흔들릴까 우려",
