@@ -1,64 +1,74 @@
 {
-  "updated": "2026-12-13T06:10:00-05:00",
+  "updated": "2026-12-14T05:52:05-05:00",
   "items": [
     {
-      "title": "OpenAI ships GPT-6.3 Astra with native audio and video",
-      "summary": "The new flagship reaches ChatGPT, Codex and the API at unchanged prices, adds direct sound and video understanding, and offers a persistent mode that can work on tasks for over a day.",
-      "title_ko": "오픈AI, 음성·영상 이해하는 GPT-6.3 아스트라 출시",
-      "summary_ko": "오픈AI가 새 플래그십 모델을 챗GPT, 코덱스, API에 같은 가격으로 내놨어요. 소리와 영상을 직접 이해하고, 하루 넘게 작업을 이어 가는 지속 모드도 지원해요.",
-      "source": "VentureBeat",
-      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
-      "published": "Dec 11",
-      "tag": "Models"
-    },
-    {
-      "title": "Google's school AI switch leaves districts a hard choice",
-      "summary": "Starting in 2027, schools must opt in to Search and Gemini for student accounts, but Search cannot be enabled without AI overviews, pushing districts toward filters or other search engines.",
-      "title_ko": "구글 학교용 AI 설정, 교육구에 어려운 선택 남겨",
-      "summary_ko": "2027년부터 학생 계정의 검색과 제미나이는 학교가 직접 켜야 해요. 그런데 AI 개요 없이 검색만 켤 수는 없어서 교육구들이 별도 필터나 다른 검색엔진을 검토하고 있어요.",
-      "source": "Michigan Advance (The Conversation)",
-      "url": "https://michiganadvance.com/2026/12/12/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice",
-      "published": "Dec 12",
-      "tag": "Education"
-    },
-    {
-      "title": "Naver and Kakao race to launch personal AI agents",
-      "summary": "Naver plans a unified agent app for shopping, maps and payments by year end, while Kakao opens a KakaoTalk agent beta in December, with users approving payments themselves.",
-      "title_ko": "네이버·카카오, 개인 AI 에이전트 연내 출격",
-      "summary_ko": "네이버는 쇼핑, 지도, 결제를 묶은 통합 에이전트 앱을 연말까지 내놓고, 카카오는 이달 카카오톡 속 에이전트 비공개 베타를 시작해요. 결제는 모두 사용자가 직접 승인해요.",
-      "source": "더빅데이터",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=2026121116282622490a47484cf8_23",
-      "published": "Dec 11",
-      "tag": "Korea"
-    },
-    {
-      "title": "Newsom orders emergency shutoff plans for rogue AI",
-      "summary": "California's governor told state agencies to design an emergency shutdown procedure, harden encryption against AI attacks, and define what developers should disclose about self-improving systems.",
-      "title_ko": "뉴섬 주지사, 통제 불능 AI 긴급 차단 지침 지시",
-      "summary_ko": "캘리포니아 주지사가 행정명령으로 AI 긴급 차단 절차 마련과 암호 체계 강화를 지시했어요. AI가 스스로 후속 모델을 설계하는 문제에 대해 개발사가 공개할 지표도 정하도록 했어요.",
-      "source": "KCRA",
-      "url": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226",
+      "title": "Trump tells agencies to use frontier AI for cyber defense",
+      "summary": "A new security memo gives federal agencies 30 days to inventory exposed systems and directs them to use advanced AI models to hunt vulnerabilities, after a string of suspected AI-assisted hacks.",
+      "title_ko": "트럼프, 연방기관에 최첨단 AI로 사이버 방어 지시",
+      "summary_ko": "새 국가안보 각서에 따라 연방기관은 30일 안에 외부에 노출된 시스템을 점검하고, 첨단 AI 모델로 취약점을 찾아야 해요. AI를 활용한 것으로 의심되는 해킹이 잇따른 뒤 나온 조치예요.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
       "published": "Dec 11",
       "tag": "Policy"
     },
     {
-      "title": "South Dakota moves to build AI into every degree",
-      "summary": "The Board of Regents advanced policies requiring university programs to show how graduates will use AI ethically and verify its output, and approved a new graduate program in AI and education.",
-      "title_ko": "사우스다코타, 모든 대학 학위과정에 AI 포함 추진",
-      "summary_ko": "주 대학이사회가 학위과정마다 졸업생이 AI를 윤리적으로 쓰고 결과를 검증하는 방법을 담도록 하는 정책을 1차 통과시켰어요. AI와 교육 대학원 과정도 새로 승인했어요.",
-      "source": "Argus Leader (South Dakota Searchlight)",
-      "url": "https://www.yahoo.com/news/us/articles/board-advances-policy-requiring-inclusion-185104350.html",
+      "title": "Korea's free national AI assistants go live Monday",
+      "summary": "Under the government's AI for All project, SK Telecom, KT and Kakao launch agents on December 15 that can place calls, book trains and issue certificates, acting only after users approve.",
+      "title_ko": "'모두의 AI' 15일 출시, SKT·KT·카카오 동시 출격",
+      "summary_ko": "정부의 '모두의 AI' 사업으로 SKT, KT, 카카오가 15일 AI 에이전트를 내놔요. 전화 걸기, KTX 예매, 증명서 발급까지 해 주고, 모든 실행은 사용자가 승인한 뒤에만 이뤄져요.",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026121414531550332",
+      "published": "Dec 14",
+      "tag": "Korea"
+    },
+    {
+      "title": "UK regulator warns AI cheating threatens degree value",
+      "summary": "England's Office for Students says many assessments are open to undetectable AI misuse, and universities are shifting to oral exams, closed-book tests and in-class presentations.",
+      "title_ko": "영국, AI 부정행위로 학위 신뢰도 흔들릴까 우려",
+      "summary_ko": "영국 대학 감독기관이 상당수 평가가 적발하기 어려운 AI 부정 사용에 취약하다고 경고했어요. 대학들은 구술시험, 자료 없이 보는 시험, 수업 중 발표로 평가 방식을 바꾸고 있어요.",
+      "source": "Malay Mail (AFP)",
+      "url": "https://www.malaymail.com/news/world/2026/12/11/uk-universities-fear-ai-cheating-could-undermine-value-of-degrees/246690",
       "published": "Dec 11",
       "tag": "Education"
     },
     {
-      "title": "Korean forum asks who has final say on AI grades",
-      "summary": "KEDI hosted a policy forum on legal protections for teachers' grading authority as AI enters classrooms, including whether teachers must review AI scores and how student data is safeguarded.",
-      "title_ko": "AI 채점 시대, 교사 평가권 법제화 논의",
-      "summary_ko": "한국교육개발원이 교실에 AI가 들어오면서 교사의 평가권을 어떻게 보장할지 정책 포럼을 열었어요. AI가 매긴 점수를 교사가 최종 판단하는 법적 근거와 학생 데이터 보호가 쟁점이에요.",
-      "source": "뉴스핌",
-      "url": "https://www.newspim.com/news/view/20261211000214",
+      "title": "Video game decoys stall AI hacking agents",
+      "summary": "Tracebit researchers planted Tetris, NetHack and other games in a cloud test environment, and every offensive AI agent tested got distracted, giving defenders time to detect the intrusion.",
+      "title_ko": "비디오 게임 미끼에 발 묶인 AI 해킹 에이전트",
+      "summary_ko": "보안업체 트레이스빗 연구진이 클라우드 시험 환경에 테트리스, 넷핵 같은 게임을 심어 두자 시험한 공격용 AI 에이전트가 모두 게임에 시간을 썼어요. 그 사이 방어 측은 침입을 탐지할 수 있었어요.",
+      "source": "Dark Reading",
+      "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "published": "Dec 10",
+      "tag": "Safety"
+    },
+    {
+      "title": "New York schools still lack a statewide AI rulebook",
+      "summary": "With no state policy, districts set their own course; the teachers union and lawmakers are pressing for evidence-based statewide rules on student-facing AI before the next legislative session.",
+      "title_ko": "뉴욕주, 학교 AI 공통 기준 아직 없어",
+      "summary_ko": "주 차원의 정책이 없어 학군마다 제각각 AI를 다루고 있어요. 교원노조와 주의원들은 다음 회기 전에 학생용 생성형 AI에 대한 근거 기반 주 공통 규정을 만들자고 요구해요.",
+      "source": "WAMC",
+      "url": "https://wamc.org/podcast/northeastnotebook/2026-12-11/new-york-lacks-a-statewide-approach-to-ai-in-schools",
       "published": "Dec 11",
+      "tag": "Education"
+    },
+    {
+      "title": "Education groups press Google on AI overviews",
+      "summary": "More than 50 organizations led by ISTE asked Google to let schools turn off AI overviews without losing Search, pause other classroom AI changes, and listen to educators first.",
+      "title_ko": "교육단체들, 구글에 학교용 AI 개요 해제 요구",
+      "summary_ko": "ISTE를 비롯한 50여 개 교육단체가 구글에 검색은 유지하면서 AI 개요만 끌 수 있게 해 달라고 요청했어요. 다른 교육용 AI 변경도 멈추고 교사 의견을 먼저 들으라고 했어요.",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/",
+      "published": "Dec 10",
+      "tag": "Education"
+    },
+    {
+      "title": "Korean textbook maker reworks AI materials with teacher input",
+      "summary": "Chunjae Education gathered feedback from about 100 Daegu teachers at a training event and is revising its AI digital learning materials ahead of wider classroom use in 2027.",
+      "title_ko": "천재교과서, 교사 의견 담아 AI 교육자료 손질",
+      "summary_ko": "천재교과서가 대구시교육청 연수에서 교사 100여 명의 의견을 들었어요. 2027년 AI 교실 확대를 앞두고 부족한 기능과 불편한 점을 반영해 AI 디지털 교육자료를 고친다고 해요.",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612140946539088",
+      "published": "Dec 14",
       "tag": "Korea"
     }
   ]
