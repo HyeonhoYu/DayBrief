@@ -22,13 +22,13 @@
       "tag": "Korea"
     },
     {
-      "title": "Instructor-built AI tools raised exam scores in 19-university trial",
-      "summary": "In a preregistered trial with about 7,200 students in 55 STEM classes, AI tools designed by the course instructors improved scores on in-person, no-AI exams by roughly 0.3 SD. Preprint; abstract available.",
-      "title_ko": "교수자가 직접 설계한 AI, 19개 대학 실험서 학습 효과 입증",
-      "summary_ko": "19개 대학 STEM 강좌 55개, 학생 약 7,200명을 대상으로 한 사전등록 무작위 실험에서 교수자가 만든 AI 도구가 AI 없이 치르는 대면 시험 성적을 약 0.3 표준편차 높였어요. 동료 심사 전 프리프린트이고 초록을 바로 볼 수 있어요.",
-      "source": "arXiv (preprint)",
-      "url": "https://arxiv.org/pdf/2611.19099",
-      "published": "Nov 2026",
+      "title": "What predicts responsible AI use among future teachers",
+      "summary": "A survey of 298 Spanish pre-service teachers found creativity and digital flow best predicted responsible generative AI use, while how often they used AI added nothing. Anxiety was higher among women and younger respondents.",
+      "title_ko": "예비교사의 책임 있는 AI 활용, 무엇이 좌우하나",
+      "summary_ko": "스페인 예비교사 298명을 조사한 결과, 책임 있는 생성형 AI 활용을 가장 잘 예측한 요인은 창의성과 디지털 몰입이었어요. AI 사용 빈도는 따로 기여하지 않았고, 불안감은 여성과 어린 응답자에게서 더 높았어요.",
+      "source": "Int. J. of Educational Technology in Higher Education",
+      "url": "https://link.springer.com/article/10.1186/s41239-026-00643-4",
+      "published": "2026",
       "tag": "Research"
     },
     {
