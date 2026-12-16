@@ -1,85 +1,85 @@
 {
-  "updated": "2026-12-15T05:54:17-05:00",
+  "updated": "2026-12-16T05:54:23-05:00",
   "items": [
     {
-      "title": "G20 leaders find early common ground on AI guardrails",
-      "summary": "At the G20 summit in Florida, leaders from Finland, Singapore, China and Russia voiced concern about controlling AI, and the UK said it will push for a global AI pact during its 2027 presidency.",
-      "title_ko": "G20 정상들, AI 안전장치 필요성에 공감대",
-      "summary_ko": "플로리다에서 열린 G20 정상회의에서 핀란드, 싱가포르, 중국, 러시아 정상들이 AI 통제에 대한 우려를 나타냈어요. 영국은 내년 의장국을 맡아 글로벌 AI 협약을 추진하겠다고 밝혔어요.",
-      "source": "AP via BNN Bloomberg",
-      "url": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit",
-      "published": "Dec 14",
-      "tag": "Policy"
-    },
-    {
-      "title": "Korean bill would require AI literacy training for all future teachers",
-      "summary": "A draft AI and media literacy education act, aired at a National Assembly hearing, would fund teacher training over devices, require common AI literacy courses for every pre-service teacher, and set minimum classroom hours.",
-      "title_ko": "AI·미디어 리터러시 교육법 초안, 모든 예비교사 연수 의무화",
-      "summary_ko": "국회 공청회에서 공개된 'AI·미디어 리터러시 교육진흥법' 초안은 기기 구입보다 교원 지원에 예산을 쓰도록 했어요. 전공과 상관없이 모든 예비교사가 공통 연수를 받고, 학교급별 최소 수업 시간도 보장해요.",
-      "source": "한국교육신문",
-      "url": "https://www.hangyo.com/news/article.html?no=110435",
-      "published": "Dec 15",
-      "tag": "Korea"
-    },
-    {
-      "title": "Amodei says rival tech chiefs misread AI risk",
-      "summary": "On 60 Minutes, Anthropic's CEO argued that chip and software leaders treat AI safety like fixing a bug, and called for a safety culture closer to the pharmaceutical industry.",
-      "title_ko": "아모데이, 빅테크 경영진의 AI 위험 인식 비판",
-      "summary_ko": "앤트로픽 CEO가 CBS '60분' 인터뷰에서 반도체·소프트웨어 업계 리더들이 AI 안전을 버그 수정처럼 여긴다고 지적했어요. 제약 산업 수준의 안전 문화가 필요하다고 강조했어요.",
-      "source": "Quartz",
-      "url": "https://qz.com/anthropic-amodei-60-minutes-tech-chiefs-ai-safety-121426",
+      "title": "AI-assisted hackers breach NASA and dozens of US agencies",
+      "summary": "Attackers using AI tools exploited a newly disclosed Microsoft IIS flaw to hit NASA, the Energy Department, the Patent Office and about 80 other government bodies, with stolen credentials found in NASA's case.",
+      "title_ko": "AI 활용 해커, NASA 등 미국 기관 80여 곳 공격",
+      "summary_ko": "해커들이 AI 도구로 새로 공개된 마이크로소프트 IIS 취약점을 악용해 NASA, 에너지부, 특허청 등 80여 개 정부 기관을 공격했어요. NASA에서는 계정 정보와 메일 파일이 유출된 정황이 드러났어요.",
+      "source": "Reuters via Honolulu Star-Advertiser",
+      "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
       "published": "Dec 14",
       "tag": "Safety"
     },
     {
-      "title": "CSU faculty and students lack a shared idea of AI literacy",
-      "summary": "Ithaka S+R interviewed 238 faculty and students across 15 Cal State campuses and found inconsistent course AI policies, students learning AI mostly from social media, and faculty asking for coordinated training.",
-      "title_ko": "캘리포니아주립대 교수·학생, AI 리터러시 기준 제각각",
-      "summary_ko": "이타카 S+R이 15개 캠퍼스 교수와 학생 238명을 인터뷰한 결과, 강의마다 AI 정책이 달랐고 학생들은 주로 SNS로 AI를 배웠어요. 교수들은 대학 차원의 체계적인 연수를 원했어요.",
-      "source": "infoDOCKET (Library Journal)",
-      "url": "https://infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr",
-      "published": "Dec 14",
+      "title": "Korea opens free state-backed AI agents to every citizen",
+      "summary": "The government's AI for All program rolled out agents from SK Telecom, KT and Kakao that handle certificates, benefit checks and KTX bookings by phone call, text, TV or KakaoTalk, with basic use free.",
+      "title_ko": "'모두의 AI' 전국 개시, 국민 누구나 무료 AI 에이전트",
+      "summary_ko": "정부의 '모두의 AI' 사업으로 SK텔레콤, KT, 카카오의 AI 에이전트가 전국에 공개됐어요. 전화, 문자, TV, 카카오톡으로 증명서 발급, 복지 혜택 확인, KTX 예매를 할 수 있고 기본 기능은 무료예요.",
+      "source": "The Korea Times",
+      "url": "https://koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use",
+      "published": "Dec 15",
+      "tag": "Korea"
+    },
+    {
+      "title": "Boston schools switch off Google AI on student accounts",
+      "summary": "Boston Public Schools is disabling AI search summaries, AI Mode and Gemini inside Docs, Slides and Gmail for students, citing parent concern, though older students keep the standalone Gemini site.",
+      "title_ko": "보스턴 공립학교, 학생 계정 구글 AI 기능 차단",
+      "summary_ko": "보스턴 공립학교가 학부모 우려를 이유로 학생 계정에서 AI 검색 요약, AI 모드, 문서·슬라이드·지메일 속 제미나이를 끄기로 했어요. 7~12학년은 제미나이 웹사이트는 계속 쓸 수 있어요.",
+      "source": "GBH News",
+      "url": "https://www.wgbh.org/news/education-news/2026-12-15/boston-schools-to-block-ai-generated-answers-on-student-google-accounts",
+      "published": "Dec 15",
       "tag": "Education"
     },
     {
-      "title": "AI tutor kept teens working, but human tutors eased the struggle",
-      "summary": "A randomized experiment with 149 English sixth-form students compared a human tutor, an AI tutor and internet search on hard math. AI tutoring brought more effort; human tutoring brought least perceived difficulty and most attempts.",
-      "title_ko": "AI 튜터는 노력을, 사람 튜터는 수월함을 끌어냈다",
-      "summary_ko": "영국 16~18세 학생 149명을 사람 튜터, AI 튜터, 인터넷 검색 조건에 무작위 배정한 실험이에요. AI 튜터 집단은 더 많은 노력을 보고했고, 사람 튜터 집단은 어려움을 가장 덜 느끼며 문제를 가장 많이 시도했어요.",
-      "source": "British Journal of Educational Technology",
-      "url": "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.70100",
-      "published": "Nov 13",
+      "title": "UK regulator forces Meta to keep WhatsApp open to rival AI agents",
+      "summary": "The Competition and Markets Authority imposed interim measures requiring Meta to let third-party AI agents run on WhatsApp on prior terms while it probes whether Meta favors its own Muse agent.",
+      "title_ko": "영국 경쟁당국, 메타에 '왓츠앱 경쟁 AI 허용' 명령",
+      "summary_ko": "영국 경쟁시장청이 메타가 자사 AI 에이전트 '뮤즈'를 밀어주는지 조사하는 동안, 다른 회사 AI 에이전트도 기존 조건대로 왓츠앱에서 쓸 수 있게 하라는 임시 조치를 내렸어요.",
+      "source": "UK Competition and Markets Authority",
+      "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+      "published": "Dec 14",
+      "tag": "Policy"
+    },
+    {
+      "title": "Korean teachers use AI often but lack time to check it",
+      "summary": "A Korean Educational Development Institute survey of 271 teachers found about 80% use AI at least once or twice a month, and warned that thin review time turns teacher oversight into an illusion.",
+      "title_ko": "교사 80% AI 활용, 검토 여건은 부족",
+      "summary_ko": "한국교육개발원이 교사 271명을 조사한 결과 80.4%가 한 달에 한두 번 이상 AI를 쓰고 있었어요. 연구진은 결과물을 검토할 시간이 부족하면 교사 감독이 형식에 그칠 수 있다며 상황별 기준 마련을 제안했어요.",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261216000834",
+      "published": "Dec 16",
+      "tag": "Korea"
+    },
+    {
+      "title": "OpenAI's Skydive lets ChatGPT operate a Mac live",
+      "summary": "Skydive, rolling out in ChatGPT's macOS app, takes voice or text requests and controls desktop software from a live screen feed, pausing for confirmation before sending messages or deleting files.",
+      "title_ko": "오픈AI '스카이다이브', 챗GPT가 맥을 직접 조작",
+      "summary_ko": "챗GPT 맥 앱에 도입되는 스카이다이브는 음성이나 글로 요청하면 실시간 화면을 보며 프로그램을 조작해요. 메시지 전송이나 파일 삭제처럼 중요한 작업 전에는 사용자 확인을 받아요.",
+      "source": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control",
+      "published": "Dec 14",
+      "tag": "Models"
+    },
+    {
+      "title": "Deciding first protects future teachers from bad AI advice",
+      "summary": "A randomized scenario experiment with 218 preservice teachers found that recording their own judgment before seeing AI recommendations raised accuracy and cut copying when the AI advice was misleading.",
+      "title_ko": "먼저 판단하고 AI를 보면 잘못된 조언에 덜 흔들린다",
+      "summary_ko": "중국 예비교사 218명을 무작위 배정한 시나리오 실험이에요. AI 추천을 보기 전에 자기 판단을 먼저 기록한 집단은 AI가 틀린 조언을 줄 때 정확도가 높았고 그대로 따라 하는 경우도 적었어요.",
+      "source": "Frontiers in Psychology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13655004",
+      "published": "Sep 28",
       "tag": "Research"
     },
     {
-      "title": "Half a million Claude users rank safer AI as top wish",
-      "summary": "In an opt-in Anthropic survey of 490,074 users in 180 countries, 32% most wanted safer AI development, and education and learning tied with work as the area people most want AI to change.",
-      "title_ko": "클로드 사용자 49만 명, '더 안전한 AI'를 1순위로",
-      "summary_ko": "앤트로픽이 180개국 사용자 49만여 명에게 물은 결과 32%가 더 안전한 AI 개발을 가장 원했어요. AI가 바꿔 주길 바라는 분야로는 교육과 학습이 일자리와 함께 가장 많이 꼽혔어요.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "published": "Dec 13",
-      "tag": "Industry"
-    },
-    {
-      "title": "Iowa seeks public input on new K-12 AI standards",
-      "summary": "Iowa's education department is taking feedback through December 23 on new data science and AI standards plus updated computer science standards, which would be recommended to districts rather than required.",
-      "title_ko": "아이오와주, K-12 AI 교육 기준안 의견 수렴",
-      "summary_ko": "아이오와주 교육부가 새 데이터과학·AI 기준과 개정 컴퓨터과학 기준에 대해 12월 23일까지 의견을 받아요. 확정되면 의무가 아닌 권고 기준으로 학군에 안내돼요.",
-      "source": "Wise Voter",
-      "url": "https://wisevoter.com/world/us/ia/2026/12/14/iowa-public-comment-k12-computer-science-ai-standards",
-      "published": "Dec 14",
+      "title": "New framework asks schools to weigh students' feelings about AI",
+      "summary": "UC Santa Barbara professor Sharon Tettegah's BEETS framework (bias, equity, ethics, trust, security) urges teachers to judge classroom AI, such as AI grading, by how it affects students emotionally.",
+      "title_ko": "학생 감정까지 고려하는 학교 AI 평가 틀 등장",
+      "summary_ko": "UC 샌타바버라 샤론 테테가 교수가 편향, 형평, 윤리, 신뢰, 보안을 묶은 'BEETS' 틀을 내놓았어요. AI 채점처럼 수업에 쓰는 AI를 학생이 어떻게 느끼는지 기준으로 살펴보자는 제안이에요.",
+      "source": "Education Week",
+      "url": "https://edweek.org/technology/new-framework-addresses-the-emotional-implications-of-ai-use-in-schools/2026/12",
+      "published": "Dec 16",
       "tag": "Education"
-    },
-    {
-      "title": "Gyeonggi schools plan an AI-era overhaul for 2027",
-      "summary": "Gyeonggi's education office unveiled its 2027 plan built around human-centered AI education, redesigning lessons and assessment, building AI learning hubs and online schools, and using automation to cut teachers' paperwork.",
-      "title_ko": "경기도교육청, 2027년 'AX 교육대전환' 청사진",
-      "summary_ko": "경기도교육청이 '사람 중심 AI 시대 교육'을 내건 2027 기본계획안을 발표했어요. 수업과 평가를 바꾸고 AI 교육 거점과 온라인학교를 만들며, AI 자동화로 교사 행정 업무를 줄인다고 해요.",
-      "source": "글로벌경제신문",
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890825",
-      "published": "Dec 15",
-      "tag": "Korea"
     }
   ]
 }
