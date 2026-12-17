@@ -1,85 +1,85 @@
 {
-  "updated": "2026-12-16T05:54:23-05:00",
+  "updated": "2026-12-17T06:01:31-05:00",
   "items": [
     {
-      "title": "AI-assisted hackers breach NASA and dozens of US agencies",
-      "summary": "Attackers using AI tools exploited a newly disclosed Microsoft IIS flaw to hit NASA, the Energy Department, the Patent Office and about 80 other government bodies, with stolen credentials found in NASA's case.",
-      "title_ko": "AI 활용 해커, NASA 등 미국 기관 80여 곳 공격",
-      "summary_ko": "해커들이 AI 도구로 새로 공개된 마이크로소프트 IIS 취약점을 악용해 NASA, 에너지부, 특허청 등 80여 개 정부 기관을 공격했어요. NASA에서는 계정 정보와 메일 파일이 유출된 정황이 드러났어요.",
-      "source": "Reuters via Honolulu Star-Advertiser",
-      "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
-      "published": "Dec 14",
-      "tag": "Safety"
-    },
-    {
-      "title": "Korea opens free state-backed AI agents to every citizen",
-      "summary": "The government's AI for All program rolled out agents from SK Telecom, KT and Kakao that handle certificates, benefit checks and KTX bookings by phone call, text, TV or KakaoTalk, with basic use free.",
-      "title_ko": "'모두의 AI' 전국 개시, 국민 누구나 무료 AI 에이전트",
-      "summary_ko": "정부의 '모두의 AI' 사업으로 SK텔레콤, KT, 카카오의 AI 에이전트가 전국에 공개됐어요. 전화, 문자, TV, 카카오톡으로 증명서 발급, 복지 혜택 확인, KTX 예매를 할 수 있고 기본 기능은 무료예요.",
-      "source": "The Korea Times",
-      "url": "https://koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use",
-      "published": "Dec 15",
-      "tag": "Korea"
-    },
-    {
-      "title": "Boston schools switch off Google AI on student accounts",
-      "summary": "Boston Public Schools is disabling AI search summaries, AI Mode and Gemini inside Docs, Slides and Gmail for students, citing parent concern, though older students keep the standalone Gemini site.",
-      "title_ko": "보스턴 공립학교, 학생 계정 구글 AI 기능 차단",
-      "summary_ko": "보스턴 공립학교가 학부모 우려를 이유로 학생 계정에서 AI 검색 요약, AI 모드, 문서·슬라이드·지메일 속 제미나이를 끄기로 했어요. 7~12학년은 제미나이 웹사이트는 계속 쓸 수 있어요.",
-      "source": "GBH News",
-      "url": "https://www.wgbh.org/news/education-news/2026-12-15/boston-schools-to-block-ai-generated-answers-on-student-google-accounts",
-      "published": "Dec 15",
-      "tag": "Education"
-    },
-    {
-      "title": "UK regulator forces Meta to keep WhatsApp open to rival AI agents",
-      "summary": "The Competition and Markets Authority imposed interim measures requiring Meta to let third-party AI agents run on WhatsApp on prior terms while it probes whether Meta favors its own Muse agent.",
-      "title_ko": "영국 경쟁당국, 메타에 '왓츠앱 경쟁 AI 허용' 명령",
-      "summary_ko": "영국 경쟁시장청이 메타가 자사 AI 에이전트 '뮤즈'를 밀어주는지 조사하는 동안, 다른 회사 AI 에이전트도 기존 조건대로 왓츠앱에서 쓸 수 있게 하라는 임시 조치를 내렸어요.",
-      "source": "UK Competition and Markets Authority",
-      "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
-      "published": "Dec 14",
+      "title": "Google pays $1B and lets schools switch off its AI",
+      "summary": "After a record FTC children's privacy settlement over Gemini, Google will let K-12 schools and parents use Search without AI Overviews, AI Mode or other AI features.",
+      "title_ko": "구글 10억 달러 합의, 학교에 AI 끄기 선택권",
+      "summary_ko": "구글이 제미나이 아동 개인정보 문제로 미국 연방거래위원회와 역대 최대 규모인 10억 달러에 합의했어요. 이제 학교와 학부모는 AI 요약이나 AI 모드 없이 구글 검색을 쓸 수 있어요.",
+      "source": "AP via CBS News Chicago",
+      "url": "https://www.cbsnews.com/chicago/news/google-will-let-schools-turn-off-ai-features-1b-settlement/",
+      "published": "Dec 16",
       "tag": "Policy"
     },
     {
-      "title": "Korean teachers use AI often but lack time to check it",
-      "summary": "A Korean Educational Development Institute survey of 271 teachers found about 80% use AI at least once or twice a month, and warned that thin review time turns teacher oversight into an illusion.",
-      "title_ko": "교사 80% AI 활용, 검토 여건은 부족",
-      "summary_ko": "한국교육개발원이 교사 271명을 조사한 결과 80.4%가 한 달에 한두 번 이상 AI를 쓰고 있었어요. 연구진은 결과물을 검토할 시간이 부족하면 교사 감독이 형식에 그칠 수 있다며 상황별 기준 마련을 제안했어요.",
-      "source": "뉴스핌",
-      "url": "https://www.newspim.com/news/view/20261216000834",
+      "title": "Teacher AI tools tied to higher middle school math scores",
+      "summary": "A working paper comparing 353 districts that bought teacher-facing AI tools with similar districts found gains of about 0.07 standard deviations after two years, roughly double in middle school math, at under $4 per student.",
+      "title_ko": "교사용 AI 도입 학군, 중학교 수학 성적 상승",
+      "summary_ko": "교사용 AI 도구를 산 353개 학군을 비슷한 학군과 비교한 연구예요. 2년 뒤 성적이 평균 0.07 표준편차 올랐고 중학교 수학은 그 두 배쯤 올랐어요. 비용은 학생당 4달러 미만이었고 아직 동료 심사 전이에요.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/17/ai-tools-teachers-test-scores-middle-school-math-study",
+      "published": "Dec 17",
+      "tag": "Education"
+    },
+    {
+      "title": "Korea drafts new AI ethics rules for schools",
+      "summary": "The Ministry of Education's revised draft asks students and teachers to disclose AI use in assignments and research, lets learners request human review of AI decisions, and bars ruling cheating on AI detection alone.",
+      "title_ko": "교육부, 교육분야 AI 윤리원칙 개정 시안 공개",
+      "summary_ko": "과제와 연구에 AI를 쓰면 그 사실과 범위를 밝히도록 했어요. 학습자가 AI가 관여한 중요한 판단을 사람이 다시 검토해 달라고 요청할 수 있고, AI 판별 결과만으로 부정행위를 확정하지 않아요.",
+      "source": "서울신문",
+      "url": "https://seoul.co.kr/news/society/2026/12/16/20261216500156",
       "published": "Dec 16",
       "tag": "Korea"
     },
     {
-      "title": "OpenAI's Skydive lets ChatGPT operate a Mac live",
-      "summary": "Skydive, rolling out in ChatGPT's macOS app, takes voice or text requests and controls desktop software from a live screen feed, pausing for confirmation before sending messages or deleting files.",
-      "title_ko": "오픈AI '스카이다이브', 챗GPT가 맥을 직접 조작",
-      "summary_ko": "챗GPT 맥 앱에 도입되는 스카이다이브는 음성이나 글로 요청하면 실시간 화면을 보며 프로그램을 조작해요. 메시지 전송이나 파일 삭제처럼 중요한 작업 전에는 사용자 확인을 받아요.",
-      "source": "Interesting Engineering",
-      "url": "https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control",
-      "published": "Dec 14",
-      "tag": "Models"
+      "title": "AI labs expose Russian front using chatbots to recruit soldiers",
+      "summary": "Anthropic, OpenAI and Meta shut down a Moscow-registered operation that used AI tools to lure job seekers from Africa and Ecuador with fake noncombat jobs tied to Russia's war in Ukraine.",
+      "title_ko": "AI 3사, 러시아 위장 병력 모집 조직 적발",
+      "summary_ko": "앤트로픽, 오픈AI, 메타가 AI 도구로 아프리카와 에콰도르 구직자에게 비전투 일자리를 미끼로 접근한 모스크바 업체를 차단했어요. 실제로는 우크라이나 전쟁 병력 모집과 연결돼 있었어요.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/anthropic-disrupts-network-using-claude-for-russian-military-recruitment/",
+      "published": "Dec 15",
+      "tag": "Safety"
     },
     {
-      "title": "Deciding first protects future teachers from bad AI advice",
-      "summary": "A randomized scenario experiment with 218 preservice teachers found that recording their own judgment before seeing AI recommendations raised accuracy and cut copying when the AI advice was misleading.",
-      "title_ko": "먼저 판단하고 AI를 보면 잘못된 조언에 덜 흔들린다",
-      "summary_ko": "중국 예비교사 218명을 무작위 배정한 시나리오 실험이에요. AI 추천을 보기 전에 자기 판단을 먼저 기록한 집단은 AI가 틀린 조언을 줄 때 정확도가 높았고 그대로 따라 하는 경우도 적었어요.",
-      "source": "Frontiers in Psychology",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13655004",
-      "published": "Sep 28",
-      "tag": "Research"
-    },
-    {
-      "title": "New framework asks schools to weigh students' feelings about AI",
-      "summary": "UC Santa Barbara professor Sharon Tettegah's BEETS framework (bias, equity, ethics, trust, security) urges teachers to judge classroom AI, such as AI grading, by how it affects students emotionally.",
-      "title_ko": "학생 감정까지 고려하는 학교 AI 평가 틀 등장",
-      "summary_ko": "UC 샌타바버라 샤론 테테가 교수가 편향, 형평, 윤리, 신뢰, 보안을 묶은 'BEETS' 틀을 내놓았어요. AI 채점처럼 수업에 쓰는 AI를 학생이 어떻게 느끼는지 기준으로 살펴보자는 제안이에요.",
-      "source": "Education Week",
-      "url": "https://edweek.org/technology/new-framework-addresses-the-emotional-implications-of-ai-use-in-schools/2026/12",
+      "title": "SUNY sets systemwide rules to protect learning from AI",
+      "summary": "SUNY trustees advanced standards requiring all 64 campuses to state AI expectations in syllabi, use human review rather than detectors alone in misconduct cases, and build assessments separating AI-assisted work.",
+      "title_ko": "뉴욕주립대, 전 캠퍼스 AI 학습 기준 마련",
+      "summary_ko": "뉴욕주립대(SUNY) 이사회가 64개 캠퍼스 공통 AI 기준을 추진해요. 강의계획서에 AI 사용 기대를 밝히고, 부정행위는 탐지기만이 아니라 사람이 검토하며, AI 활용 여부를 구분하는 평가를 만들도록 했어요.",
+      "source": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
       "published": "Dec 16",
       "tag": "Education"
+    },
+    {
+      "title": "Kakao and LG map out a joint AI push for 2027",
+      "summary": "Kakao will build services and attract users while LG supplies models, computing and channels such as TVs, appliances and Uplus stores, starting with ThinQ and smart TV integration in January.",
+      "title_ko": "카카오·LG, 2027년 AI 동맹 로드맵 공개",
+      "summary_ko": "카카오가 서비스 개발과 이용자 확보를 맡고, LG는 AI 모델과 인프라, TV·가전·유플러스 매장 같은 채널을 맡아요. 1월 LG 씽큐와 스마트TV 연동을 시작으로 통신, 소상공인, 공공 분야로 넓혀 가요.",
+      "source": "The Elec",
+      "url": "https://www.thelec.net/news/articleView.html?idxno=16436",
+      "published": "Dec 15",
+      "tag": "Korea"
+    },
+    {
+      "title": "Goodfire raises $200M to look inside AI models",
+      "summary": "The interpretability startup closed a Series C led by NEA at a $2.1 billion valuation and plans to spend at least $10 million reverse-engineering an open-weight Alibaba Qwen model.",
+      "title_ko": "AI 해석 스타트업 굿파이어, 2억 달러 유치",
+      "summary_ko": "AI 모델 내부 작동을 연구하는 굿파이어가 NEA 주도로 기업가치 21억 달러를 인정받았어요. 최소 1천만 달러를 들여 알리바바의 공개 모델 큐원을 역분석할 계획이에요.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability",
+      "published": "Dec 15",
+      "tag": "Industry"
+    },
+    {
+      "title": "AI-supported microteaching builds preservice teacher skills",
+      "summary": "A mixed-methods pretest-posttest study of 17 preservice teachers across two AI-supported lesson study cycles found gains in AI literacy, TPACK practice, self-efficacy and lesson planning when AI was pedagogically guided.",
+      "title_ko": "AI 활용 마이크로티칭, 예비교사 역량 향상",
+      "summary_ko": "예비교사 17명이 AI를 활용한 수업연구를 두 차례 거친 단일집단 사전·사후 혼합연구예요. AI 리터러시, TPACK 실천, 자기효능감, 수업설계 역량이 올랐고, AI는 교육적 안내가 있을 때 가장 효과적이었어요.",
+      "source": "Teaching and Teacher Education",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0742051X26002842",
+      "published": "Oct 2026",
+      "tag": "Research"
     }
   ]
 }
