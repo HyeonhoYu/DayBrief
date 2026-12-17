@@ -15,7 +15,9 @@ W, H, FPS = 1080, 1920, 30
 X0, X1 = 90, 950; CW = X1 - X0
 LAYOUTS = {
     "portrait": dict(W=1080, H=1920, X0=90, X1=950, TOPY=300, SERIES_Y=150, BAR_Y=216, AV_CX=540, AV_FEET=1882, PH=1060,
-                     GLOW=(40, 980), SHADOW_W=300, CAP_X=520, CAP_Y=1560, CAP_W=820, CREDIT=(90, 1780),
+                     # captions and credit stay out of the YouTube Shorts UI: the channel name, title and
+                     # Share bar cover roughly y > 1500 and the Like/Save buttons cover x > 890 below y 1000
+                     GLOW=(40, 980), SHADOW_W=300, CAP_X=490, CAP_Y=1320, CAP_W=740, CREDIT=(90, 244),
                      BLOB1=(560, 520), BLOB2=(300, 1450), HSIZE=(92, 84)),
     "landscape": dict(W=1920, H=1080, X0=110, X1=1140, TOPY=210, SERIES_Y=60, BAR_Y=118, AV_CX=1500, AV_FEET=1060, PH=900,
                       GLOW=(1000, 260), SHADOW_W=260, CAP_X=625, CAP_Y=940, CAP_W=1000, CREDIT=(110, 1030),
