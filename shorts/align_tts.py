@@ -30,8 +30,19 @@ def norm(w):
     return re.sub(r"[^a-z0-9']", "", w)
 
 
+def load16k(path):
+    """The wav as 16 kHz mono float32 (given to whisper as an array, so PyAV is not needed)."""
+    import numpy as np, soundfile as sf
+    a, sr = sf.read(path, dtype="float32")
+    if a.ndim > 1: a = a.mean(1)
+    if sr != 16000:
+        n = int(len(a) * 16000 / sr)
+        a = np.interp(np.arange(n) * sr / 16000, np.arange(len(a)), a).astype("float32")
+    return a
+
+
 def listen(path, line):
-    segs, _ = model().transcribe(path, language="en", word_timestamps=True, beam_size=5,
+    segs, _ = model().transcribe(load16k(path), language="en", word_timestamps=True, beam_size=5,
                                  initial_prompt=line, condition_on_previous_text=False, vad_filter=False)
     out = []
     for s in segs:
