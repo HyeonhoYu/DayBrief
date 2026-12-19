@@ -268,10 +268,7 @@ def tts_gemini(lines, voice, outdir, model=None, style=None):
         v = voice[i] if isinstance(voice, list) else voice
         # Henry's cloned voice ids start with "voice_"; anything else is a Gemini preset name (Zephyr, Leda...)
         vc = {"voice": v} if str(v).startswith("voice_") else {"prebuiltVoiceConfig": {"voiceName": v}}
-        # say the transcript once: without this line the preset voices sometimes read it twice
-        # or read the style notes aloud (align_tts.py on GitHub Actions still checks every line)
-        text = ("Read the transcript aloud exactly once, word for word. Do not read the style notes or the headings.\n\n"
-                + ("## Style:\n" + style + "\n\n" if style else "") + "## Transcript:\n" + line)
+        text = ("## Style:\n" + style + "\n\n" if style else "") + "## Transcript:\n" + line
         body = json.dumps({"contents": [{"role": "user", "parts": [{"text": text}]}],
                            "generationConfig": {"temperature": 1, "responseModalities": ["AUDIO"],
                                                 "speechConfig": {"voiceConfig": vc}}}).encode()
