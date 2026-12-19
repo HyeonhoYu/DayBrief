@@ -330,6 +330,9 @@ def tts_gemini_github(lines, voice, outdir, model=None, wait=600, style=None):
             for i in range(len(lines)):
                 p = os.path.join(outdir, f"v{i:02d}.wav"); shutil.copy(os.path.join(d, "audio", f"v{i:02d}.wav"), p)
                 info = sf.info(p); durs.append(info.frames / info.samplerate); sr = info.samplerate
+            wj = os.path.join(d, "audio", "words.json")  # real word times from align_tts.py, if it ran
+            if os.path.exists(wj): shutil.copy(wj, os.path.join(outdir, "words.json"))
+            if st.get("fixed"): print(f"gemini: lines {st['fixed']} had a repeated phrase and were fixed", file=sys.stderr)
             return durs, sr
     raise RuntimeError(f"GitHub workflow gave no audio within {wait // 60} minutes (branch {branch})")
 

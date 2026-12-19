@@ -13,7 +13,7 @@ permissions:
 jobs:
   tts:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Get the scripts from main
         uses: actions/checkout@v4
@@ -30,6 +30,15 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 code/shorts/gemini_tts.py request/request.json request/audio
+      - name: Check for repeated phrases and time every word
+        # listens to each line: makes a line again if a phrase was said twice, and writes
+        # audio/words.json so the captions follow the voice. Never blocks the audio.
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          pip install -q faster-whisper
+          python3 code/shorts/align_tts.py request/request.json request/audio
       - name: Send the audio back
         working-directory: request
         run: |

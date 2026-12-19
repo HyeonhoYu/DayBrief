@@ -326,13 +326,23 @@ def main(spec_path, out_path):
     blink_t = set(int(x * FPS) for x in np.arange(1.7, total, 2.9))
     mouth_state = {"open": False, "hold": 0}
 
-    # word timings (proportional to word length, pauses after punctuation)
+    # word timings: the real ones from the voice workflow (words.json, made by align_tts.py) when
+    # they are there, otherwise proportional to word length with pauses after punctuation
+    real = None
+    wj = os.path.join(work, "words.json")
+    if voice_used.startswith("gemini") and os.path.exists(wj):
+        real = json.load(open(wj)).get("lines")
+        if not real or len(real) != len(scenes): real = None
+    print("captions: " + ("timed to the voice" if real else "estimated (no word times)"), file=sys.stderr)
     chunks = []  # (t0, t1, words, word_times, scene)
     for si, s in enumerate(scenes):
         words = s["line"].split()
-        wts = [len(re.sub(r"\W", "", w)) + 2 + (4 if re.search(r"[.!?]$", w) else 2 if w.endswith(",") else 0) for w in words]
-        tot = sum(wts); acc = 0; wt = []
-        for w in wts: wt.append(starts[si] + durs[si] * acc / tot); acc += w
+        if real and real[si] and len(real[si]) == len(words):
+            wt = [starts[si] + a for a, b in real[si]]
+        else:
+            wts = [len(re.sub(r"\W", "", w)) + 2 + (4 if re.search(r"[.!?]$", w) else 2 if w.endswith(",") else 0) for w in words]
+            tot = sum(wts); acc = 0; wt = []
+            for w in wts: wt.append(starts[si] + durs[si] * acc / tot); acc += w
         group, gstart = [], 0
         for i, w in enumerate(words):
             group.append(i)
