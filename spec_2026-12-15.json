@@ -1,0 +1,61 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Inside Higher Ed, infoDOCKET",
+  "scenes": [
+    {
+      "line": "A new report finds college students and professors don't agree on what AI literacy even means.",
+      "kicker": "Today in AI and education",
+      "headline": "What is AI literacy, anyway?",
+      "accent": ["AI", "literacy,"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Ithaka S and R interviewed one hundred twenty-three faculty and one hundred fifteen students across fifteen Cal State campuses. About a quarter of the students had never heard the term, and they mostly learn AI outside school, often from social media.",
+      "kicker": "What happened",
+      "headline": "238 interviews. No shared definition.",
+      "accent": ["No", "shared"],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "15 Cal State campuses", "cue": "Cal State"},
+        {"text": "Learning AI from social media", "cue": "social media"}
+      ]
+    },
+    {
+      "line": "Here's the catch. Every professor interviewed had an AI policy, but rules change from course to course. More than half strongly oppose AI, yet only about a quarter ban it.",
+      "kicker": "The catch",
+      "headline": "Every course, a different rule.",
+      "accent": ["different"],
+      "color": "yellow",
+      "pose": 22,
+      "pills": [
+        {"text": "Only 1 in 4 ban AI", "cue": "quarter"}
+      ]
+    },
+    {
+      "line": "Here's the question. If nobody agrees on the goal, who teaches students to use AI well?",
+      "kicker": "The big question",
+      "headline": "Who teaches AI literacy?",
+      "accent": ["Who"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, start with a shared definition. Explain your AI rules in plain words, and practice checking AI answers together. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Define it. Explain it. Check it.",
+      "accent": ["Check"],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "Plain-language AI rules", "cue": "plain words"},
+        {"text": "Check AI answers together", "cue": "checking"}
+      ],
+      "pose_changes": [{"cue": "Follow", "pose": 24}]
+    }
+  ]
+}

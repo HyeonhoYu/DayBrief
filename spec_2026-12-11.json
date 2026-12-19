@@ -1,0 +1,95 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_vmu9msbal8bs",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Irish Examiner",
+  "scenes": [
+    {
+      "line": "Ireland just updated its guidance on AI in schools, and it draws some clear red lines.",
+      "kicker": "Today in AI and education",
+      "headline": "Ireland updates its school AI rules",
+      "accent": [
+        "AI",
+        "rules"
+      ],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "The Department of Education says schools can use AI for teaching, learning and admin. Think lesson planning, or questions that help students revise their own writing.",
+      "kicker": "What happened",
+      "headline": "Yes to planning and revision",
+      "accent": [
+        "planning",
+        "revision"
+      ],
+      "color": "sky",
+      "pose": 23,
+      "pills": [
+        {
+          "text": "Lesson planning",
+          "cue": "planning"
+        },
+        {
+          "text": "Students revise their own work",
+          "cue": "revise"
+        }
+      ]
+    },
+    {
+      "line": "But some uses are off limits. AI must not read people's emotions, except for medical or safety reasons. And personal data stays out of tools that are not approved.",
+      "kicker": "The red lines",
+      "headline": "Two clear red lines",
+      "accent": [
+        "red",
+        "lines"
+      ],
+      "color": "yellow",
+      "pose": 33,
+      "pills": [
+        {
+          "text": "No emotion reading",
+          "cue": "emotions"
+        },
+        {
+          "text": "Protect personal data",
+          "cue": "personal"
+        }
+      ],
+      "pose_changes": [
+        {
+          "cue": "personal",
+          "pose": 36
+        }
+      ]
+    },
+    {
+      "line": "It also says teachers should not use AI just because it is there. So what is the purpose behind each AI tool in your class?",
+      "kicker": "The question",
+      "headline": "Why this tool?",
+      "accent": [
+        "Why"
+      ],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, before you open an AI tool, name your learning goal and keep student data out. And remember, students can build AI literacy without logging in at all.",
+      "kicker": "For teachers",
+      "headline": "Name the goal. Protect students.",
+      "accent": [
+        "goal.",
+        "students."
+      ],
+      "color": "mint",
+      "pose": 34,
+      "pose_changes": [
+        {
+          "cue": "remember",
+          "pose": 24
+        }
+      ]
+    }
+  ]
+}

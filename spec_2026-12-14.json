@@ -1,0 +1,58 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Financial News, News1",
+  "scenes": [
+    {
+      "line": "A Korean textbook publisher is asking teachers to help reshape its AI lessons.",
+      "kicker": "Today in AI and education",
+      "headline": "Teachers shape the AI",
+      "accent": ["Teachers"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Chunjae Education set up a booth at a Daegu teacher training event. About one hundred teachers, from elementary to high school, tried its AI learning materials and asked questions.",
+      "kicker": "What happened",
+      "headline": "100 teachers test it first",
+      "accent": ["100", "teachers"],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "Hands-on booth", "cue": "booth"},
+        {"text": "About 100 teachers", "cue": "one hundred"}
+      ]
+    },
+    {
+      "line": "They flagged what felt clunky and asked for better features. The company says it is revising the materials before wider classroom use in 2027.",
+      "kicker": "Why it matters",
+      "headline": "Fix it before 2027",
+      "accent": ["2027"],
+      "color": "yellow",
+      "pose": 38,
+      "pills": [
+        {"text": "Teacher feedback", "cue": "flagged"},
+        {"text": "Revised for 2027", "cue": "revising"}
+      ]
+    },
+    {
+      "line": "So here is the question. Who should shape AI classroom tools: the people who build them, or the people who teach with them every day?",
+      "kicker": "The big question",
+      "headline": "Who shapes the tools?",
+      "accent": ["Who"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, when a vendor asks for feedback, give it. Try the tool with a real lesson, note what slows you down, and tell them. Follow for more.",
+      "kicker": "Teacher takeaway",
+      "headline": "Your feedback counts",
+      "accent": ["feedback"],
+      "color": "mint",
+      "pose": 34,
+      "pose_changes": [{"cue": "Follow", "pose": 24}]
+    }
+  ]
+}

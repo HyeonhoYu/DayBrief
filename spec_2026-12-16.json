@@ -1,0 +1,62 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Education Week",
+  "scenes": [
+    {
+      "line": "A new framework asks schools a different question about AI: how does it make students feel?",
+      "kicker": "Today in AI and education",
+      "headline": "How does AI make students feel?",
+      "accent": ["feel?"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "U C Santa Barbara professor Sharon Tettegah calls it BEETS: bias, equity, ethics, trust, and security. Under all five sits one layer, human emotion.",
+      "kicker": "What happened",
+      "headline": "Five pillars. One human layer.",
+      "accent": ["human"],
+      "color": "sky",
+      "pose": 23,
+      "pills": [
+        {"text": "Bias, equity, ethics", "cue": "bias"},
+        {"text": "Trust and security", "cue": "trust"}
+      ]
+    },
+    {
+      "line": "Here's the catch. AI can repeat human biases, including against English learners and neurodivergent students. It may even grade struggling students more harshly.",
+      "kicker": "The catch",
+      "headline": "AI can grade unfairly.",
+      "accent": ["unfairly."],
+      "color": "yellow",
+      "pose": 26,
+      "pills": [
+        {"text": "English learners", "cue": "English learners"},
+        {"text": "Neurodivergent students", "cue": "neurodivergent"}
+      ]
+    },
+    {
+      "line": "Picture two students with the same essay. If AI praises only one, how does the other feel, and who helps them make sense of it?",
+      "kicker": "The big question",
+      "headline": "Same essay. Different feelings.",
+      "accent": ["Different"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, teach the basics before the tool. Ask students why an answer makes sense, and talk through how AI feedback lands. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Basics first. Then talk it through.",
+      "accent": ["talk"],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "Basics before the tool", "cue": "basics"},
+        {"text": "Talk about AI feedback", "cue": "feedback"}
+      ],
+      "pose_changes": [{"cue": "Follow", "pose": 24}]
+    }
+  ]
+}

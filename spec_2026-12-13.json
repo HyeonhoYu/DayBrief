@@ -1,0 +1,59 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_vmu9msbal8bs",
+  "fallback_voice": "am_michael",
+  "credit": "Source: South Dakota Searchlight",
+  "scenes": [
+    {
+      "line": "South Dakota wants AI built into every public university degree.",
+      "kicker": "Today in AI and education",
+      "headline": "AI in every degree",
+      "accent": ["every", "degree"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "The Board of Regents gave first approval to new rules. New programs must explain how they will include AI, and current programs will do the same at their regular reviews.",
+      "kicker": "What happened",
+      "headline": "A first vote on new rules",
+      "accent": ["first", "vote"],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "First reading", "cue": "first approval"},
+        {"text": "Program reviews", "cue": "reviews"}
+      ]
+    },
+    {
+      "line": "Graduates should know when AI fits, use it ethically, write good prompts, and check its accuracy. Instructors still decide how students disclose AI use.",
+      "kicker": "Why it matters",
+      "headline": "Use it well. Check it always.",
+      "accent": ["Check"],
+      "color": "yellow",
+      "pose": 9,
+      "pills": [
+        {"text": "Use it ethically", "cue": "ethically"},
+        {"text": "Check accuracy", "cue": "accuracy"}
+      ]
+    },
+    {
+      "line": "The board also approved a graduate program in AI and education for K-12 teachers. So what does real AI skill look like in a classroom?",
+      "kicker": "The big question",
+      "headline": "What is real AI skill?",
+      "accent": ["skill?"],
+      "color": "lilac",
+      "pose": 46,
+      "pose_changes": [{"cue": "So what", "pose": 13}]
+    },
+    {
+      "line": "For teachers, start now. Pick one lesson, let students judge whether AI belongs, then check its answers together.",
+      "kicker": "For teachers",
+      "headline": "Judge it. Then check it.",
+      "accent": ["Judge", "check"],
+      "color": "mint",
+      "pose": 19,
+      "pose_changes": [{"cue": "check", "pose": 24}]
+    }
+  ]
+}
