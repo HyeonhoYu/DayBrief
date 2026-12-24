@@ -6,148 +6,148 @@ Ranked by views per hour since posting. Skipped videos are left out of these tab
 
 | # | Title | Channel | Category | Views | Views/h | Length |
 |---|---|---|---|---|---|---|
-| 1 | [Merry Christmas 🎁 #shorts #funny #christmas](https://www.youtube.com/watch?v=9W8am7uckzY) | Dean prin | Comedy | 71,727,534 | 1,642,275 | 69s |
-| 2 | [Raat 11 Baje, Koi Peecha Kar Raha Hai: Ghar Jaoge? #shorts](https://www.youtube.com/watch?v=fOLaON7Hw6M) | Kaagaz Lab | Education | 8,293,244 | 1,147,079 | 112s |
-| 3 | [sharp ruler #sharp #knife #Trend #edit #viral #shorts](https://www.youtube.com/watch?v=sCj3jAEREno) | aura sigma | People & Blogs | 24,950,144 | 644,954 | 61s |
-| 4 | [Endless Christmas LEGO 🎄 Every brick finds its spot  #shorts](https://www.youtube.com/watch?v=Qt71j0tL_Uw) | Ball Drop | People & Blogs | 26,551,086 | 578,845 | 9s |
-| 5 | [When Santa Came To Town🎅🏻🎄// Gulshan Kalra #shorts #funny #viral #comedy](https://www.youtube.com/watch?v=29s-ewXUViw) | Gulshan Kalra | Entertainment | 16,377,726 | 577,994 | 60s |
-| 6 | [Christmas special🎅🏻🎄❤️/SimranMakhija/ #shorts #school #trending #comedy #funny #](https://www.youtube.com/watch?v=ohddqpwUTdk) | Simran Makhija | People & Blogs | 17,800,675 | 495,080 | 77s |
-| 7 | [Who are you smiling for? #shorts #motivation #animation #stickman](https://www.youtube.com/watch?v=wZlbVtOumi8) | Alteron | People & Blogs | 21,382,154 | 490,702 | 47s |
-| 8 | ["Creativity speaks louder than words! 🎬" #shorts #fyp](https://www.youtube.com/watch?v=2a4X3BMNFus) | Frame_Flow | Film & Animation | 17,772,951 | 376,243 | 25s |
-| 9 | [The Snake Attacks the Frog! 🐍🐸😱 #Shorts #ClayArt #Miniature](https://www.youtube.com/watch?v=PLxfhDvS4DM) | Sahani Art plus | Howto & Style | 16,936,374 | 362,296 | 30s |
-| 10 | [Can a Gorilla Crush a Coconut With One Hand?! 🦍 #shorts](https://www.youtube.com/watch?v=dLdvI776jjw) | OOWZA | Entertainment | 12,466,707 | 330,410 | 26s |
-| 11 | [Masha Says Goodbye to Bear and Rabbit 💔 The Empty Sled #shorts](https://www.youtube.com/watch?v=r2uQXj4lv3E) | kamione | Entertainment | 11,656,549 | 329,779 | 18s |
-| 12 | [Grandma Tired To Filled Roof With Water 😅 #ghibli #shorts #shortvideo](https://www.youtube.com/watch?v=y9xMPK5ExC4) | Usama Sisverse | Entertainment | 9,335,413 | 314,199 | 16s |
-| 13 | [THIS CANT BE REAL...😂😂Minecraft colors clutch meme 3 #minecraft #shorts #minecra](https://www.youtube.com/watch?v=mt-jxJLqddE) | Wallibear | Gaming | 7,419,724 | 218,397 | 61s |
-| 14 | [Day 58/100 Missing Teacher 🥲😍 #shorts #indore #food #recipe #karanindore #babu #](https://www.youtube.com/watch?v=NwBOnijs14o) | Karan Rajput | Comedy | 6,341,895 | 215,508 | 59s |
-| 15 | [Another way to Help 🥰 / This is a humanity 🔥 #ytshorts #shorts](https://www.youtube.com/watch?v=QCSdXvYl8RM) | up wala aryan | Gaming | 9,661,425 | 203,858 | 38s |
-| 16 | [Cara Bikin Pemandian Air Panas #shorts](https://www.youtube.com/watch?v=lqKvFltllMg) | How Come? | People & Blogs | 6,735,970 | 201,163 | 93s |
-| 17 | [That one Slowest Girl Ever😂/Simranshorts/ #shorts #school #schoollife #comedy #f](https://www.youtube.com/watch?v=ScQkrjnwQfk) |  Simran shorts | People & Blogs | 9,523,682 | 199,535 | 58s |
-| 18 | [নদীর মাঝখানে এত বড় ব্রিজ তৈরি হয় কীভাবে? 😱 শেষটা দেখুন! #shorts](https://www.youtube.com/watch?v=7qY2Mp6HlU0) | Failure Biswajit | Education | 5,940,905 | 190,776 | 88s |
-| 19 | [Cycle + Wooden Plank = Aeroplane? #shorts #shortsfeed](https://www.youtube.com/watch?v=Zg8ZVvr34hc) | Facts.zindagi | Education | 4,464,400 | 189,539 | 120s |
-| 20 | [يوميات اب العربي 😂مع اولاد مجنين🤪#shorts](https://www.youtube.com/watch?v=DrsCDfnZ3gU) | مصطفى الحموي | People & Blogs | 7,841,292 | 182,579 | 62s |
+| 1 | [sharp ruler #sharp #knife #Trend #edit #viral #shorts](https://www.youtube.com/watch?v=sCj3jAEREno) | aura sigma | People & Blogs | 25,019,230 | 565,479 | 61s |
+| 2 | [School teachers & Winters 🥶👩‍🏫 #shorts #ytshorts #sejalgaba #schoollife](https://www.youtube.com/watch?v=xyo2damrQvA) | Sejal Gaba | Entertainment | 4,903,196 | 557,101 | 94s |
+| 3 | [When Santa Came To Town🎅🏻🎄// Gulshan Kalra #shorts #funny #viral #comedy](https://www.youtube.com/watch?v=29s-ewXUViw) | Gulshan Kalra | Entertainment | 17,465,029 | 515,275 | 60s |
+| 4 | [Christmas special🎅🏻🎄❤️/SimranMakhija/ #shorts #school #trending #comedy #funny #](https://www.youtube.com/watch?v=ohddqpwUTdk) | Simran Makhija | People & Blogs | 19,290,229 | 464,664 | 77s |
+| 5 | [Can a Gorilla Crush a Coconut With One Hand?! 🦍 #shorts](https://www.youtube.com/watch?v=dLdvI776jjw) | OOWZA | Entertainment | 13,682,657 | 316,069 | 26s |
+| 6 | [Masha Says Goodbye to Bear and Rabbit 💔 The Empty Sled #shorts](https://www.youtube.com/watch?v=r2uQXj4lv3E) | kamione | Entertainment | 12,483,080 | 305,167 | 18s |
+| 7 | [Grandma Tired To Filled Roof With Water 😅 #ghibli #shorts #shortvideo](https://www.youtube.com/watch?v=y9xMPK5ExC4) | Usama Sisverse | Entertainment | 10,038,467 | 284,610 | 16s |
+| 8 | [Begini Kamu Menemukan Rumah Apung! 🌊 #shorts](https://www.youtube.com/watch?v=VOw-7aEMqLk) | caveman | People & Blogs | 4,238,120 | 260,204 | 68s |
+| 9 | [Cycle + Wooden Plank = Aeroplane? #shorts #shortsfeed](https://www.youtube.com/watch?v=Zg8ZVvr34hc) | Facts.zindagi | Education | 6,495,484 | 223,111 | 120s |
+| 10 | [Day 58/100 Missing Teacher 🥲😍 #shorts #indore #food #recipe #karanindore #babu #](https://www.youtube.com/watch?v=NwBOnijs14o) | Karan Rajput | Comedy | 7,106,148 | 203,109 | 59s |
+| 11 | [When Horror Movie Killers Pick the WRONG Guy 💀😂 #Shorts](https://www.youtube.com/watch?v=GtE3Y2k3yis) | LevelLore | Entertainment | 9,030,720 | 193,005 | 71s |
+| 12 | [THIS CANT BE REAL...😂😂Minecraft colors clutch meme 3 #minecraft #shorts #minecra](https://www.youtube.com/watch?v=mt-jxJLqddE) | Wallibear | Gaming | 7,596,120 | 192,148 | 61s |
+| 13 | [Santa Clause Sabko Gift De Payega 🎁 #shorts #ytshorts #viralvideo #christmas](https://www.youtube.com/watch?v=D_2dOXhz2UE) | Nishu jeet aarya | People & Blogs | 2,997,158 | 189,949 | 65s |
+| 14 | [Cara Bikin Pemandian Air Panas #shorts](https://www.youtube.com/watch?v=lqKvFltllMg) | How Come? | People & Blogs | 7,143,738 | 182,965 | 93s |
+| 15 | [নদীর মাঝখানে এত বড় ব্রিজ তৈরি হয় কীভাবে? 😱 শেষটা দেখুন! #shorts](https://www.youtube.com/watch?v=7qY2Mp6HlU0) | Failure Biswajit | Education | 6,207,689 | 169,147 | 88s |
+| 16 | [The Paintbrush That Only Made Spikes / Pixel Art #Shorts](https://www.youtube.com/watch?v=I9Gzt_GhhqY) | Thimble Saga | People & Blogs | 4,497,705 | 143,598 | 16s |
+| 17 | [Christmas gift to family 🥹🎁 #aruj #christmas #shorts](https://www.youtube.com/watch?v=dGxCd7ROKmo) | Aruj Banarasi  | Comedy | 4,183,606 | 136,264 | 33s |
+| 18 | [When He Forces You to Share Your Mac & Cheese! 😂 #shorts #comedy #funny #food #c](https://www.youtube.com/watch?v=YgU4sIZlZL4) | WackyWorld | People & Blogs | 4,746,385 | 133,045 | 31s |
+| 19 | [sexta feira esse horário é complicado😂#humor #shorts #memes](https://www.youtube.com/watch?v=Qr9on96rHBE) | PHSHORTS | Entertainment | 5,501,890 | 127,116 | 36s |
+| 20 | [Smart Kid Beats Dad Every Time 😂🧠 #Shorts #DadAndDaughter #FunnyShorts #viral #t](https://www.youtube.com/watch?v=_cIFeCvHFz8) | Jesmin Story | People & Blogs | 4,475,081 | 124,181 | 33s |
 
 ## US: Popular chart
 
 | # | Title | Channel | Category | Views | Views/h | Length |
 |---|---|---|---|---|---|---|
-| 1 | [A Brawlidays to Remember! (Brawl Stars Animation)](https://www.youtube.com/watch?v=OrifKP5qt3c) | Brawl Stars | Gaming | 2,423,295 | 647,671 | 105s |
-| 2 | [Travis Scott - Burn This Shit Down (from GTAVI: The Album)](https://www.youtube.com/watch?v=vpx3xSFXfSo) | Travis Scott | Film & Animation | 2,787,586 | 177,222 | 323s |
-| 3 | [Stockfish Has Fallen. Chess is Finished.](https://www.youtube.com/watch?v=4pew7ex0GGE) | GothamChess | Entertainment | 1,948,730 | 129,165 | 2052s |
-| 4 | [FREE FARM PASS! Already Have It? Get 3 FREE Crates!](https://www.youtube.com/watch?v=gJpOpYnxREI) | Hay Day | Gaming | 3,346,662 | 121,089 | 59s |
-| 5 | [Ruining a youtuber SMP with an AI Data Center](https://www.youtube.com/watch?v=lU4T7kBpYC8) | JudeLow | Gaming | 1,623,840 | 99,784 | 2316s |
-| 6 | [Chasing My Monkey Friends Around as a Monkey](https://www.youtube.com/watch?v=SZQ571WLAXU) | SMii7Y | Gaming | 1,532,621 | 98,826 | 1787s |
-| 7 | [SIDEMEN AMONG US DOOMSDAY](https://www.youtube.com/watch?v=y5Bs4Wzvc2U) | MoreSidemen | Entertainment | 1,422,936 | 96,600 | 5491s |
-| 8 | [How the f*ck did AI make THIS??](https://www.youtube.com/watch?v=kxZjr8Zn9Ek) | Asmongold TV   | Gaming | 1,083,759 | 68,903 | 850s |
-| 9 | [The Masks took me in CHINA! (The Movie)](https://www.youtube.com/watch?v=Fs-sQUAFI5g) | Xenost  | People & Blogs | 1,634,850 | 68,642 | 4401s |
-| 10 | [Goo Goo GaGa](https://www.youtube.com/watch?v=cVZnWL_FXrE) | CaseOh | Gaming | 549,252 | 43,157 | 2200s |
-| 11 | [GTA 6 is a FAILURE (review)](https://www.youtube.com/watch?v=KL5cAXxfp9E) | FLEEKAZOID | Gaming | 753,530 | 42,170 | 676s |
-| 12 | [THE YEAR SANTA WAS NAUGHTY..](https://www.youtube.com/watch?v=0GjZVt2LTm0) | Tyler & Snowi | Gaming | 459,976 | 40,332 | 958s |
-| 13 | [Grand Death Auto](https://www.youtube.com/watch?v=iBqTevx1xkk) | EmpLemon | Gaming | 590,141 | 39,631 | 4100s |
-| 14 | [HE ATE THEM CHAPTER 3...](https://www.youtube.com/watch?v=JeC8e9I9vyI) | Techys | Gaming | 689,273 | 35,629 | 1357s |
-| 15 | [How Ragdolls Act When You Leave..](https://www.youtube.com/watch?v=UI4XBIbqIFo) | fiveuy | People & Blogs | 740,110 | 35,629 | 1380s |
-| 16 | [HE ATE THEM chapter 3 w/ FOLTYN..](https://www.youtube.com/watch?v=nxh4o9asuDs) | steak | Gaming | 380,013 | 35,615 | 2396s |
-| 17 | [ROBLOX DON'T STOP DRIVING..](https://www.youtube.com/watch?v=x8M2168-vQY) | Foltyn | Gaming | 942,606 | 34,736 | 1174s |
-| 18 | [Using NATURAL DISASTERS to Cheat in a Build Competition! (Minecraft)](https://www.youtube.com/watch?v=JIiqOrCyhFs) | Cash | Entertainment | 719,201 | 34,705 | 1144s |
-| 19 | [I Hunted All 1,242 Minecraft Advancements](https://www.youtube.com/watch?v=G69IbTAQc6E) | MinuteTech | Gaming | 520,253 | 34,176 | 8092s |
-| 20 | [Never Kill Bonkos Ragdoll in this Roblox Game...](https://www.youtube.com/watch?v=6Mkht0gpqLQ) | Bonko | Gaming | 350,069 | 33,926 | 610s |
+| 1 | [A Brawlidays to Remember! (Brawl Stars Animation)](https://www.youtube.com/watch?v=OrifKP5qt3c) | Brawl Stars | Gaming | 5,835,635 | 627,439 | 105s |
+| 2 | [Travis Scott - Burn This Shit Down (from GTAVI: The Album)](https://www.youtube.com/watch?v=vpx3xSFXfSo) | Travis Scott | Film & Animation | 3,723,672 | 174,915 | 323s |
+| 3 | [Stockfish Has Fallen. Chess is Finished.](https://www.youtube.com/watch?v=4pew7ex0GGE) | GothamChess | Entertainment | 2,469,835 | 119,626 | 2052s |
+| 4 | [FREE FARM PASS! Already Have It? Get 3 FREE Crates!](https://www.youtube.com/watch?v=gJpOpYnxREI) | Hay Day | Gaming | 3,926,177 | 118,269 | 59s |
+| 5 | [SIDEMEN AMONG US DOOMSDAY](https://www.youtube.com/watch?v=y5Bs4Wzvc2U) | MoreSidemen | Entertainment | 1,900,633 | 93,676 | 5491s |
+| 6 | [Ruining a youtuber SMP with an AI Data Center](https://www.youtube.com/watch?v=lU4T7kBpYC8) | JudeLow | Gaming | 2,022,243 | 92,625 | 2316s |
+| 7 | [Chasing My Monkey Friends Around as a Monkey](https://www.youtube.com/watch?v=SZQ571WLAXU) | SMii7Y | Gaming | 1,763,092 | 83,688 | 1787s |
+| 8 | [I Got Possessed in Minecraft](https://www.youtube.com/watch?v=-l5IdXpkD-4) | ManePear | Gaming | 416,856 | 79,077 | 2578s |
+| 9 | [How the f*ck did AI make THIS??](https://www.youtube.com/watch?v=kxZjr8Zn9Ek) | Asmongold TV   | Gaming | 1,201,844 | 56,457 | 850s |
+| 10 | [Becoming an ELEMENTAL HYDRA on One Chunk...](https://www.youtube.com/watch?v=LQuTR5RAUpw) | TechyCraft | Gaming | 163,524 | 38,158 | 851s |
+| 11 | [Goo Goo GaGa](https://www.youtube.com/watch?v=cVZnWL_FXrE) | CaseOh | Gaming | 674,731 | 36,899 | 2200s |
+| 12 | [GTA 6 is a FAILURE (review)](https://www.youtube.com/watch?v=KL5cAXxfp9E) | FLEEKAZOID | Gaming | 855,897 | 36,533 | 676s |
+| 13 | [I Hunted All 1,242 Minecraft Advancements](https://www.youtube.com/watch?v=G69IbTAQc6E) | MinuteTech | Gaming | 698,676 | 33,619 | 8092s |
+| 14 | [THE YEAR SANTA WAS NAUGHTY..](https://www.youtube.com/watch?v=0GjZVt2LTm0) | Tyler & Snowi | Gaming | 567,673 | 33,464 | 958s |
+| 15 | [Grand Death Auto](https://www.youtube.com/watch?v=iBqTevx1xkk) | EmpLemon | Gaming | 682,004 | 33,350 | 4100s |
+| 16 | [Never Kill Bonkos Ragdoll in this Roblox Game...](https://www.youtube.com/watch?v=6Mkht0gpqLQ) | Bonko | Gaming | 498,458 | 31,394 | 610s |
+| 17 | [Using NATURAL DISASTERS to Cheat in a Build Competition! (Minecraft)](https://www.youtube.com/watch?v=JIiqOrCyhFs) | Cash | Entertainment | 818,965 | 31,160 | 1144s |
+| 18 | [HE ATE THEM CHAPTER 3...](https://www.youtube.com/watch?v=JeC8e9I9vyI) | Techys | Gaming | 761,999 | 30,596 | 1357s |
+| 19 | [My Grandma Secretly Made Me the World's Strongest Kid](https://www.youtube.com/watch?v=dDR0JeNfgK8) | ianrocks | Gaming | 210,208 | 27,409 | 1268s |
+| 20 | [I Became the Best Hitman in GTA 6](https://www.youtube.com/watch?v=qTLFigImcMw) | Wanted ⭐ | Gaming | 555,167 | 26,301 | 2263s |
 
 ## US: Popular by category (not gaming or music)
 
 | # | Title | Channel | Category | Views | Views/h | Length |
 |---|---|---|---|---|---|---|
-| 1 | [Good Night? More Like Cookie Night! 😂](https://www.youtube.com/watch?v=xdH8aV60Hlw) | Teoría De La Sombra | People & Blogs | 220,211,683 | 5,543,070 | 11s |
-| 2 | [Guess The Flag](https://www.youtube.com/watch?v=_ZUqEla8nko) | MrBeast | Entertainment | 235,946,965 | 2,056,603 | 54s |
-| 3 | [Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳](https://www.youtube.com/watch?v=9C3BXHhxUz8) | Insane | People & Blogs | 100,846,261 | 644,199 | 47s |
-| 4 | [do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschool](https://www.youtube.com/watch?v=pcKk-mR0Cr0) | Coach John XC  | Sports | 70,859,011 | 629,874 | 17s |
-| 5 | [It made a big difference #dog #dogshorts #dogvideos](https://www.youtube.com/watch?v=-eoQI-3ppRo) | FlarynWings | People & Blogs | 25,356,632 | 557,120 | 16s |
-| 6 | [Patrick Jane 3650 IQ 💀 / the Mentalist #thementalist #patrickjane](https://www.youtube.com/watch?v=-lGMGp4dTs8) | Yuwaedit | People & Blogs | 12,522,310 | 502,161 | 36s |
-| 7 | [She took him everything #funny #familyguy #foryou #viral](https://www.youtube.com/watch?v=PdjlwlNF4M4) | Fortnite with the Bread | People & Blogs | 26,704,600 | 497,052 | 26s |
-| 8 | [We Wrapped Grandma's Own Stuff as Christmas Gifts 😭🎁](https://www.youtube.com/watch?v=hhsQczOyZPY) | Mae Bloom | People & Blogs | 7,859,562 | 435,128 | 26s |
-| 9 | [😂😂😂😂😂😂](https://www.youtube.com/watch?v=0kLlR3F3eCA) | Christian "Mister" McCartney | Entertainment | 15,898,578 | 434,148 | 11s |
-| 10 | [December 23, 2026](https://www.youtube.com/watch?v=A-VtygNur20) | Ivy Jones | Gaming | 5,989,874 | 417,910 | 17s |
-| 11 | [He Let Her Paint It 🥹](https://www.youtube.com/watch?v=JleSvlhHYa8) | ZMakesStuff | People & Blogs | 32,752,000 | 415,293 | 29s |
-| 12 | [Merry Christmas 🎄🎅🏼 #funny #fyp #christmas](https://www.youtube.com/watch?v=prQXYhw-SUE) | Jennifer Luvs Hair | People & Blogs | 48,960,082 | 401,785 | 29s |
-| 13 | [That smart trade was a massive win 😭🥀](https://www.youtube.com/watch?v=O-QoLRJHSV4) | ᴄᴀᴘ...ʜᴏᴏᴅ | People & Blogs | 23,894,137 | 393,442 | 20s |
-| 14 | [Little Boy Just Wants Someone to Play with..](https://www.youtube.com/watch?v=8VW_SFiUMGA) | voyageash | People & Blogs | 5,134,572 | 382,348 | 16s |
-| 15 | [Kai Cenat CAUGHT Santa With the GIFTS! 😂🎅](https://www.youtube.com/watch?v=q1fVY2tewcs) | ClipMadeHim | Entertainment | 24,476,341 | 367,957 | 17s |
-| 16 | [Ranking Basketball Student Section Moments 😮](https://www.youtube.com/watch?v=u77nvgCxMfQ) | BuzzerBeaters | People & Blogs | 12,187,330 | 360,873 | 45s |
-| 17 | [Little Girl Loses Her Fish Right at the Boat 😢 IG @bassin habits](https://www.youtube.com/watch?v=PO14hNWs2vU) | Reel Twist | People & Blogs | 15,090,171 | 345,129 | 17s |
-| 18 | [Bro found the kraken💀🙏](https://www.youtube.com/watch?v=v66srZprJvI) | BroDoesEdits | Pets & Animals | 20,213,856 | 344,229 | 15s |
-| 19 | [His face when I revealed it 😳🙈 #lyingchallenge #yinrunandluke #couple #couplecha](https://www.youtube.com/watch?v=siU97VwZ5Jc) | Yinrun's World | People & Blogs | 29,943,087 | 336,384 | 145s |
-| 20 | [Send This To A Friend 🎄💥](https://www.youtube.com/watch?v=OyaEART-nBQ) | A.J. & Big Justice | Entertainment | 13,325,651 | 335,932 | 13s |
+| 1 | [Good Night? More Like Cookie Night! 😂](https://www.youtube.com/watch?v=xdH8aV60Hlw) | Teoría De La Sombra | People & Blogs | 221,195,323 | 4,884,349 | 11s |
+| 2 | [The Grinch Picked the Wrong Toddler! 😭🎄](https://www.youtube.com/watch?v=P3YSgdR23hc) | Lina Family | People & Blogs | 72,677,781 | 3,005,402 | 13s |
+| 3 | [Guess The Flag](https://www.youtube.com/watch?v=_ZUqEla8nko) | MrBeast | Entertainment | 237,860,169 | 1,977,460 | 54s |
+| 4 | [Patrick Jane 3650 IQ 💀 / the Mentalist #thementalist #patrickjane](https://www.youtube.com/watch?v=-lGMGp4dTs8) | Yuwaedit | People & Blogs | 20,266,151 | 664,551 | 36s |
+| 5 | [Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳](https://www.youtube.com/watch?v=9C3BXHhxUz8) | Insane | People & Blogs | 101,693,513 | 627,334 | 47s |
+| 6 | [do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschool](https://www.youtube.com/watch?v=pcKk-mR0Cr0) | Coach John XC  | Sports | 72,613,854 | 615,078 | 17s |
+| 7 | [It made a big difference #dog #dogshorts #dogvideos](https://www.youtube.com/watch?v=-eoQI-3ppRo) | FlarynWings | People & Blogs | 27,431,850 | 537,111 | 16s |
+| 8 | [😂😂😂😂😂😂](https://www.youtube.com/watch?v=0kLlR3F3eCA) | Christian "Mister" McCartney | Entertainment | 20,606,381 | 488,542 | 11s |
+| 9 | [I really miss Noah! #aceakers #bryceparker #edit #christmas #kalogerasisters #ka](https://www.youtube.com/watch?v=2oKIZbv2KBs) | 𝐴𝑞𝑜𝑟𝑎 | People & Blogs | 11,264,420 | 486,423 | 30s |
+| 10 | [She took him everything #funny #familyguy #foryou #viral](https://www.youtube.com/watch?v=PdjlwlNF4M4) | Fortnite with the Bread | People & Blogs | 28,700,025 | 484,101 | 26s |
+| 11 | [We Wrapped Grandma's Own Stuff as Christmas Gifts 😭🎁](https://www.youtube.com/watch?v=hhsQczOyZPY) | Mae Bloom | People & Blogs | 10,349,135 | 438,117 | 26s |
+| 12 | [He Let Her Paint It 🥹](https://www.youtube.com/watch?v=JleSvlhHYa8) | ZMakesStuff | People & Blogs | 32,871,089 | 389,357 | 29s |
+| 13 | [Merry Christmas 🎄🎅🏼 #funny #fyp #christmas](https://www.youtube.com/watch?v=prQXYhw-SUE) | Jennifer Luvs Hair | People & Blogs | 49,473,425 | 388,284 | 29s |
+| 14 | [That smart trade was a massive win 😭🥀](https://www.youtube.com/watch?v=O-QoLRJHSV4) | ᴄᴀᴘ...ʜᴏᴏᴅ | People & Blogs | 24,161,015 | 364,474 | 20s |
+| 15 | [December 23, 2026](https://www.youtube.com/watch?v=A-VtygNur20) | Ivy Jones | Gaming | 7,141,108 | 358,992 | 17s |
+| 16 | [Kai Cenat CAUGHT Santa With the GIFTS! 😂🎅](https://www.youtube.com/watch?v=q1fVY2tewcs) | ClipMadeHim | Entertainment | 25,094,860 | 348,159 | 17s |
+| 17 | [Little Boy Just Wants Someone to Play with..](https://www.youtube.com/watch?v=8VW_SFiUMGA) | voyageash | People & Blogs | 6,566,791 | 345,835 | 16s |
+| 18 | [Ranking Basketball Student Section Moments 😮](https://www.youtube.com/watch?v=u77nvgCxMfQ) | BuzzerBeaters | People & Blogs | 13,373,591 | 340,027 | 45s |
+| 19 | [His face when I revealed it 😳🙈 #lyingchallenge #yinrunandluke #couple #couplecha](https://www.youtube.com/watch?v=siU97VwZ5Jc) | Yinrun's World | People & Blogs | 31,006,141 | 327,851 | 145s |
+| 20 | [Bro found the kraken💀🙏](https://www.youtube.com/watch?v=v66srZprJvI) | BroDoesEdits | Pets & Animals | 20,484,117 | 318,664 | 15s |
 
 ## KR: Rising Shorts (last 48 h)
 
 | # | Title | Channel | Category | Views | Views/h | Length |
 |---|---|---|---|---|---|---|
-| 1 | [When Santa Came To Town🎅🏻🎄// Gulshan Kalra #shorts #funny #viral #comedy](https://www.youtube.com/watch?v=29s-ewXUViw) | Gulshan Kalra | Entertainment | 16,377,726 | 577,994 | 60s |
-| 2 | [Ye kya kar diya 🥱Wait for last 😂..#shorts](https://www.youtube.com/watch?v=UxRQHylh2N0) | Neelam Shorts | People & Blogs | 12,769,572 | 396,261 | 21s |
-| 3 | [Sumit Chachu Ko Ye Kya Ho Gaya😱🤣//#ytshorts #shorts #youtubeshorts](https://www.youtube.com/watch?v=F-VrxAKjNLQ) | Yugansh Walia | People & Blogs | 4,875,859 | 143,935 | 22s |
-| 4 | [Khatarnaak Tuition Ma’am Part 20 🤯 #shorts #emotional #ansh #part20 #sraoster](https://www.youtube.com/watch?v=33OjJkFTv-0) | Mr.Sraoster | Entertainment | 5,920,045 | 127,912 | 37s |
-| 5 | [Christmas Special 🎅🏻❤️ Part - 2 #shorts #youtubeshorts #shortsfeed #comedy #funn](https://www.youtube.com/watch?v=kLYwhN-3qOI) | TEAM BHL | Comedy | 4,295,276 | 127,447 | 133s |
-| 6 | [Try Not To Laugh 😂 2739 #funny #viralvideo #shorts](https://www.youtube.com/watch?v=hK5japI2M6g) | Tina | People & Blogs | 4,097,348 | 85,767 | 56s |
-| 7 | [Trick mama biar razka & rafa berhenti main hujan hujanan#shorts](https://www.youtube.com/watch?v=ZOAExxj7bEM) | San Razka | Entertainment | 1,955,147 | 81,538 | 49s |
-| 8 | [Aada paada kon pada 😱😂#shorts](https://www.youtube.com/watch?v=11XlD2Pgprw) | Zeeshan Pasha | People & Blogs | 1,623,382 | 56,517 | 21s |
-| 9 | [Kek 🍰 paglu 🎀 #shorts #Bachpan #trendingshorts #relatable #anmolthakurz #sibling](https://www.youtube.com/watch?v=CgdD-hrYLzU) | Anmol Thakurz  | People & Blogs | 2,626,722 | 55,692 | 29s |
-| 10 | [¡Cuidado con tu nombre! 😳 #youtubeshorts #shorts](https://www.youtube.com/watch?v=ESsmMCfBGKs) | Gasti Obeide | Comedy | 1,908,612 | 47,101 | 16s |
-| 11 | [FAIL!🤣😭 - Double Trouble #blooper #funny #couple #shorts](https://www.youtube.com/watch?v=CvviwOzDESc) | Double Trouble Squad | People & Blogs | 2,123,734 | 45,938 | 11s |
-| 12 | [Mall's Cheapest Item Challenge😎 #shorts](https://www.youtube.com/watch?v=T3qaF25-CIY) | TeAm STAR Bts | Entertainment | 1,145,756 | 40,353 | 44s |
-| 13 | [karishma koun se school mein jayegi 😎 #shorts #funny # #comedy #trending #youtub](https://www.youtube.com/watch?v=GFNsB_iKNqY) | Gaon Ki shital  | Entertainment | 1,253,221 | 37,829 | 23s |
-| 14 | [Gusse Wala Pati in Pregnancy🥹#ytshorts #shorts #cute #trending #pregnancy #love ](https://www.youtube.com/watch?v=Z-8C3re_Cww) | NEHAL NICE SHORTS | Entertainment | 1,694,236 | 37,672 | 106s |
-| 15 | [My sister😂 #comedy #relatable #youtubeshorts #shorts](https://www.youtube.com/watch?v=MyqrcvM0rlg) | Ubed Sk | People & Blogs | 1,637,390 | 35,945 | 43s |
-| 16 | [Parle G mat khana 😭😱/ Pura dekhna 😰/ Vk fun / #shorts](https://www.youtube.com/watch?v=pSIRCBAFHk0) | Vk Vlogs | People & Blogs | 1,662,957 | 35,655 | 25s |
-| 17 | [I Fooled Verity With This Mod #shorts](https://www.youtube.com/watch?v=a0Ds6Z1kIUQ) | XYuzro | Gaming | 1,449,357 | 33,527 | 34s |
-| 18 | [DADS COMING INTO YOUR ROOM FOR NO REASON #shorts #relatable #comedy](https://www.youtube.com/watch?v=-WX7wpnIdgc) | Ethan Steele | People & Blogs | 1,239,090 | 30,396 | 42s |
-| 19 | [Wait for end ❤️🙏 #shorts #funny #bnfamily #comedy](https://www.youtube.com/watch?v=zyTyyTwBYZU) | The BN House  | Entertainment | 1,421,100 | 30,177 | 5s |
-| 20 | [NA SUA CASA QUEM LAVA A LOUÇA?🤔😱 #youtubeshorts #shorts](https://www.youtube.com/watch?v=cheVfMFHkNU) | João & Isa  | Gaming | 623,867 | 29,384 | 20s |
+| 1 | [When Santa Came To Town🎅🏻🎄// Gulshan Kalra #shorts #funny #viral #comedy](https://www.youtube.com/watch?v=29s-ewXUViw) | Gulshan Kalra | Entertainment | 17,465,029 | 515,275 | 60s |
+| 2 | [Ye kya kar diya 🥱Wait for last 😂..#shorts](https://www.youtube.com/watch?v=UxRQHylh2N0) | Neelam Shorts | People & Blogs | 17,452,080 | 461,887 | 21s |
+| 3 | [paison ka raja 🤑🔥#trendingshorts #youtubeshorts #funnyshorts #viralshorts #short](https://www.youtube.com/watch?v=ebQyukiUMxY) | nuz team yt | People & Blogs | 5,759,883 | 144,785 | 30s |
+| 4 | [Sumit Chachu Ko Ye Kya Ho Gaya😱🤣//#ytshorts #shorts #youtubeshorts](https://www.youtube.com/watch?v=F-VrxAKjNLQ) | Yugansh Walia | People & Blogs | 5,183,126 | 131,436 | 22s |
+| 5 | [Christmas Special 🎅🏻❤️ Part - 2 #shorts #youtubeshorts #shortsfeed #comedy #funn](https://www.youtube.com/watch?v=kLYwhN-3qOI) | TEAM BHL | Comedy | 4,923,357 | 125,399 | 133s |
+| 6 | [AKIBAT TIDAK BELAJAR.. 😂 #shorts #ValentInLeov #OliviaValent](https://www.youtube.com/watch?v=hq4x7IWYLCQ) | Olivia Valent | Entertainment | 4,083,083 | 110,984 | 39s |
+| 7 | [SQUISHY OREO VS BUTTER 😱 / Klara Tania & Kim Seojun #shorts](https://www.youtube.com/watch?v=31NdEEZxAGY) | Klara & Seojun 💕 | Travel & Events | 1,467,439 | 102,735 | 4s |
+| 8 | [Sheru bhai 🦁😭/ Pura dekhna 😱/ Vk fun / #shorts](https://www.youtube.com/watch?v=ma8FhiFLGEw) | Vk Vlogs | People & Blogs | 1,493,196 | 56,094 | 25s |
+| 9 | [mummy ko ganja kar diya 😎 #shorts #funny #comedy #trending #youtubeshorts](https://www.youtube.com/watch?v=nSPyy1WJ9NQ) | Gaon Ki shital  | Entertainment | 787,462 | 55,885 | 15s |
+| 10 | [Aada paada kon pada 😱😂#shorts](https://www.youtube.com/watch?v=11XlD2Pgprw) | Zeeshan Pasha | People & Blogs | 1,668,901 | 48,680 | 21s |
+| 11 | [¡Cuidado con tu nombre! 😳 #youtubeshorts #shorts](https://www.youtube.com/watch?v=ESsmMCfBGKs) | Gasti Obeide | Comedy | 1,945,444 | 42,218 | 16s |
+| 12 | [Mall's Cheapest Item Challenge😎 #shorts](https://www.youtube.com/watch?v=T3qaF25-CIY) | TeAm STAR Bts | Entertainment | 1,302,572 | 38,365 | 44s |
+| 13 | [karishma koun se school mein jayegi 😎 #shorts #funny # #comedy #trending #youtub](https://www.youtube.com/watch?v=GFNsB_iKNqY) | Gaon Ki shital  | Entertainment | 1,472,767 | 38,068 | 23s |
+| 14 | [We ended up with mud ice cream by mistake. #shorts #viral #youtubeshorts](https://www.youtube.com/watch?v=WRVNOsEJV_M) | Mirotha Ke Vlog | Entertainment | 1,276,710 | 32,705 | 28s |
+| 15 | [krish ne mummy papa ko dance karna sikhaya 😎 #shorts #funny #comedy #youtubeshor](https://www.youtube.com/watch?v=ZljeLBSagYU) | Gaon Ki shital  | Entertainment | 908,258 | 32,600 | 11s |
+| 16 | [DADS COMING INTO YOUR ROOM FOR NO REASON #shorts #relatable #comedy](https://www.youtube.com/watch?v=-WX7wpnIdgc) | Ethan Steele | People & Blogs | 1,352,845 | 29,204 | 42s |
+| 17 | [리센느 원이의 아쉽다는 식사예절 #쇼츠 #shorts](https://www.youtube.com/watch?v=MPxamLlGgls) | 결말뭐지 | Entertainment | 980,560 | 26,660 | 12s |
+| 18 | [Best friend ya Sarr dard?😩 / #shorts #explore #youtube #comedy #bestfriend #livi](https://www.youtube.com/watch?v=g-wUwS8wIQA) | Preet Kaur | Comedy | 719,300 | 26,364 | 118s |
+| 19 | [NA SUA CASA QUEM LAVA A LOUÇA?🤔😱 #youtubeshorts #shorts](https://www.youtube.com/watch?v=cheVfMFHkNU) | João & Isa  | Gaming | 666,750 | 24,887 | 20s |
+| 20 | [아내 잠버릇, 나도 좀 자자! #잠버릇 #부부코미디 #쇼츠](https://www.youtube.com/watch?v=g0YS9mkoA_U) | 썰본색 | Entertainment | 435,532 | 24,142 | 21s |
 
 ## KR: Popular chart
 
 | # | Title | Channel | Category | Views | Views/h | Length |
 |---|---|---|---|---|---|---|
-| 1 | [A Brawlidays to Remember! (Brawl Stars Animation)](https://www.youtube.com/watch?v=OrifKP5qt3c) | Brawl Stars | Gaming | 2,423,295 | 647,671 | 105s |
-| 2 | [올라갈게요](https://www.youtube.com/watch?v=RHHU3o7XgVE) | 랄로 | Gaming | 150,929 | 55,153 | 2082s |
-| 3 | [산악회 복귀 제 1장 : 직변 가스라이팅](https://www.youtube.com/watch?v=y-86yVtgoWo) | 동수칸TV | Gaming | 879,454 | 30,663 | 2629s |
-| 4 | [SLL 4강에서 성사된 상교록｜SLL EP.18](https://www.youtube.com/watch?v=gUmk37EoqFM) | 튜브김민교 | Gaming | 861,594 | 29,043 | 7518s |
-| 5 | [전세계가 충격받은 AI의 게임하는 장면 (결국.. 올 것이 왔습니다;; 미쳤다)](https://www.youtube.com/watch?v=kur5NGScR6U) | 김블루 | Gaming | 677,297 | 28,883 | 742s |
-| 6 | [괴물컵 내전 체험기](https://www.youtube.com/watch?v=-NsQCr6gC8M) | PAKA | Gaming | 85,616 | 26,542 | 2658s |
-| 7 | [안 돼!!!!!!!!!! [치지직 제작지원]](https://www.youtube.com/watch?v=389Q-4nOEMo) | 괴물쥐 유튜브 | Gaming | 576,173 | 25,482 | 2605s |
-| 8 | [뒤가 없는 두팀의 간절한 경기력, "오늘만 이기면 돼" / 2026 SLL WINTER 결승진출전](https://www.youtube.com/watch?v=fZ224GHaKPY) | 스맵 | Gaming | 42,110 | 19,330 | 6645s |
-| 9 | [근본 메이지 팔협지의 비전마법사 연구소](https://www.youtube.com/watch?v=hnVlq39-oTY) | 팔차선 [8LJAYWALKING] | Gaming | 137,617 | 15,768 | 1815s |
-| 10 | [또 돌아온 리썰컴퍼니](https://www.youtube.com/watch?v=sBsbYjfiyFg) | 이도원 | Gaming | 763,620 | 14,764 | 4152s |
-| 11 | [깝도이, 럭키빽 형님들의 긴급 지원 요청?! 아니, 상대 도대체 얼마나 잘하길래ㄷㄷ](https://www.youtube.com/watch?v=bMoFgduSH1Q) | 인피쉰 | Gaming | 110,127 | 14,233 | 5061s |
-| 12 | [솔비❤️규한 커플이 드리는 크리스마스 캐럴 선물 '손모아 장갑'🎄🎁🎅 #솔비 #이규한 #예비부부](https://www.youtube.com/watch?v=SjGYOYBaiIU) | 솔비이즈백 | Entertainment | 362,295 | 13,556 | 232s |
-| 13 | [20시간 노방종 슈퍼 챌린저 멸망전 [팡이요,  메이플스토리]](https://www.youtube.com/watch?v=0XVTnixMvnw) | 팡이요 | Gaming | 504,789 | 13,456 | 1021s |
-| 14 | [챌린저스 서버에서 히어로 하고 메생이 너무 행복합니다..](https://www.youtube.com/watch?v=uXPLPpIQYO0) | 글자네 | Gaming | 343,299 | 12,966 | 1161s |
-| 15 | [밤새서 팬텀으로 슈퍼챌린저 5등 달어버렸습니다ㄷㄷㄷㄷㄷ](https://www.youtube.com/watch?v=CSqrfdA0plE) | 진격캐넌 | Gaming | 41,881 | 12,864 | 954s |
-| 16 | [보도블럭 *104,400*개를 하나 씩 깔아서 행성 포장하는 게임](https://www.youtube.com/watch?v=1F4pt3uaNjs) | YouTube지누 | Gaming | 376,900 | 12,594 | 2057s |
-| 17 | [STELLIVE - Christmas just makes me happy 【Special Performance Video】](https://www.youtube.com/watch?v=rZux_UZC9RI) | 스텔라이브 STELLIVE OFFICIAL | Entertainment | 258,666 | 12,479 | 222s |
-| 18 | [찬피바로 좀비가 돼버린 레전드 크산테 등장](https://www.youtube.com/watch?v=K5M4_J5eXQ0) | 잡상싱 | Gaming | 306,817 | 12,409 | 748s |
-| 19 | [[성시경 노래] 73. The Christmas Song l Sung Si Kyung Music](https://www.youtube.com/watch?v=NOr9D7Zvdlw) | 성시경 SUNG SI KYUNG | Entertainment | 88,334 | 12,044 | 298s |
-| 20 | [제가 직접 만든 메이플 리메이크 관련, 중대발표 하겠습니다.. / 메이플리메이크 OBT [테스터훈]](https://www.youtube.com/watch?v=1Y4AWARSybc) | 테스터훈 TesterHoon | Gaming | 279,446 | 10,601 | 1086s |
+| 1 | [A Brawlidays to Remember! (Brawl Stars Animation)](https://www.youtube.com/watch?v=OrifKP5qt3c) | Brawl Stars | Gaming | 5,835,635 | 627,439 | 105s |
+| 2 | [올라갈게요](https://www.youtube.com/watch?v=RHHU3o7XgVE) | 랄로 | Gaming | 481,155 | 58,000 | 2082s |
+| 3 | ["내가 너무 미안합니다" 결국 눈물을 흘리는 이상호..! 그리고 역대급으로 웃겼던 술먹방까지!     【2026 SLL Winter Ep.end](https://www.youtube.com/watch?v=tShaovxy-XU) | 이상호 | Gaming | 173,126 | 33,829 | 8775s |
+| 4 | [전세계가 충격받은 AI의 게임하는 장면 (결국.. 올 것이 왔습니다;; 미쳤다)](https://www.youtube.com/watch?v=kur5NGScR6U) | 김블루 | Gaming | 859,805 | 29,640 | 742s |
+| 5 | [괴물컵 내전 체험기](https://www.youtube.com/watch?v=-NsQCr6gC8M) | PAKA | Gaming | 245,447 | 27,940 | 2658s |
+| 6 | [산악회 복귀 제 1장 : 직변 가스라이팅](https://www.youtube.com/watch?v=y-86yVtgoWo) | 동수칸TV | Gaming | 923,867 | 26,982 | 2629s |
+| 7 | [뒤가 없는 두팀의 간절한 경기력, "오늘만 이기면 돼" / 2026 SLL WINTER 결승진출전](https://www.youtube.com/watch?v=fZ224GHaKPY) | 스맵 | Gaming | 206,121 | 26,639 | 6645s |
+| 8 | [SLL 4강에서 성사된 상교록｜SLL EP.18](https://www.youtube.com/watch?v=gUmk37EoqFM) | 튜브김민교 | Gaming | 914,279 | 25,955 | 7518s |
+| 9 | [*48m* 밑 지하 감옥에서 숟가락으로 흙을 파 탈출하는 게임](https://www.youtube.com/watch?v=bqCzT_acKGE) | YouTube지누 | Gaming | 274,668 | 23,923 | 1769s |
+| 10 | [미국인들이 원하는 패치에 한국인이 들어가면 생기는 일](https://www.youtube.com/watch?v=0RM9Hv4vdUc) | 이론상 | Gaming | 162,443 | 22,492 | 939s |
+| 11 | [안 돼!!!!!!!!!! [치지직 제작지원]](https://www.youtube.com/watch?v=389Q-4nOEMo) | 괴물쥐 유튜브 | Gaming | 616,129 | 21,872 | 2605s |
+| 12 | [챌린저스 서버 보조무기가 너무 비싸서 팬분들 만들어드리다 사고쳤습니다..](https://www.youtube.com/watch?v=oXsKCf4Bu9c) | 글자네 | Gaming | 121,518 | 16,500 | 1179s |
+| 13 | [우리 여호크 신상 에스더 사주기 [로스트아크]](https://www.youtube.com/watch?v=ZNcZutx6C4U) | 이다의게임방송 | Gaming | 193,097 | 16,365 | 1043s |
+| 14 | [신창섭의 제1사도를 만난 메린이](https://www.youtube.com/watch?v=l7H8De4d-I4) | 타튜브 TATUBE | Gaming | 109,934 | 15,712 | 1787s |
+| 15 | [깝도이, 럭키빽 형님들의 긴급 지원 요청?! 아니, 상대 도대체 얼마나 잘하길래ㄷㄷ](https://www.youtube.com/watch?v=bMoFgduSH1Q) | 인피쉰 | Gaming | 208,026 | 15,645 | 5061s |
+| 16 | [[성시경 노래] 73. The Christmas Song l Sung Si Kyung Music](https://www.youtube.com/watch?v=NOr9D7Zvdlw) | 성시경 SUNG SI KYUNG | Entertainment | 187,468 | 14,540 | 298s |
+| 17 | [[리니지 클래식] 신서버 최초 10수단 2자루연속 성공!, 그런데...멸망전의 끝은!? ㄷㄷ(ft.이벤트)](https://www.youtube.com/watch?v=obS-zndPs8c) | 차래현 | Gaming | 183,943 | 14,342 | 928s |
+| 18 | [또 돌아온 리썰컴퍼니](https://www.youtube.com/watch?v=sBsbYjfiyFg) | 이도원 | Gaming | 802,877 | 14,016 | 4152s |
+| 19 | [20년만에 메이플 복귀해서 개신난 애 관찰하는 영상](https://www.youtube.com/watch?v=N0LciXrUc9U) | 샘웨 | Gaming | 126,094 | 13,853 | 1648s |
+| 20 | [배그 바다 엔딩](https://www.youtube.com/watch?v=BMf7k38184I) | 주키니TV | Gaming | 86,664 | 12,779 | 1242s |
 
 ## KR: Popular by category (not gaming or music)
 
 | # | Title | Channel | Category | Views | Views/h | Length |
 |---|---|---|---|---|---|---|
-| 1 | [#komedi 😳👏](https://www.youtube.com/watch?v=4AB2pXC199k) | Cebrail Cengiz | People & Blogs | 46,172,635 | 619,632 | 16s |
-| 2 | [#funny ✌️🙏](https://www.youtube.com/watch?v=DXDvc96ZzTA) | Mehmet Cula  | People & Blogs | 31,893,929 | 429,502 | 16s |
-| 3 | [猫の上に着地したモモンガの運命は…!?🐱😱](https://www.youtube.com/watch?v=pnAnzoILm20) | デスケバース | Film & Animation | 20,855,347 | 275,414 | 23s |
-| 4 | [[EN] 제4회 핑계고 시상식ㅣEP.125](https://www.youtube.com/watch?v=SgA9TnYXv_k) | 뜬뜬 DdeunDdeun | Comedy | 22,420,278 | 208,117 | 10367s |
-| 5 | [Samsung vs iPhone](https://www.youtube.com/watch?v=KejTmSxnX3k) | Marvin Blend 2 | Entertainment | 21,788,557 | 116,577 | 30s |
-| 6 | [중력도 포기한 개그맨 조영빈의 레전드 몸개그 TOP5ㅋㅋㅋ](https://www.youtube.com/watch?v=29672eXLOSY) | 흥나는하루 | Entertainment | 2,889,268 | 112,309 | 59s |
-| 7 | [누군가를 진심으로 사랑한다는 것의 의미](https://www.youtube.com/watch?v=-SnflMxEV_U) | 명화관 | Entertainment | 2,102,898 | 101,294 | 180s |
-| 8 | [올데프 애니가 누군지 몰랐던 이성민 ㅋㅋ](https://www.youtube.com/watch?v=kkD6i3e7UWs) | 초미녀갤러리 | People & Blogs | 2,875,333 | 99,463 | 14s |
-| 9 | [고죠 사토루를 복사한 메타몽](https://www.youtube.com/watch?v=mXbWOAcZpEo) | 디구다 | People & Blogs | 2,341,137 | 81,510 | 51s |
-| 10 | [운동 인플루언서들이 스키점프대를 거꾸로 뛰어 올라가면 생기는 일](https://www.youtube.com/watch?v=gTdOCdmUFcc) | 빨리타 | Entertainment | 2,199,759 | 79,601 | 56s |
-| 11 | [이 마을은 밈이 에너지원임](https://www.youtube.com/watch?v=T2YR0C3p4c8) | 낭만박상환 | Comedy | 2,057,193 | 78,453 | 88s |
-| 12 | [갑자기나온 BAD춤에 난리난 아미들?!](https://www.youtube.com/watch?v=TvG-h7rwBWE) | 대파민 | People & Blogs | 6,459,192 | 77,705 | 15s |
-| 13 | [고양이한테 장난쳤더니 단단히 삐짐ㅋㅋㅋ](https://www.youtube.com/watch?v=ZQyWsuxOgxY) | 뭘보냥 | People & Blogs | 698,759 | 75,702 | 11s |
-| 14 | [눈이 오면 바빠지는 까마귀](https://www.youtube.com/watch?v=hSIRd0XFQ4s) | 납작개 | Pets & Animals | 2,029,354 | 73,636 | 16s |
-| 15 | [황정민에 이은 광수의 2차 억제기](https://www.youtube.com/watch?v=c1EdCR5xnqQ) | 모아모아 | People & Blogs | 5,406,769 | 67,133 | 158s |
-| 16 | [한동훈 미러전](https://www.youtube.com/watch?v=3lk8r0OjDCU) | 뜨비 | Entertainment | 1,481,251 | 65,911 | 47s |
-| 17 | [호날두의 실패를 포착한 박지성!?](https://www.youtube.com/watch?v=jI1ReOfPkS4) | 들었어? | Sports | 4,736,413 | 64,270 | 24s |
-| 18 | [과학고 영재 오정태 딸 놀라운 공부 루틴](https://www.youtube.com/watch?v=hguUkpkJfKU) | 마인드모먼트 | People & Blogs | 1,573,095 | 63,632 | 42s |
-| 19 | [운동장에서 까마귀를 발견한 남학생 반응ㅋㅋ](https://www.youtube.com/watch?v=uB1SpkUkm0U) | 대환장 | People & Blogs | 1,769,882 | 58,295 | 31s |
-| 20 | [첫 무대 앞둔 설현보다 더 바빴던 세 사람 #천천히강렬하게](https://www.youtube.com/watch?v=b7UvyMJhoy0) | 멜로컷 | Entertainment | 5,517,002 | 56,456 | 60s |
+| 1 | [#funny ✌️🙏](https://www.youtube.com/watch?v=DXDvc96ZzTA) | Mehmet Cula  | People & Blogs | 32,926,899 | 412,529 | 16s |
+| 2 | [猫の上に着地したモモンガの運命は…!?🐱😱](https://www.youtube.com/watch?v=pnAnzoILm20) | デスケバース | Film & Animation | 24,089,484 | 296,367 | 23s |
+| 3 | [메리크리스마스 and… 🎁](https://www.youtube.com/watch?v=hY6d8J_lgrA) | 가비 걸 GABEE GIRL | Entertainment | 1,882,743 | 213,446 | 1457s |
+| 4 | [[EN] 제4회 핑계고 시상식ㅣEP.125](https://www.youtube.com/watch?v=SgA9TnYXv_k) | 뜬뜬 DdeunDdeun | Comedy | 23,078,826 | 203,718 | 10367s |
+| 5 | [대한민국 역대급 등장씬 거제불주먹 정형사](https://www.youtube.com/watch?v=Gw5ZL73vEJU) | 리센느 입덕저장소 | Entertainment | 1,609,696 | 153,318 | 17s |
+| 6 | [중력도 포기한 개그맨 조영빈의 레전드 몸개그 TOP5ㅋㅋㅋ](https://www.youtube.com/watch?v=29672eXLOSY) | 흥나는하루 | Entertainment | 3,664,613 | 117,136 | 59s |
+| 7 | [누군가를 진심으로 사랑한다는 것의 의미](https://www.youtube.com/watch?v=-SnflMxEV_U) | 명화관 | Entertainment | 2,975,142 | 113,039 | 180s |
+| 8 | [고양이한테 장난쳤더니 단단히 삐짐ㅋㅋㅋ](https://www.youtube.com/watch?v=ZQyWsuxOgxY) | 뭘보냥 | People & Blogs | 1,523,610 | 103,019 | 11s |
+| 9 | [눈 썰매 타는 까마귀](https://www.youtube.com/watch?v=xQ1NpG5zeAU) | 곰푸딩 | People & Blogs | 5,461,488 | 94,782 | 17s |
+| 10 | [올데프 애니가 누군지 몰랐던 이성민 ㅋㅋ](https://www.youtube.com/watch?v=kkD6i3e7UWs) | 초미녀갤러리 | People & Blogs | 3,119,952 | 90,518 | 14s |
+| 11 | [한동훈 미러전](https://www.youtube.com/watch?v=3lk8r0OjDCU) | 뜨비 | Entertainment | 2,201,804 | 78,544 | 47s |
+| 12 | [갑자기나온 BAD춤에 난리난 아미들?!](https://www.youtube.com/watch?v=TvG-h7rwBWE) | 대파민 | People & Blogs | 6,569,410 | 74,077 | 15s |
+| 13 | [고죠 사토루를 복사한 메타몽](https://www.youtube.com/watch?v=mXbWOAcZpEo) | 디구다 | People & Blogs | 2,530,885 | 73,827 | 51s |
+| 14 | [이 마을은 밈이 에너지원임](https://www.youtube.com/watch?v=T2YR0C3p4c8) | 낭만박상환 | Comedy | 2,288,117 | 71,996 | 88s |
+| 15 | [운동 인플루언서들이 스키점프대를 거꾸로 뛰어 올라가면 생기는 일](https://www.youtube.com/watch?v=gTdOCdmUFcc) | 빨리타 | Entertainment | 2,335,548 | 70,360 | 56s |
+| 16 | [못난이 보더콜리가혼자 입양을 못간 이유](https://www.youtube.com/watch?v=A22wWX-LksM) | 이츠쇼츠 | People & Blogs | 699,464 | 68,003 | 13s |
+| 17 | [슈팅 속도 정확한 거 맞아?](https://www.youtube.com/watch?v=cMEgy3SizQQ) | JK 아트사커 온라인 | Sports | 537,329 | 63,850 | 48s |
+| 18 | [눈이 오면 바빠지는 까마귀](https://www.youtube.com/watch?v=hSIRd0XFQ4s) | 납작개 | Pets & Animals | 2,112,654 | 63,791 | 16s |
+| 19 | [호날두의 실패를 포착한 박지성!?](https://www.youtube.com/watch?v=jI1ReOfPkS4) | 들었어? | Sports | 5,034,499 | 63,523 | 24s |
+| 20 | [황정민에 이은 광수의 2차 억제기](https://www.youtube.com/watch?v=c1EdCR5xnqQ) | 모아모아 | People & Blogs | 5,463,489 | 63,457 | 158s |
