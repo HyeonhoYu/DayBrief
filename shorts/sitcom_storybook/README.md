@@ -27,11 +27,16 @@ Gemini, and the engine here is already set up for 1080x1920.
    `python3 shorts/sitcom_storybook/img.py scenes.json WORK/img_raw` and copy the PNGs to `WORK/img/`.
    Look at all of them; remake (one-prompt request) any with extra characters, wrong design, broken
    hands or text.
-4. `scenes.js`: see `example/scenes.js`. `pic(i,t0)` draws picture i full screen with a slow zoom,
+4. Mouth and eyes (Henry chose this on 2026-12-26): for every shot where a character speaks, run
+   `python3 shorts/sitcom_storybook/make_variants.py WORK/img <numbers>`. Look at a crop of each face
+   (still, mouth open, eyes closed) and delete any variant that changed the character. In scenes.js list
+   those numbers in `ANIM` and pass the speaker to `pic(i,t0,dx,'H'|'G'|'M')` or `card(i,fy,'M')`: the
+   mouth opens when that speaker's voice is loud, and the eyes blink about every 3 seconds.
+5. `scenes.js`: see `example/scenes.js`. `pic(i,t0)` draws picture i full screen with a slow zoom,
    `card(i)` puts it inside the confessional frame (`frz`), `note()` pops a paper card, `big()` words go
    at about y 1170 to 1310 (over the body, not the face). The fact scenes stay code-drawn on the notebook
    page (`page()`, `star()`), with Henry's face in a small circle. Set the count in `IMGP` to the number
    of pictures.
-5. `bash mk.sh`, `python3 shot.py` (check stills), `python3 mix.py`, `python3 film.py`, `thumb.py`.
+6. `bash mk.sh`, `python3 shot.py` (check stills), `python3 mix.py`, `python3 film.py`, `thumb.py`.
 
 Captions: 80 px; a long caption is split into two balanced lines, never shrunk (core.js).
