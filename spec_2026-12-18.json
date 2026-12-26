@@ -1,0 +1,57 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Business Wire (via Yahoo Finance), Tech Startups",
+  "scenes": [
+    {
+      "line": "An AI company that wants to run whole schools just raised thirty-five million dollars.",
+      "kicker": "Today in AI and education",
+      "headline": "AI that runs the school?",
+      "accent": ["runs"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "The startup Kira calls itself an operating system for education, handling lessons, tests, tutoring and data. In El Salvador, a twenty thousand student pilot grew to about two hundred thousand learners in eleven months.",
+      "kicker": "What happened",
+      "headline": "From 20,000 to 200,000 learners",
+      "accent": ["200,000"],
+      "color": "sky",
+      "pose": 23,
+      "pills": [
+        {"text": "$35M Series B", "cue": "Kira"},
+        {"text": "Lessons, tests, tutoring", "cue": "lessons"}
+      ]
+    },
+    {
+      "line": "Here's the catch. Kira says students there scored like Sweden and Germany on a PISA test, but that is the company's own claim, with no control group.",
+      "kicker": "The catch",
+      "headline": "Big claim, no comparison group",
+      "accent": ["claim"],
+      "color": "yellow",
+      "pose": 32,
+      "pills": [
+        {"text": "Company's own numbers", "cue": "company's"}
+      ]
+    },
+    {
+      "line": "So if AI runs the lessons, what is left for the teacher to do?",
+      "kicker": "The question",
+      "headline": "Where does the teacher fit?",
+      "accent": ["teacher"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, ask for independent evidence before any platform takes over your class. Stay the one who knows your students. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Ask for real evidence",
+      "accent": ["evidence"],
+      "color": "mint",
+      "pose": 34,
+      "pose_changes": [{"cue": "Follow", "pose": 24}]
+    }
+  ]
+}

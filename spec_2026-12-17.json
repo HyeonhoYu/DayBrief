@@ -1,0 +1,62 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: The Hechinger Report (via KQED), Chicago Booth",
+  "scenes": [
+    {
+      "line": "A big new study links AI tools for teachers to higher math scores in middle school.",
+      "kicker": "Today in AI and education",
+      "headline": "Teacher AI tools, better math scores?",
+      "accent": ["math"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Economists compared more than three hundred fifty districts that bought teacher AI tools, like MagicSchool and Diffit, with districts that did not. After two years, middle school math gains were about double the overall average, for around four dollars a student.",
+      "kicker": "What happened",
+      "headline": "350+ districts. Two years.",
+      "accent": ["350+"],
+      "color": "sky",
+      "pose": 53,
+      "pills": [
+        {"text": "MagicSchool, Diffit and more", "cue": "MagicSchool"},
+        {"text": "About $4 per student", "cue": "four dollars"}
+      ]
+    },
+    {
+      "line": "The catch? This was not a randomized trial. Districts that adopted the tools were often wealthier, and many also invested in teacher training.",
+      "kicker": "The catch",
+      "headline": "Not a randomized trial.",
+      "accent": ["randomized"],
+      "color": "yellow",
+      "pose": 32,
+      "pills": [
+        {"text": "Often wealthier districts", "cue": "wealthier"},
+        {"text": "Plus teacher training", "cue": "training"}
+      ]
+    },
+    {
+      "line": "So was it the AI, or the support around it? A separate trial in Turkey found no average gains.",
+      "kicker": "The big question",
+      "headline": "The AI, or the support?",
+      "accent": ["support?"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "For teachers, treat AI as a planning partner, not a magic fix. Pair it with training, and keep checking whether your students are learning more.",
+      "kicker": "For teachers",
+      "headline": "A partner, not a magic fix.",
+      "accent": ["partner,"],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "Pair AI with training", "cue": "Pair"},
+        {"text": "Check real learning", "cue": "keep checking"}
+      ],
+      "pose_changes": [{"cue": "keep checking", "pose": 34}]
+    }
+  ]
+}

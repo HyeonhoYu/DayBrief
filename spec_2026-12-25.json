@@ -1,0 +1,58 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: University Herald, Education Post",
+  "scenes": [
+    {
+      "line": "At Brown University, at least fifty-three students have admitted using AI to cheat on one take-home exam.",
+      "kicker": "Today in AI and education",
+      "headline": "53 students admit AI cheating.",
+      "accent": ["53"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Economics professor Roberto Serrano saw take-home midterm scores far above the same students' scores on a supervised final. So he threw out the midterm grades. The final averaged under fifty.",
+      "kicker": "What happened",
+      "headline": "Midterm grades: thrown out.",
+      "accent": ["thrown", "out."],
+      "color": "sky",
+      "pose": 28,
+      "pills": [
+        {"text": "Take-home: high scores", "cue": "take-home"},
+        {"text": "In-person final: 48.6 average", "cue": "final averaged"}
+      ]
+    },
+    {
+      "line": "Here's the catch. Some accusations were dropped for lack of evidence. First-time students who admitted it usually got learning projects, not expulsion.",
+      "kicker": "The catch",
+      "headline": "Proof is hard to get.",
+      "accent": ["hard"],
+      "color": "yellow",
+      "pose": 26
+    },
+    {
+      "line": "So if take-home work can be handed to AI, how do we know what students really learned?",
+      "kicker": "The big question",
+      "headline": "What did they really learn?",
+      "accent": ["really"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, check learning in more than one way. Add short in-class quizzes, ask students to explain their thinking, and talk openly about why honesty matters. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Check learning more than one way.",
+      "accent": ["more", "than", "one"],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "Short in-class quizzes", "cue": "quizzes"},
+        {"text": "Students explain their thinking", "cue": "explain"}
+      ],
+      "pose_changes": [{"cue": "Follow", "pose": 24}]
+    }
+  ]
+}

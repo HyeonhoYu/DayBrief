@@ -1,0 +1,57 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Financial News (Korea)",
+  "scenes": [
+    {
+      "line": "Teachers in Korea just got a free AI literacy course, and finishing it counts toward their official training credit.",
+      "kicker": "Today in AI and education",
+      "headline": "A free AI course for teachers",
+      "accent": ["free"],
+      "color": "yellow",
+      "pose": 25
+    },
+    {
+      "line": "Microsoft's educator program teamed up with Seoul National University. The fifteen session course shows teachers how to create with AI and how to judge whether its output fits their class.",
+      "kicker": "What happened",
+      "headline": "15 sessions, built by a university",
+      "accent": ["15"],
+      "color": "sky",
+      "pose": 23,
+      "pills": [
+        {"text": "Microsoft + SNU", "cue": "Seoul"},
+        {"text": "Create and judge AI output", "cue": "judge"}
+      ]
+    },
+    {
+      "line": "Here's what stands out. Microsoft will also support teacher-led study groups, where teachers train each other from January to June.",
+      "kicker": "Why it matters",
+      "headline": "Teachers teaching teachers",
+      "accent": ["teaching"],
+      "color": "mint",
+      "pose": 56,
+      "pills": [
+        {"text": "Peer study groups", "cue": "study"}
+      ]
+    },
+    {
+      "line": "So who should shape AI training for teachers? Tech companies, universities, or teachers themselves?",
+      "kicker": "The question",
+      "headline": "Who should lead AI training?",
+      "accent": ["lead"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, don't wait for a mandate. Start a small AI study group at your school and learn together. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Start a study group",
+      "accent": ["study", "group"],
+      "color": "coral",
+      "pose": 34,
+      "pose_changes": [{"cue": "Follow", "pose": 24}]
+    }
+  ]
+}

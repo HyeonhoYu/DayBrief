@@ -1,0 +1,97 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: The Conversation",
+  "scenes": [
+    {
+      "line": "Lots of teachers now use AI to plan lessons. But a new study says those plans barely ask students to use technology at all.",
+      "kicker": "Today in AI and education",
+      "headline": "AI lesson plans skip the tech.",
+      "accent": [
+        "skip"
+      ],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "UMass Amherst researchers tested eight chatbots on civics lessons. Of more than three thousand activities, only about ten percent involved any technology.",
+      "kicker": "What happened",
+      "headline": "Only 10% use technology.",
+      "accent": [
+        "10%"
+      ],
+      "color": "sky",
+      "pose": 53,
+      "pills": [
+        {
+          "text": "8 chatbots tested",
+          "cue": "eight chatbots"
+        },
+        {
+          "text": "3,000+ activities",
+          "cue": "three thousand"
+        }
+      ]
+    },
+    {
+      "line": "And most of that was just watching a video or a slide show. Only two chatbots suggested something meaningful, like students building their own news site.",
+      "kicker": "The catch",
+      "headline": "Mostly videos and slides.",
+      "accent": [
+        "videos",
+        "slides."
+      ],
+      "color": "yellow",
+      "pose": 16,
+      "pills": [
+        {
+          "text": "Passive: watch a video",
+          "cue": "watching"
+        },
+        {
+          "text": "Meaningful: build a news site",
+          "cue": "building"
+        }
+      ]
+    },
+    {
+      "line": "So if AI writes the lesson, who makes sure students create with technology, not just watch it?",
+      "kicker": "The big question",
+      "headline": "Watch it, or create with it?",
+      "accent": [
+        "create"
+      ],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, treat AI plans as a first draft. Swap passive videos for activities where students build, design, and share. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Let students build, not just watch.",
+      "accent": [
+        "build,"
+      ],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {
+          "text": "AI plan = first draft",
+          "cue": "first draft"
+        },
+        {
+          "text": "Build, design, share",
+          "cue": "build"
+        }
+      ],
+      "pose_changes": [
+        {
+          "cue": "Follow",
+          "pose": 24
+        }
+      ]
+    }
+  ],
+  "style": "sitcom-storybook"
+}

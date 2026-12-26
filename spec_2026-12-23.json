@@ -1,0 +1,59 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Palo Alto Online",
+  "scenes": [
+    {
+      "line": "In California, whether a teacher gets real AI training depends on luck. One educator even called it a lottery.",
+      "kicker": "Today in AI and education",
+      "headline": "AI training is a lottery",
+      "accent": ["lottery"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "A fifty member state working group surveyed educators and found a patchwork. Some districts run multiday training. Others offer one session, or nothing at all.",
+      "kicker": "What happened",
+      "headline": "Multiday, one day, or none",
+      "accent": ["none"],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "50-member state group", "cue": "working group"},
+        {"text": "Training varies by district", "cue": "patchwork"}
+      ]
+    },
+    {
+      "line": "The group's message is that adoption is moving faster than the rules. It wants yearly AI training for every K-12 educator, but nobody knows yet if lawmakers will pay for it.",
+      "kicker": "The catch",
+      "headline": "Use is outpacing the rules",
+      "accent": ["outpacing"],
+      "color": "yellow",
+      "pose": 6,
+      "pose_changes": [{"cue": "nobody knows", "pose": 22}]
+    },
+    {
+      "line": "So if teachers are already using AI, who makes sure they learn to use it well?",
+      "kicker": "The big question",
+      "headline": "Who trains the teachers?",
+      "accent": ["teachers?"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, don't wait for your district. Find two colleagues, share what works, and ask your leaders for ongoing training, not a one-time workshop. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Learn together. Ask for more.",
+      "accent": ["together."],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "Share what works", "cue": "share"},
+        {"text": "Ongoing, not one-time", "cue": "ongoing"}
+      ],
+      "pose_changes": [{"cue": "Follow", "pose": 24}]
+    }
+  ]
+}

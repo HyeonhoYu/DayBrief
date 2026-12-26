@@ -1,0 +1,58 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: Futurism, PsyPost",
+  "scenes": [
+    {
+      "line": "A new study found that teens who used study chatbot apps scored about nine points lower on thinking tests.",
+      "kicker": "Today in AI and education",
+      "headline": "Study chatbots, lower scores?",
+      "accent": ["lower"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Researchers at UC San Francisco tracked the phones of 780 teens for up to three weeks. The roughly 40 who used educational chatbots scored lower, mostly on vocabulary and memory.",
+      "kicker": "What happened",
+      "headline": "780 teens. A 9-point gap.",
+      "accent": ["9-point"],
+      "color": "sky",
+      "pose": 53,
+      "pills": [
+        {"text": "Phones tracked 3 weeks", "cue": "tracked"},
+        {"text": "Vocabulary and memory", "cue": "vocabulary"}
+      ]
+    },
+    {
+      "line": "But here's the catch. The study shows a link, not a cause. Struggling students may simply reach for these apps more often.",
+      "kicker": "The catch",
+      "headline": "A link, not a cause.",
+      "accent": ["link,"],
+      "color": "yellow",
+      "pose": 32
+    },
+    {
+      "line": "So the real question for schools is this. Are students using AI to think harder, or to skip the thinking?",
+      "kicker": "The big question",
+      "headline": "Think harder, or skip thinking?",
+      "accent": ["harder,"],
+      "color": "lilac",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, ask students to try first, then check with AI. Have them explain the answer in their own words. Effort is where the learning lives.",
+      "kicker": "For teachers",
+      "headline": "Try first. Then check with AI.",
+      "accent": ["first."],
+      "color": "mint",
+      "pose": 19,
+      "pills": [
+        {"text": "Try first, then check", "cue": "try first"},
+        {"text": "Explain in your own words", "cue": "explain"}
+      ],
+      "pose_changes": [{"cue": "Effort", "pose": 24}]
+    }
+  ]
+}

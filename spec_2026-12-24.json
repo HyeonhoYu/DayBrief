@@ -1,0 +1,60 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "credit": "Source: K-12 Dive",
+  "scenes": [
+    {
+      "line": "MagicSchool AI, a teaching platform that millions of educators use, was just hit by a security incident.",
+      "kicker": "Today in AI and education",
+      "headline": "Security scare at MagicSchool AI.",
+      "accent": ["scare"],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "Someone without permission got into some of its systems. The company took parts offline, told its districts, and says it is back up. What data was affected is still unknown.",
+      "kicker": "What happened",
+      "headline": "Intruder got in. Data impact unknown.",
+      "accent": ["unknown."],
+      "color": "sky",
+      "pose": 11,
+      "pills": [
+        {"text": "Systems accessed", "cue": "got into"},
+        {"text": "Back online", "cue": "back up"},
+        {"text": "Data impact unknown", "cue": "unknown"}
+      ]
+    },
+    {
+      "line": "Here's the catch. A security expert warns that AI makes these attacks easier, and one vendor can reach thousands of districts at once.",
+      "kicker": "The catch",
+      "headline": "One vendor. Thousands of districts.",
+      "accent": ["Thousands"],
+      "color": "yellow",
+      "pose": 33
+    },
+    {
+      "line": "So the question for schools is this. When you hand student data to an AI tool, who is keeping it safe?",
+      "kicker": "The big question",
+      "headline": "Who guards student data?",
+      "accent": ["guards"],
+      "color": "lilac",
+      "pose": 36
+    },
+    {
+      "line": "Teachers, keep student names and private details out of AI tools. Turn on two-step login, and ask your district what its vendor contracts say about breaches. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Protect student data first.",
+      "accent": ["first."],
+      "color": "mint",
+      "pose": 47,
+      "pills": [
+        {"text": "No private details in AI", "cue": "private details"},
+        {"text": "Turn on two-step login", "cue": "two-step"},
+        {"text": "Ask about vendor contracts", "cue": "vendor contracts"}
+      ],
+      "pose_changes": [{"cue": "Follow", "pose": 24}]
+    }
+  ]
+}
