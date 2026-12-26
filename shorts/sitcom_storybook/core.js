@@ -1,0 +1,6 @@
+const crvN=q=>[[q*150,210],[q*(230+Math.sin(T*5)*16),280],[q*(180+Math.sin(T*5+1)*24),350],[q*(250+Math.sin(T*5+2)*30),420]];
+function star(x,y,r){if(r<2)return;F(Array.from({length:10},(_,i)=>{const q=i%2?r*.5:r,g=-1.57+i*.628;return[x+Math.cos(g)*q,y+Math.sin(g)*q]}),'#ffc531',9);tx('FACT',x,y+6,r*.42,INK,{o:0})}
+const COL={H:'#a9d4ff',G:'#ffb3a6',M:'#ffe27a',I:'#ffffff'};
+window.render=t=>{T=t;b=Math.floor(t*7)%3;q0=0;X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;const s=SH.filter(s=>s[0]<=t+1e-6).pop();q1=s[0];const k=1+.06*(1-io(P(t,s[0],.16)));X.translate(540,960);X.scale(k,k);X.translate(-540,-960);s[1]();X.setTransform(1,0,0,1,0,0);
+ const c=D.caps.find(c=>t>=c[0]&&t<c[1]);if(c&&!HIDE().some(([p,q])=>t>=p&&t<q)&&t<z(D.lines.length-1)+.35&&t>a(0)-.1){const g=(c[3]=='I'?'Interviewer: ':'')+c[2];let zz=80;X.font=`700 ${zz}px R`;const mw=s=>X.measureText(s).width,col=COL[c[3]]||'#d5f5c8';if(mw(g)<=940){tx(g,540,1450,zz,col,{o:26})}else{const u=g.split(' ');let best=[g,''],bd=1e9;for(let i=1;i<u.length;i++){const p=u.slice(0,i).join(' '),q=u.slice(i).join(' '),d=Math.max(mw(p),mw(q));if(d<bd){bd=d;best=[p,q]}}if(bd>940)zz*=940/bd;tx(best[0],540,1405,zz,col,{o:26});tx(best[1],540,1405+zz*1.12,zz,col,{o:26})}}};
+window.boot=async d=>{D=d;await window.IMGP;for(const f of['700 40px R','400 40px L'])await document.fonts.load(f);build();render(0)};
