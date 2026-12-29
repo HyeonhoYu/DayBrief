@@ -51,6 +51,13 @@ Paper cut-out scenes with Juni as a soft 3D baby character (3D Juni chosen 2026-
   real accidents, crimes or private people, anything violent or shocking, and Korean TV content
   that does not translate. Then take the next fast riser. Rising Shorts and the category charts
   are usually the best sources.
+- Before writing the script, summarize the chosen source video with
+  `python3 trends/yt_summary.py <link>` (Gemini free tier key only, see `trends/README.md`). Use the summary
+  to (a) confirm the video really is about the topic, (b) keep our script different: do not reuse its
+  structure, order of points, opening hook or its specific stories, and (c) list its claims as leads to
+  check with web search (never use a claim from the summary without checking it). If the summary fails
+  (for example "free quota used up"), go on with the title and description only and tell Henry it failed
+  and why. Never switch to the paid GEMINI_API_KEY for this.
 - Make it ours: new script in our own words, new pictures, facts checked with web search.
   Never copy the source video's script, title, footage or thumbnail.
 - In the message to Henry, name the source video (title and link) whose topic was followed.
