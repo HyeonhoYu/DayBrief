@@ -1,0 +1,45 @@
+# Summarizes public YouTube videos with Gemini, FREE TIER ONLY (secret GEMINI_FREE_API_KEY, a key from a
+# Google AI Studio project with no billing). The cloud session cannot open YouTube or reach Gemini, so
+# trends/yt_summary.py pushes the links to a yts/* branch; this job writes summary_*.md and pushes them back.
+name: YouTube summary
+
+on:
+  push:
+    branches: ["yts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Get the scripts from main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: code
+      - name: Get the request
+        uses: actions/checkout@v4
+        with:
+          path: request
+      - name: Summarize the videos (free tier key only)
+        env:
+          GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 code/trends/yt_summary_worker.py request/request.json request/summary
+      - name: Send the summaries back
+        working-directory: request
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add summary
+          git commit -q -m "YouTube summary"
+          git push -q origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Remove older request branches
+        working-directory: request
+        run: |
+          for b in $(git ls-remote --heads origin 'yts/*' | awk '{print $2}' | sed 's#refs/heads/##'); do
+            if [ "$b" != "$GITHUB_REF_NAME" ]; then git push -q origin --delete "$b" || true; fi
+          done
