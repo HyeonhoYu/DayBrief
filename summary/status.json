@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "key": "GEMINI_FREE_API_KEY",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=owgXe-S7HGI",
+   "title": "Pandas vs Bears, Ultimate Plushie?! 🐼🐻 #shorts",
+   "channel": "Extinct League",
+   "seconds": 26,
+   "privacy": "public",
+   "ok": true,
+   "model": "gemini-3.8-flash",
+   "file": "summary_00.md",
+   "tokens": 4744
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}
