@@ -22,3 +22,18 @@ Run it by hand from the Actions tab (YouTube trends > Run workflow).
   Never copy another video's script, footage, thumbnail or title.
 - Korean trends: explain the context for an English-speaking viewer; skip Korean TV shows and
   celebrity gossip that do not translate.
+
+## Summarizing a YouTube video from a link
+
+The cloud session cannot open YouTube, so `.github/workflows/youtube-summary.yml` asks Gemini to watch
+public videos (Gemini accepts a YouTube link directly) and sends back a Markdown summary: one-line summary,
+main points, an MM:SS scene timeline, claims to fact-check, key lines (heard, may be inexact) and angles
+for our own Short. Run it from a session with:
+
+    python3 trends/yt_summary.py https://www.youtube.com/watch?v=... [--lang en] [--question "..."]
+
+Free tier only: it uses the `GEMINI_FREE_API_KEY` repository secret, which must be a key from a Google AI
+Studio project with no billing account linked, so it can never be charged. It never uses `GEMINI_API_KEY`.
+When the free quota runs out it reports "free quota used up" instead of paying. Limits: public videos only,
+up to 5 links per run, videos over 90 minutes are refused, and the free tier allows 8 hours of YouTube video
+a day (YouTube link support is a Gemini preview feature; its limits may change).
