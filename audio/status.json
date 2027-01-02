@@ -1,0 +1,1 @@
+{"ok": false, "error": "scene 1: HTTP Error 402: Payment Required {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.goog"}
