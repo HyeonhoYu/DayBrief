@@ -1,0 +1,60 @@
+{
+ "series": "AI IN THE CLASSROOM",
+ "credit": "Source: Education Week",
+ "tts": "gemini",
+ "voice": "voice_hpqiwu7uw0z1",
+ "fallback_voice": "am_michael",
+ "style": "sitcom-storybook",
+ "scenes": [
+  {
+   "line": "Education Week asked school superintendents across the country what 2027 will bring for schools, and their answers kept coming back to AI.",
+   "kicker": "TODAY'S NEWS",
+   "headline": "Superintendents look ahead to 2027",
+   "accent": [
+    "2027"
+   ],
+   "color": "sky",
+   "pose": 41
+  },
+  {
+   "line": "Superintendents said AI in the classroom will be a leading topic next year, with a focus on using it responsibly and with guardrails.",
+   "kicker": "WHAT THEY SAID",
+   "headline": "AI tops the 2027 list",
+   "accent": [
+    "AI"
+   ],
+   "color": "coral",
+   "pose": 11
+  },
+  {
+   "line": "AI is not the only worry. They also named E-rate funding, falling enrollment, budget pressure and teacher shortages.",
+   "kicker": "THE CATCH",
+   "headline": "Funding and staffing still loom",
+   "accent": [
+    "funding"
+   ],
+   "color": "yellow",
+   "pose": 26
+  },
+  {
+   "line": "Several of those leaders also stressed keeping human connection and relationships at the center of learning, even as the tools change.",
+   "kicker": "THE QUESTION",
+   "headline": "Where do people fit?",
+   "accent": [
+    "people"
+   ],
+   "color": "mint",
+   "pose": 13
+  },
+  {
+   "line": "Teachers, your district is planning for next year right now. Bring your classroom view on what the guardrails should be. Follow for more.",
+   "kicker": "FOR TEACHERS",
+   "headline": "Help write the guardrails",
+   "accent": [
+    "guardrails"
+   ],
+   "color": "lilac",
+   "pose": 34
+  }
+ ]
+}

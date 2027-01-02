@@ -1,0 +1,15 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "style": "sitcom-storybook",
+  "credit": "Source: EdTech Innovation Hub, Resultsense",
+  "scenes": [
+    {"line": "Can an AI tutor replace a human one on really hard math? A new Cambridge study put that to the test.", "kicker": "New study", "headline": "AI tutor or human tutor?", "accent": ["human"], "color": "sky", "pose": 41},
+    {"line": "Teens at one college in England worked on tough math with a human tutor, the AI tutor Khanmigo Lite, or plain web search.", "kicker": "What happened", "headline": "Three ways to get help", "accent": ["Three"], "color": "yellow", "pose": 11},
+    {"line": "The AI group said they worked harder. About six percent with a human tutor felt stressed, nineteen percent with AI, and thirty two with search.", "kicker": "The catch", "headline": "AI help felt more stressful", "accent": ["stressful"], "color": "coral", "pose": 53},
+    {"line": "The researchers say teachers were better at spotting confusion and stepping in. It is one study, at one college, with one tool.", "kicker": "Why it matters", "headline": "Teachers read the room", "accent": ["read"], "color": "mint", "pose": 13},
+    {"line": "Teachers, use AI tutors for practice, but keep watching faces and check in when students get stuck. Follow for more.", "kicker": "For teachers", "headline": "Keep the human in tutoring", "accent": ["human"], "color": "lilac", "pose": 34}
+  ]
+}

@@ -1,0 +1,60 @@
+{
+ "series": "AI IN THE CLASSROOM",
+ "tts": "gemini",
+ "voice": "voice_hpqiwu7uw0z1",
+ "fallback_voice": "am_michael",
+ "style": "sitcom-storybook",
+ "credit": "Source: Inside Higher Ed",
+ "scenes": [
+  {
+   "line": "Inside Higher Ed just put out its playful In-and-Out list for 2027, and one swap stands out for teachers.",
+   "kicker": "Today's news",
+   "headline": "Higher ed's 2027 In-and-Out list",
+   "accent": [
+    "2027"
+   ],
+   "color": "sky",
+   "pose": 41
+  },
+  {
+   "line": "On the list, teaching with AI is out and tech-free zones are in. The linked story covers law schools limiting AI use.",
+   "kicker": "What happened",
+   "headline": "Teaching with AI: out",
+   "accent": [
+    "out"
+   ],
+   "color": "coral",
+   "pose": 2
+  },
+  {
+   "line": "The list also swaps AI-proofing for AI ethics, and it links to a story about universities hiring philosophers to work on AI.",
+   "kicker": "Another swap",
+   "headline": "AI ethics is in",
+   "accent": [
+    "ethics"
+   ],
+   "color": "mint",
+   "pose": 26
+  },
+  {
+   "line": "The editors call their picks loose and highly unscientific guesses, so read it as a mood check, not data.",
+   "kicker": "The catch",
+   "headline": "Guesses, not data",
+   "accent": [
+    "Guesses"
+   ],
+   "color": "yellow",
+   "pose": 32
+  },
+  {
+   "line": "Teachers, it is not all or nothing. Use AI when it helps, and put it away when thinking matters. Follow for more.",
+   "kicker": "For teachers",
+   "headline": "Know when to put AI away",
+   "accent": [
+    "away"
+   ],
+   "color": "lilac",
+   "pose": 34
+  }
+ ]
+}

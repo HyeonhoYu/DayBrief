@@ -1,0 +1,60 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "style": "sitcom-storybook",
+  "credit": "Source: EdSource",
+  "scenes": [
+    {
+      "line": "Starting January first, 2027, a new California law says the people who staff public schools must be people.",
+      "kicker": "Today's news",
+      "headline": "California: school staff must be human",
+      "accent": [
+        "human"
+      ],
+      "color": "sky",
+      "pose": 41
+    },
+    {
+      "line": "The law, Assembly Bill 2148, updates the state education code so public school staff and contractors are natural people.",
+      "kicker": "What happened",
+      "headline": "AB 2148 takes effect Jan. 1",
+      "accent": [
+        "2148"
+      ],
+      "color": "yellow",
+      "pose": 38
+    },
+    {
+      "line": "Its main goal is to make sure AI cannot replace school staff. An earlier version had broader limits on AI, but lawmakers narrowed it.",
+      "kicker": "The catch",
+      "headline": "AI cannot replace staff",
+      "accent": [
+        "replace"
+      ],
+      "color": "coral",
+      "pose": 26
+    },
+    {
+      "line": "So for schools, the question shifts from whether AI can teach to how the people who teach should use it.",
+      "kicker": "Why it matters",
+      "headline": "People teach, AI helps",
+      "accent": [
+        "People"
+      ],
+      "color": "mint",
+      "pose": 13
+    },
+    {
+      "line": "Teachers, decide which jobs in your classroom should always stay human, and explain to your students why. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Keep the human jobs human",
+      "accent": [
+        "human"
+      ],
+      "color": "lilac",
+      "pose": 34
+    }
+  ]
+}

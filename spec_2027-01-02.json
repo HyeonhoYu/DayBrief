@@ -1,0 +1,61 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "style": "sitcom-storybook",
+  "credit": "Source: The Next Web",
+  "scenes": [
+    {
+      "line": "In her book Coding Kids, reporter Natasha Singer shows how much big tech companies shape the devices, apps and training in American classrooms.",
+      "kicker": "Today in AI and education",
+      "headline": "Who shapes your classroom tech?",
+      "accent": [
+        "shapes"
+      ],
+      "color": "coral",
+      "pose": 41
+    },
+    {
+      "line": "In one year, Chromebooks were 59 percent of the mobile devices shipped to US schools, according to Futuresource Consulting figures.",
+      "kicker": "The devices",
+      "headline": "59% were Chromebooks",
+      "accent": [
+        "59%"
+      ],
+      "color": "sky",
+      "pose": 53
+    },
+    {
+      "line": "Microsoft, OpenAI and Anthropic put 23 million dollars into a national teachers union program that trains teachers on AI.",
+      "kicker": "The training",
+      "headline": "$23 million for AI training",
+      "accent": [
+        "$23",
+        "million"
+      ],
+      "color": "yellow",
+      "pose": 23
+    },
+    {
+      "line": "Yet Gallup figures show just 18 percent of US public school teachers got formal guidance on AI tools from administrators.",
+      "kicker": "The gap",
+      "headline": "Only 18% got guidance",
+      "accent": [
+        "18%"
+      ],
+      "color": "lilac",
+      "pose": 33
+    },
+    {
+      "line": "So try technology civics. Have students ask who built a tool, who profits, and how it affects them. Follow for more.",
+      "kicker": "For teachers",
+      "headline": "Who built it? Who profits?",
+      "accent": [
+        "profits"
+      ],
+      "color": "mint",
+      "pose": 34
+    }
+  ]
+}

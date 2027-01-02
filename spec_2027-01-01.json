@@ -1,0 +1,61 @@
+{
+  "series": "AI IN THE CLASSROOM",
+  "tts": "gemini",
+  "voice": "voice_hpqiwu7uw0z1",
+  "fallback_voice": "am_michael",
+  "style": "sitcom-storybook",
+  "credit": "Source: Frontiers in Psychology",
+  "scenes": [
+    {
+      "line": "A new classroom study asked a simple question: what happens when student groups get an AI helper during their discussion?",
+      "kicker": "New research",
+      "headline": "AI helper joins group work",
+      "accent": [
+        "AI",
+        "helper"
+      ],
+      "color": "sky",
+      "pose": 27
+    },
+    {
+      "line": "Researchers in China studied 126 college students. Half of the groups could use an AI learning companion during a thirty minute discussion.",
+      "kicker": "What happened",
+      "headline": "126 students, half with AI",
+      "accent": [
+        "126"
+      ],
+      "color": "yellow",
+      "pose": 11
+    },
+    {
+      "line": "On a test taken alone, the AI groups scored a little higher, about 8.8 versus 8.6 out of ten.",
+      "kicker": "The result",
+      "headline": "Slightly higher test scores",
+      "accent": [
+        "higher"
+      ],
+      "color": "mint",
+      "pose": 53
+    },
+    {
+      "line": "But students' confidence, and their guesses about their own scores, did not clearly change. The authors say doing well and knowing how well you did are separate things.",
+      "kicker": "The catch",
+      "headline": "Self-checks stayed the same",
+      "accent": [
+        "same"
+      ],
+      "color": "coral",
+      "pose": 13
+    },
+    {
+      "line": "So if you use AI in group work, add a quick step where students predict their score first and then compare it with the result.",
+      "kicker": "For teachers",
+      "headline": "Predict, then compare",
+      "accent": [
+        "Predict"
+      ],
+      "color": "lilac",
+      "pose": 34
+    }
+  ]
+}
